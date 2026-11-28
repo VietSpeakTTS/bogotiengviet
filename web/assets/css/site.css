@@ -164,6 +164,12 @@ kbd { display: inline-block; min-width: 1.7em; text-align: center; padding: .1em
 .dl-card { border: 1px solid var(--line); border-radius: 16px; padding: 28px; box-shadow: var(--shadow); background: #fff; margin-bottom: 40px; }
 .dl-head { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
 .dl-head .btn { margin-left: auto; }
+.btn-outline { color: var(--ink); background: #fff; border-color: var(--line); }
+.btn-outline:hover { border-color: var(--red); color: var(--red); }
+.src-ico { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 12px; background: var(--red-soft); color: var(--red); }
+.src-ico .ico { width: 28px; height: 28px; }
+.src-actions { margin-left: auto; display: flex; gap: 10px; flex-wrap: wrap; }
+.src-actions .btn { margin-left: 0; }
 .dl-name { font-weight: 700; font-size: 20px; margin: 0; }
 .dl-ver { color: var(--muted); margin: 0; }
 .dl-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 24px; margin: 24px 0 0; padding-top: 22px; border-top: 1px solid var(--line); }

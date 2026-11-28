@@ -20,7 +20,8 @@ function icon(string $name, string $class = 'ico'): string
         'chevron'  => '<path d="m6 9 6 6 6-6"/>',
         'menu'     => '<path d="M4 7h16M4 12h16M4 17h16"/>',
         'check'    => '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
-        'arrow'    => '<path d="M5 12h14m-5-5 5 5-5 5"/>',
+        'code'     => '<path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/>',
+        'arrow'    =>'<path d="M5 12h14m-5-5 5 5-5 5"/>',
         // screenshot toolbar
         'pen'      => '<path d="m4 20 1-4L16 5l3 3L8 19z"/>',
         'arrow-ne' => '<path d="M6 18 18 6m-8 0h8v8"/>',

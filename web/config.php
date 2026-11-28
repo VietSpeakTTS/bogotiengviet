@@ -12,6 +12,8 @@ return [
     'site_name'     => 'bogotiengviet.com',
     'color'         => '#C8102E',
     'download_file' => 'EnKey-Setup-1.0.0-x64.exe',     // placed in web/downloads/
+    'source_url'    => 'https://github.com/VietSpeakTTS/bogotiengviet',
+    'source_zip'    => 'https://github.com/VietSpeakTTS/bogotiengviet/archive/refs/heads/main.zip',
     'default_lang'  => 'vi',
     // Order shown in the language menu. hreflang = value used in <html lang> and alternate links.
     'langs' => [

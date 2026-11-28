@@ -125,6 +125,7 @@ if (!empty($jsonld)) $ld[] = $jsonld;
       <h2><?= e(t('footer_product')) ?></h2>
       <a href="<?= e(url(page_path($L, 'features'))) ?>"><?= e(t('nav_features')) ?></a>
       <a href="<?= e(url(page_path($L, 'download'))) ?>"><?= e(t('nav_download')) ?></a>
+      <a href="<?= e(cfg('source_url')) ?>" rel="noopener" target="_blank"><?= e(t('source_title')) ?> (GitHub)</a>
     </div>
     <div class="footer-col">
       <h2><?= e(t('footer_help')) ?></h2>

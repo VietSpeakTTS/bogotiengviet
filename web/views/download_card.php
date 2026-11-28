@@ -22,3 +22,16 @@
     <p class="dl-note"><?= e(t('download_unavailable')) ?></p>
   <?php endif; ?>
 </div>
+<div class="dl-card src-card">
+  <div class="dl-head">
+    <span class="src-ico"><?= icon('code') ?></span>
+    <div>
+      <p class="dl-name"><?= e(t('source_title')) ?></p>
+      <p class="dl-ver"><?= e(t('source_desc')) ?></p>
+    </div>
+    <div class="src-actions">
+      <a class="btn btn-sm btn-outline" href="<?= e(cfg('source_url')) ?>" rel="noopener" target="_blank"><?= icon('code') ?><?= e(t('source_github')) ?></a>
+      <a class="btn btn-sm btn-outline" href="<?= e(cfg('source_zip')) ?>" rel="noopener"><?= icon('download') ?><?= e(t('source_zip')) ?></a>
+    </div>
+  </div>
+</div>
