@@ -1,0 +1,7 @@
+# Static CRT (/MT, like CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded"): bgtv_tsf.dll is loaded into
+# every GUI process and must not depend on the VC++ runtime DLLs.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.i686-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

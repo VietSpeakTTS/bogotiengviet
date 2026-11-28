@@ -9,3 +9,8 @@ Build/test-only tools (not shipped): Inno Setup 6 (installer compiler, own licen
 
 Icons are drawn by the project (vector geometry / generated bitmap); no third-party artwork is included.
 Key mappings for Telex/VNI/VIQR follow the publicly documented conventions (UniKey manual, RFC 1456); no third-party implementation code was copied.
+
+## Rust components (bgtv_tsf.dll, bgtv_register.exe)
+- windows / windows-core (Microsoft, https://github.com/microsoft/windows-rs) — MIT OR Apache-2.0.
+- serde_json, serde (https://github.com/serde-rs) — MIT OR Apache-2.0.
+- Rust standard library — MIT OR Apache-2.0.

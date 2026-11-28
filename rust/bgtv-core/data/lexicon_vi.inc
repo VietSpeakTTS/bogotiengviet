@@ -1,0 +1,23 @@
+// Common Vietnamese syllables (lowercase, NFC), authored for this project. A Telex token whose
+// keys also spell an English word is still committed as Vietnamese when its Vietnamese form is in
+// this list (car -> cả, there -> thể), unless the sentence is clearly English.
+R"VI(a à á ả ã ạ ai ái ải ãi ại am ám an àn án ang áng anh ánh ảnh ao áo ảo ạo au áu ay ày áy ảy )VI"
+R"VI(ba bà bá bả bã bạ bác bạc bài bái bãi bại bàn bán bản bạn bang bàng báng bảng bánh bao bào báo bảo bão bạo bát bay bày bảy bắc bắn bằng bắt bậc bấm bân bần bận bất bầu bây bấy bè bé bẻ bẹ bên bến bền bệnh bếp bia bỉ bị biên biến biết biển biểu bình bỏ bọ bóng bọn bông bốn bộ bơi bởi bụ bùn bún bụng buôn buồn buổi bút bưa bữa bức bước bươm )VI"
+R"VI(ca cà cá cả cã các cách cái cải cam cám cảm can càn cán cản cạn cang càng cảng canh cành cánh cảnh cao cáo cạo cát cay cày cắt căn cần cầm cấp cầu cây cậu cha chà chả chạ chai chàng chạy chán chào cháu chân chất chấy chậm chè chén chế chết chỉ chị chia chiếc chiến chiều chính chịu cho chó chọn chỗ chờ chơi chợ chú chủ chúa chúc chung chúng chuyện chữ chưa chứ chức chứng có cỏ cọ coi con còn cô cố cổ cộng công cũ của cùng cũng cuộc cuối cười cứ cửa cực )VI"
+R"VI(da dã dạ dài dám dán dạng danh dao dạo dạy dân dần dấu dầu dây dễ dẹp di dì dĩ dịch diễn diện dịp do dò dỗ dọn dù dụ dùng dũng dung dưa dư dưới dừng dựa dựng dương dường )VI"
+R"VI(đá đã đài đại đàn đánh đào đạo đáp đất đâu đầu đấy đậu đây đẩy để đề đến đều đêm đi đĩa địa điểm điện điều định đó đỏ đoàn đọc đói đón đông đồng đổi đội đối đơn đời đợi đúng đủ đưa đứa đứng được đường )VI"
+R"VI(e è é em ém en eo ép ê ế ếch êm ga gà gác gái gạo gần gặp gấp gây gì gia già giá giả giai giản giao giáo giảm giảng giấy giận giờ giỏi giống giới giúp giữ giữa gió gỗ gọi góp gửi )VI"
+R"VI(ha hà há hả hạ hai hài hãi hại hàm hàn hạn hang hàng hãng hạng hành hạnh hát hay hãy hắn hằng hẳn hẹn hết hiểu hiện hình hiệu hỏi họ hoa hòa hóa hoàn hoạt học hồ hộ hôm hơi hơn hợp hú huế hùng hướng hữu )VI"
+R"VI(ì im ít kế kể kém kéo kết khá khác khách khai khám khang khi khí khó khóa khóc khỏe khối khổ không khu khuôn ki kì kỉ kĩ kí kia kiếm kiến kiểm kiểu kinh kịp ký )VI"
+R"VI(la là lá lả lạ lại làm lan làn lãnh lạnh lão lắm lần lập lâu lấy lẽ lên lễ lịch lo lò lỗ lòng lộ lớn lời lợi lúa lúc luật lưu lượng lỡ lửa lực )VI"
+R"VI(ma mà má mả mã mạ mai mái mãi màn mạng mạnh mang màu may mày máy mặc mặt mắt mẹ mềm mét mỗi một mới mời mở mua múa mùa muốn mức mười mưa mượn )VI"
+R"VI(na nà nạ nam nào não năm nắm nặng nâng nấu này nên nếu nghe nghĩ nghiệp ngoài ngon ngọt ngồi ngủ ngữ người ngày ngân nhà nhạc nhanh nhân nhận nhất nhẹ nhiều nhìn nhóm nhỏ nhớ như nhưng nhất nó nói nổi nội nơi nữ nữa nước nửa )VI"
+R"VI(o ò ó ỏ õ ọ oai ô ồ ố ổ ỗ ộ ơ ờ ớ ở ỡ ợ ông ống ơn )VI"
+R"VI(pha phá phải phạm phần phát phép phí phía phim phố phòng phong phú phụ phút quá quà quả quan quán quản quang quay quân quần quê quốc quyền quyết )VI"
+R"VI(ra rã rạ rau rằng rất rẻ riêng rõ rồi rộng rơi rời rừng rượu )VI"
+R"VI(sa sá sả sạ sai sách sạch sáng sang sao sát sau sáu say sắp sân sâu sẽ sẵn sinh số sống sớm sợ sơ sự sức sửa )VI"
+R"VI(ta tà tá tả tạ tác tại tài tám tạo tay tàu tắm tăng tầm tân tận tập tất tây tên tết thà thả thái tham thán thành thanh thao tháng thay thấy thầy thế thể thêm theo thì thị thích thiên thiết thoại thôi thời thu thú thủ thuộc thường thứ thử thực thương tiền tiếng tiếp tiết tìm tin tính tình to tò tó tỏ tọ toàn tôi tối tốt tổ tôn tờ tới từ tự tuần tuổi tuy tư tức tương tưởng )VI"
+R"VI(u ù ú ủ ũ ụ ư ừ ứ ử ữ ự uống va và vá vả vạ vài vàng vào vẫn vậy về vẻ vì vị việc viết vịt với vợ vua vui vừa vững vườn vượt xa xã xanh xe xem xin xong xuân xuất xuống )VI"
+R"VI(bể quên môn nôn chải hải trê rét lát lít hót nét )VI"
+R"VI(nút tố cớ lớ hớ )VI"
+R"VI(thí dóc )VI"

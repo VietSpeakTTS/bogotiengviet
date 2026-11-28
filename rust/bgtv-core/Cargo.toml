@@ -1,0 +1,13 @@
+[package]
+name = "bgtv-core"
+version = "1.0.0"
+edition = "2021"
+description = "Platform-independent core of the Vietnamese input method (Rust port of src/core)."
+publish = false
+
+[lib]
+name = "bgtv_core"
+path = "src/lib.rs"
+
+[dependencies]
+serde_json = "1"

@@ -1,7 +1,22 @@
 # Release packaging: build x64 + x86, run tests, stage verified artifacts, compile Inno Setup,
-# write SHA256SUMS. Fails on any build/test/bitness error. Usage: pwsh scripts\package.ps1
+# write SHA256SUMS. Fails on any build/test/bitness error. Usage: pwsh scripts\package.ps1 [-Tip rust|cpp]
+# -Tip rust (default): the TSF TIP + registration helper come from the Rust workspace (rust\).
+param([ValidateSet('rust','cpp')] [string]$Tip = 'rust')
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
+if ($Tip -eq 'rust') {
+    $cargo = (Get-Command cargo -ErrorAction SilentlyContinue).Source
+    if (-not $cargo) { $cargo = Join-Path $env:USERPROFILE '.cargo\bin\cargo.exe' }
+    Push-Location (Join-Path $root 'rust')
+    try {
+        & $cargo test --release --workspace | Select-Object -Last 3
+        if ($LASTEXITCODE) { throw 'rust tests failed' }
+        foreach ($t in 'x86_64-pc-windows-msvc', 'i686-pc-windows-msvc') {
+            & $cargo build --release --target $t -p bgtv-tsf -p bgtv-register
+            if ($LASTEXITCODE) { throw "rust build failed ($t)" }
+        }
+    } finally { Pop-Location }
+}
 & (Join-Path $PSScriptRoot 'build.ps1') -Arch x64 -Config Release -Test
 & (Join-Path $PSScriptRoot 'build.ps1') -Arch x86 -Config Release -Target bgtv_tsf, bgtv_register, bgtv_golden
 & (Join-Path $root 'build\x86-Release\bgtv_golden.exe') (Join-Path $root 'tests\golden_cases.json') (Join-Path $root 'tests\advanced_cases.json') | Select-Object -Last 5
@@ -20,9 +35,12 @@ if (Test-Path $stage) { Remove-Item -Recurse -Force $stage }
 New-Item -ItemType Directory -Force "$stage\x64", "$stage\x86", "$stage\docs" | Out-Null
 Copy-Item (Join-Path $root "build\x64-Release\src\platform\windows\app\$exe") $stage
 foreach ($a in 'x64', 'x86') {
-    Copy-Item (Join-Path $root "build\$a-Release\src\platform\windows\bgtv_tsf.dll") "$stage\$a"
-    Copy-Item (Join-Path $root "build\$a-Release\src\platform\windows\bgtv_register.exe") "$stage\$a"
+    $src = if ($Tip -eq 'rust') { Join-Path $root ('rust\target\' + $(if ($a -eq 'x64') { 'x86_64' } else { 'i686' }) + '-pc-windows-msvc\release') }
+           else { Join-Path $root "build\$a-Release\src\platform\windows" }
+    Copy-Item (Join-Path $src 'bgtv_tsf.dll') "$stage\$a"
+    Copy-Item (Join-Path $src 'bgtv_register.exe') "$stage\$a"
 }
+Write-Host "TIP source: $Tip"
 Copy-Item (Join-Path $root 'docs\USER_GUIDE.md'), (Join-Path $root 'docs\THIRD_PARTY_NOTICES.md') "$stage\docs"
 
 # PE machine check before packaging (0x8664 = x64, 0x014C = x86).

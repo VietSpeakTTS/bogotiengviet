@@ -1,6 +1,6 @@
 # Development registration: stages the x64/x86 TIP + helpers into stage\<tag>\ and registers
 # them machine-wide with ONE elevation prompt. Use -Unregister to remove the product's TIP.
-param([switch]$Unregister, [switch]$Elevated, [string]$Tag = '')
+param([switch]$Unregister, [switch]$Elevated, [string]$Tag = '', [ValidateSet('cpp','rust')] [string]$Source = 'cpp')
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $log = Join-Path $root 'stage\register-log.txt'
@@ -9,8 +9,10 @@ if (-not $Elevated) {
     if (-not $Unregister) {
         foreach ($a in 'x64','x86') {
             $d = Join-Path $root "stage\$Tag\$a"; New-Item -ItemType Directory -Force $d | Out-Null
-            Copy-Item (Join-Path $root "build\$a-Release\src\platform\windows\bgtv_tsf.dll") $d
-            Copy-Item (Join-Path $root "build\$a-Release\src\platform\windows\bgtv_register.exe") $d
+            $src = if ($Source -eq 'rust') { Join-Path $root ("rust\target\" + $(if ($a -eq 'x64') { 'x86_64' } else { 'i686' }) + "-pc-windows-msvc\release") }
+                   else { Join-Path $root "build\$a-Release\src\platform\windows" }
+            Copy-Item (Join-Path $src 'bgtv_tsf.dll') $d
+            Copy-Item (Join-Path $src 'bgtv_register.exe') $d
         }
     }
     Remove-Item $log -ErrorAction SilentlyContinue

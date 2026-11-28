@@ -1,0 +1,24 @@
+[package]
+name = "bgtv-register"
+version = "1.0.0"
+edition = "2021"
+description = "bgtv_register.exe: registers/unregisters/verifies the TSF TIP (Rust port of register/main.cpp)."
+publish = false
+build = "build.rs"
+
+[[bin]]
+name = "bgtv_register"
+path = "src/main.rs"
+# The binary requires elevation (requireAdministrator manifest): no test harness for it.
+test = false
+
+[dependencies]
+bgtv-tsf = { path = "../bgtv-tsf" }
+
+[dependencies.windows]
+version = "0.62.2"
+features = [
+    "Win32_Globalization",
+    "Win32_Storage_FileSystem",
+    "Win32_System_LibraryLoader",
+]

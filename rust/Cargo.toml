@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = ["bgtv-core", "bgtv-tsf", "bgtv-register"]
+
+# Release: whole-program LTO with a single codegen unit. The TIP is mapped into every GUI process,
+# so image size (load time, working set) matters more than raw speed: the per-key work is a few
+# microseconds either way. opt-level "s" measured 608 KB vs 645 KB at 3 (x64 DLL), "z" 587 KB but
+# with loop/inlining pessimisations in the engine, so "s" is the balance.
+# panic stays "unwind" so the COM boundary can catch a panic (catch_unwind -> E_UNEXPECTED)
+# instead of aborting the host application.
+[profile.release]
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+debug = false
+incremental = false

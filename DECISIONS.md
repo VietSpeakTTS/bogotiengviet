@@ -40,3 +40,9 @@ Người dùng yêu cầu thêm tab 'Chụp ảnh' sau 'Cài đặt' (lệch kh�
 - Bản dịch do AI làm từ bảng tiếng Anh, chưa có người bản ngữ duyệt. Script đã kiểm tra khóa, escape, printf và khoảng trắng đầu/cuối. Riêng zh/ko/fr cố ý khác khoảng trắng theo chính tả từng tiếng.
 - Không làm tiếng Ả Rập/RTL vì giao diện Direct2D tự vẽ chưa hỗ trợ bố cục phải-sang-trái.
 - Tên ngôn ngữ luôn hiện bằng chính tiếng đó (không qua TR).
+
+## D-USR-13 (2026-11-28) — Lõi gõ + bộ gõ TSF viết lại bằng Rust
+- rust\bgtv-core: port 1:1 của src\core (253/253 golden, 11 property tests, khớp 80.000/80.000 ca vi sai với bgtv_golden.exe C++).
+- rust\bgtv-tsf (bgtv_tsf.dll x64/x86, windows-rs 0.62) + rust\bgtv-register (bgtv_register.exe): cùng CLSID/profile/compartment GUID, cùng snapshot JSON, cùng IPC broker → thay thế trực tiếp DLL C++. Giao diện enkey.exe vẫn là C++.
+- Kiểm thử thật với DLL Rust: Notepad x64 37/38, Notepad x86 37/38 (lỗi duy nhất là ca click chuột khi đang soạn — giống bản C++), WordPad 15/15, Chrome 15/15.
+- scripts\package.ps1 mặc định -Tip rust; -Tip cpp để đóng gói DLL C++ cũ. DLL Rust lớn hơn (~608 KB so với ~453 KB x64) do static CRT + windows-rs; hiệu năng phím tương đương (mã native cả hai).
