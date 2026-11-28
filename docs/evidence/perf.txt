@@ -1,0 +1,6 @@
+Machine: AMD Ryzen 7 2700 Eight-Core Processor, 16 logical CPUs, RAM 15.9 GB, Windows build 19042
+Home open (process start -> main window visible), 10 runs, ms: 137, 78, 77, 74, 81, 76, 78, 77, 79, 76
+  first(cold-ish)=137 median=77 p95~max=137
+Tray (Home closed): private bytes 3.6 MiB, working set 16.9 MiB
+CPU idle in tray over 60 s: 0 % of total CPU (0 ms CPU time)
+Home open: private bytes 35.1 MiB, working set 30.6 MiB

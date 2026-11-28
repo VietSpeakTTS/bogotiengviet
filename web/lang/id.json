@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "code": "id",
+    "native": "Bahasa Indonesia",
+    "locale": "id_ID"
+  },
+  "strings": {
+    "site_tagline": "Keyboard bahasa Vietnam",
+    "nav_features": "Fitur",
+    "nav_guide": "Panduan penggunaan",
+    "nav_install": "Instalasi",
+    "nav_faq": "Tanya jawab",
+    "nav_download": "Unduh",
+    "lang_label": "Bahasa",
+    "menu": "Menu",
+    "skip": "Langsung ke konten",
+    "breadcrumb_home": "Beranda",
+    "hero_kicker": "Én Key — Keyboard bahasa Vietnam",
+    "hero_title_1": "Mengetik bahasa Vietnam.",
+    "hero_title_2": "Bekerja lebih ringkas.",
+    "hero_sub": "Telex, VNI, dan alat praktis untuk bekerja di Windows.",
+    "cta_download": "Unduh untuk Windows",
+    "cta_guide": "Lihat panduan",
+    "cta_meta": "Versi {version} · Windows 10/11 64-bit · {size}",
+    "hero_caption": "Petunjuk visual. Singkatan sesuai keinginan. Pengaturan per aplikasi.",
+    "home_feat_title": "Semua yang Anda butuhkan untuk mengetik bahasa Vietnam",
+    "home_feat_sub": "Metode input yang berjalan sesuai standar Windows, plus alat kecil yang Anda pakai setiap hari.",
+    "home_feat_more": "Lihat semua fitur",
+    "shot_kicker": "Alat layar",
+    "shot_title_1": "Tangkap dan beri catatan.",
+    "shot_title_2": "Langsung di layar.",
+    "shot_desc": "Pilih area, beri tanda, ambil warna, dan sematkan gambar dalam satu alat.",
+    "shot_more": "Cara memakai alat tangkapan layar",
+    "privacy_title": "Privat secara default",
+    "privacy_text": "Én Key tidak merekam tombol yang Anda ketik. Inti pengetikan bekerja sepenuhnya offline dan tidak mengirim teks, clipboard, atau tangkapan layar ke mana pun.",
+    "start_title": "Mulai dengan Én Key",
+    "start_sub": "Unduh penginstal. Instal. Pilih Telex atau VNI.",
+    "start_install": "Panduan instalasi",
+    "start_faq": "Tanya jawab",
+    "mock_vi_on": "Bahasa Vietnam aktif",
+    "mock_guide": "Panduan mengetik",
+    "mock_macro": "Singkatan",
+    "mock_try": "Coba",
+    "mock_speech": "Suara",
+    "mock_read_space": "Baca setelah Space",
+    "mock_voice": "Suara:",
+    "mock_voice_val": "Windows SAPI",
+    "mock_per_app": "Per aplikasi",
+    "mock_manage": "Kelola",
+    "mock_per_app_hint": "Tekan Ctrl + Alt + U saat berada di sebuah aplikasi untuk membuka pengaturan khusus aplikasi itu.",
+    "mock_pixel": "Piksel & warna",
+    "mock_pixel_color": "Warna piksel",
+    "mock_palette": "Palet",
+    "mock_copy": "Salin",
+    "mock_save": "Simpan",
+    "mock_shot_hint": "Ctrl+C: Salin gambar · Ctrl+S: Simpan · F3: Sematkan · Esc: Keluar",
+    "features_title": "Fitur Én Key",
+    "features_sub": "Keyboard bahasa Vietnam yang berjalan seperti keyboard Windows asli, lengkap dengan singkatan, latihan mengetik, profil per aplikasi, suara, dan alat tangkapan layar.",
+    "guide_title": "Panduan penggunaan",
+    "guide_sub": "Semua yang bisa dilakukan Én Key dan cara memakai setiap fiturnya.",
+    "install_title": "Instal Én Key",
+    "install_sub": "Instalasi sekitar satu menit. Penginstal mendaftarkan metode input ke Windows untuk aplikasi 64-bit dan 32-bit.",
+    "faq_title": "Tanya jawab",
+    "faq_sub": "Pertanyaan umum seputar instalasi dan mengetik bahasa Vietnam dengan Én Key.",
+    "download_title": "Unduh Én Key untuk Windows",
+    "download_sub": "Penginstal resmi, diunduh langsung dari bogotiengviet.com.",
+    "download_btn": "Unduh penginstal",
+    "download_file": "File",
+    "download_version": "Versi",
+    "download_size": "Ukuran",
+    "download_req": "Persyaratan",
+    "download_req_val": "Windows 10 atau Windows 11, 64-bit (x64). Perlu hak administrator saat instalasi.",
+    "download_sha": "SHA-256",
+    "download_note": "Windows SmartScreen mungkin menampilkan peringatan saat menjalankan penginstal baru. Jalankan hanya file yang diunduh dari bogotiengviet.com, periksa kode SHA-256 bila perlu, lalu pilih \"Info selengkapnya\" › \"Tetap jalankan\".",
+    "download_unavailable": "Penginstal sedang diperbarui. Silakan kembali lagi nanti.",
+    "download_next": "Setelah selesai mengunduh, ikuti panduan instalasi.",
+    "toc": "Di halaman ini",
+    "back_top": "Kembali ke atas",
+    "footer_privacy": "Tanpa iklan. Tanpa pelacakan. Tanpa mengirim data ketikan.",
+    "footer_product": "Produk",
+    "footer_help": "Bantuan",
+    "notfound_title": "Halaman tidak ditemukan",
+    "notfound_text": "Halaman yang Anda cari tidak ada atau telah dipindahkan.",
+    "notfound_home": "Kembali ke beranda",
+    "seo_home_title": "Én Key - Keyboard Bahasa Vietnam untuk Windows (Telex, VNI)",
+    "seo_home_desc": "Én Key, keyboard bahasa Vietnam untuk Windows 10/11: Telex, VNI, koreksi kata Inggris otomatis, singkatan, latihan mengetik, dan tangkapan layar. Offline.",
+    "seo_features_title": "Fitur Én Key - Keyboard Bahasa Vietnam untuk Windows",
+    "seo_features_desc": "Fitur lengkap Én Key: metode input TSF, Telex/VNI, cek ejaan suku kata, singkatan SQLite, latihan mengetik, profil aplikasi, suara, dan ambil kode warna.",
+    "seo_guide_title": "Panduan Én Key - Cara Mengetik Bahasa Vietnam",
+    "seo_guide_desc": "Panduan lengkap Én Key: mengetik Telex dan VNI, penempatan tanda, campur bahasa Inggris, singkatan, latihan mengetik, profil aplikasi, dan tangkapan layar.",
+    "seo_install_title": "Cara Instal Én Key di Windows 10/11",
+    "seo_install_desc": "Langkah mengunduh dan menginstal Én Key, menambahkannya ke daftar keyboard Windows, memilih dengan Win + Space, memperbarui, dan mencopot instalasi.",
+    "seo_faq_title": "Tanya Jawab - Én Key Keyboard Bahasa Vietnam",
+    "seo_faq_desc": "Solusi tanda ganda saat mengetik, pemakaian bersama UniKey/EVKey, peringatan SmartScreen, tombol PrintScreen, mengetik Inggris, cadangan data, dan privasi.",
+    "seo_download_title": "Unduh Én Key 1.0.0 untuk Windows - Keyboard Vietnam",
+    "seo_download_desc": "Unduh penginstal resmi Én Key untuk Windows 10/11 64-bit, lengkap dengan kode SHA-256 untuk memverifikasi file.",
+    "gallery_title": "Tampilan aplikasi",
+    "gallery_sub": "Tangkapan layar asli Én Key 1.0.0 (antarmuka bahasa Vietnam; aplikasi mendukung 11 bahasa).",
+    "shot_overview": "Beranda",
+    "shot_typing": "Pengetikan",
+    "shot_learn": "Latihan mengetik",
+    "shot_learn_style": "Gaya bilah panduan",
+    "shot_macros": "Singkatan",
+    "shot_apps": "Profil per aplikasi",
+    "shot_settings": "Pengaturan umum",
+    "shot_settings_capture": "Pengaturan tangkapan layar",
+    "shot_settings_speech": "Suara",
+    "shot_settings_convert": "Konversi pengodean"
+  },
+  "features": [
+    {
+      "slug": "bo-go",
+      "icon": "keyboard",
+      "title": "Keyboard bahasa Vietnam standar Windows",
+      "summary": "Berjalan seperti keyboard Windows asli (TSF), untuk aplikasi 64-bit maupun 32-bit.",
+      "body": "<ul><li>Pilih dengan <kbd>Win</kbd> + <kbd>Space</kbd> seperti keyboard lainnya; tanpa mencegat tombol lewat hook.</li><li>Metode ketik: Telex, VNI, Simple Telex, VIQR.</li><li>Penempatan tanda gaya lama (hòa, thúy) atau gaya baru (hoà, thuý).</li><li>Tanda fleksibel: boleh diketik di tengah atau di akhir kata (<code>tieesng</code>, <code>tieengs</code> → tiếng).</li><li>Backspace menghapus tepat satu huruf yang tampil, tanpa membuat tanda melompat.</li><li>Otomatis mati di kolom kata sandi; Shift + angka, @ … selalu menghasilkan karakter yang benar.</li><li>Beralih Vietnam/Inggris dengan <kbd>Ctrl</kbd> + <kbd>Shift</kbd>, <kbd>Alt</kbd> + <kbd>Z</kbd>, atau tombol VI/EN di taskbar.</li></ul>"
+    },
+    {
+      "slug": "chinh-ta",
+      "icon": "spell",
+      "title": "Campur bahasa Inggris tanpa mematikan keyboard",
+      "summary": "Memeriksa struktur suku kata dan mengembalikan huruf yang Anda ketik jika itu bukan bahasa Vietnam.",
+      "body": "<ul><li>Tanda hanya diberikan jika suku kata bisa berupa bahasa Vietnam.</li><li>Mengembalikan tombol yang diketik saat mengetik (<code>dơnl</code> → downl) dan saat menekan Space (office, power, coins, user, law…).</li><li>Ulangi tombol untuk membatalkan tanda: <code>mixx</code> → mix, <code>dowwnload</code> → download.</li><li>Kamus bahasa Inggris kecil plus daftar suku kata Vietnam yang dilindungi: more, post tetap bahasa Inggris; hair → hải, queen → quên tetap bahasa Vietnam.</li><li>Konteks kalimat Inggris: setelah kata yang pasti bahasa Inggris, kata pendek yang ambigu tetap bahasa Inggris (\"I love this game\").</li></ul>"
+    },
+    {
+      "slug": "viet-tat",
+      "icon": "caps",
+      "title": "Singkatan HURUF KAPITAL",
+      "summary": "Ketik cepat singkatan seperti HĐND, UBĐ, ĐHQG tanpa dikembalikan ke huruf asli.",
+      "body": "<ul><li><code>HDDND</code> → HĐND, <code>UBDD</code> → UBĐ, <code>BCHTUW</code> → BCHTƯ, <code>DDHQG</code> → ĐHQG.</li><li>Berlaku untuk kata berhuruf kapital semua sepanjang 2–8 huruf, tanpa tanda nada.</li><li>Dapat diaktifkan/dinonaktifkan di halaman Pengetikan.</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "icon": "macro",
+      "title": "Singkatan",
+      "summary": "Kamus singkatan tersimpan di SQLite, berlaku global atau khusus per aplikasi.",
+      "body": "<ul><li>Tambah, ubah, hapus, aktifkan/nonaktifkan tiap entri; cakupan global atau per aplikasi.</li><li>Tombol pemicu: Space, Enter, Tab, tanda baca; peka huruf besar/kecil atau menyesuaikan huruf kapital otomatis.</li><li>Cari dan filter; impor JSON/TXT dengan pratinjau dan penanganan duplikat; ekspor ke JSON UTF-8.</li><li>Contoh: <code>tphcm</code> + Space → thành phố hồ chí minh.</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "icon": "learn",
+      "title": "Latihan mengetik dan bilah panduan",
+      "summary": "Bilah panduan menampilkan cara mengetik tepat di samping kursor, plus 13 latihan dengan penilaian.",
+      "body": "<ul><li>Ketik \"a\" dan langsung terlihat ă â à ả ã á ạ beserta cara mengetiknya, di semua aplikasi, tanpa mengambil fokus.</li><li>Atur warna (palet, HEX, RGB), ukuran huruf, font, jarak, sudut membulat, opasitas; 4 gaya siap pakai; peringatan kontras.</li><li>13 latihan: vokal, tanda nada, kata, kalimat, paragraf, teks panjang 1/2/5 menit.</li><li>Perbandingan per karakter, skor skala 100, pengatur waktu, WPM, akurasi, dan statistik tersimpan.</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "icon": "apps",
+      "title": "Profil per aplikasi",
+      "summary": "Setiap aplikasi bisa punya pengaturan sendiri; buka cepat dengan Ctrl + Alt + U.",
+      "body": "<ul><li>Aktifkan/nonaktifkan bahasa Vietnam, metode ketik, panduan, singkatan, pembacaan kata, atau kecualikan sepenuhnya untuk tiap aplikasi.</li><li>Dikenali dari nama file EXE, path lengkap, atau package aplikasi Store.</li><li><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd> langsung membuka profil aplikasi yang sedang dipakai.</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "icon": "speech",
+      "title": "Suara",
+      "summary": "Membacakan kata yang baru diketik setelah Space, membantu memeriksa ejaan lewat pendengaran.",
+      "body": "<ul><li>Hanya membaca kata yang sudah final setelah Space (setelah singkatan, tanda, huruf kapital).</li><li>Memakai suara Windows SAPI yang ada di komputer atau HTTP gateway; kunci API dienkripsi dengan DPAPI.</li><li>Atur kecepatan, volume; uji suara; periksa koneksi. Saat dimatikan, tidak ada yang dikirim.</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "icon": "camera",
+      "title": "Tangkapan layar dan anotasi",
+      "summary": "Pilih area, gambar anotasi, ukur piksel, ambil kode warna, dan sematkan gambar mengambang di layar.",
+      "body": "<ul><li><kbd>PrintScreen</kbd> untuk menangkap, <kbd>Shift</kbd> + <kbd>PrintScreen</kbd> untuk memilih area lalu langsung menyimpan.</li><li>Seret mouse untuk memilih area atau klik untuk memilih jendela; 8 pegangan pengubah ukuran; label ukuran asli.</li><li>Pena, panah, persegi, elips, teks (ketik bahasa Vietnam langsung di gambar), sorotan, mosaik; urungkan/ulangi.</li><li>Panel \"Piksel & warna\": kaca pembesar 4×/8×/16×, koordinat, kode warna HEX/RGB/HSL/HSV; penggaris; pipet warna; palet favorit.</li><li>Salin gambar, simpan PNG/JPEG/BMP, sematkan gambar mengambang di layar.</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "icon": "tools",
+      "title": "Utilitas lainnya",
+      "summary": "Konversi pengodean, penyusun mengambang, cadangan, 11 bahasa antarmuka, dan menu tray lengkap.",
+      "body": "<ul><li>Konversi teks antara Unicode prakomposisi (NFC), Unicode dekomposisi (NFD), dan VIQR.</li><li>Penyusun mengambang: ketik di jendela terpisah lalu Salin Unicode untuk aplikasi yang sulit kompatibel.</li><li>Cadangkan / pulihkan pengaturan dan kamus; ekspor informasi diagnostik.</li><li>Antarmuka 11 bahasa, berganti seketika tanpa memulai ulang.</li><li>Berjalan saat Windows dimulai, diminimalkan ke system tray, bunyi saat beralih Vietnam/Inggris.</li></ul>"
+    }
+  ],
+  "guide": [
+    {
+      "slug": "bat-dau",
+      "title": "Mulai cepat",
+      "body": "<ol><li>Instal Én Key sesuai <a href=\"{install}\">panduan instalasi</a>.</li><li>Tekan <kbd>Win</kbd> + <kbd>Space</kbd> dan pilih <strong>Bộ gõ tiếng Việt</strong> (keyboard bahasa Vietnam).</li><li>Lihat ikon <strong>VI/EN</strong> di taskbar: VI berarti mengetik bahasa Vietnam, EN berarti bahasa Inggris. Klik untuk beralih.</li><li>Coba mengetik di kotak <strong>Coba</strong> pada halaman Beranda Én Key.</li></ol><p>Jika komputer sedang menjalankan UniKey, EVKey, atau keyboard Vietnam lain, matikan (atau alihkan ke mode E) agar dua metode input tidak memproses tombol yang sama — ini penyebab umum kesalahan \"naày\", \"tiêếng\".</p>"
+    },
+    {
+      "slug": "doi-viet-anh",
+      "title": "Mengaktifkan, menonaktifkan, dan beralih Vietnam/Inggris",
+      "body": "<ul><li><kbd>Ctrl</kbd> + <kbd>Shift</kbd>: tekan lalu lepas, tanpa tombol lain. Kombinasi seperti <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> tidak mengubah mode.</li><li>Bisa diganti menjadi <kbd>Alt</kbd> + <kbd>Z</kbd> atau tanpa pintasan, di <strong>Pengaturan › Umum</strong>.</li><li>Sakelar <strong>Bahasa Vietnam aktif</strong> di halaman Beranda dan menu tray juga dapat mengaktifkan/menonaktifkan.</li><li>Opsi bunyi saat beralih Vietnam/Inggris.</li></ul>"
+    },
+    {
+      "slug": "telex-vni",
+      "title": "Mengetik Telex dan VNI",
+      "body": "<table><thead><tr><th>Hasil</th><th>Telex</th><th>VNI</th></tr></thead><tbody><tr><td>â ê ô</td><td><code>aa ee oo</code></td><td><code>a6 e6 o6</code></td></tr><tr><td>ă ơ ư</td><td><code>aw ow uw</code></td><td><code>a8 o7 u7</code></td></tr><tr><td>đ</td><td><code>dd</code></td><td><code>d9</code></td></tr><tr><td>sắc huyền hỏi ngã nặng (lima tanda nada)</td><td><code>s f r x j</code></td><td><code>1 2 3 4 5</code></td></tr><tr><td>hapus tanda nada</td><td><code>z</code></td><td><code>0</code></td></tr></tbody></table><p>Pilih metode ketik di halaman Beranda (Telex/VNI) atau halaman <strong>Pengetikan</strong> (termasuk Simple Telex dan VIQR).</p>"
+    },
+    {
+      "slug": "dat-dau",
+      "title": "Penempatan tanda fleksibel",
+      "body": "<ul><li>Tanda nada boleh diketik di tengah atau di akhir kata: <code>tieengs</code>, <code>tieesng</code> → tiếng; <code>hoafng</code>, <code>hoangf</code> → hoàng.</li><li>Pilih penempatan tanda gaya lama (hòa, thúy) atau gaya baru (hoà, thuý) di halaman Pengetikan.</li><li>Ketik ulang tombol tanda untuk membatalkannya dan kembali ke huruf asli: <code>mixx</code> → mix, <code>gooogle</code> → google.</li><li>Backspace menghapus tepat satu huruf yang tampil: <code>tiếng</code> → <code>tiến</code>.</li></ul>"
+    },
+    {
+      "slug": "tieng-anh",
+      "title": "Campur bahasa Inggris",
+      "body": "<p>Én Key memeriksa struktur suku kata. Jika yang Anda ketik tidak mungkin bahasa Vietnam, keyboard otomatis mengembalikan tombol yang diketik:</p><ul><li>Saat mengetik: <code>dơnl</code> → downl.</li><li>Saat menekan Space: office, power, coins, user, law… tetap utuh.</li><li>Tombol nada ganda di tengah kata (office, current, tariff) tidak lagi menghilangkan huruf.</li></ul><p>Kamus bahasa Inggris kecil membantu mempertahankan kata seperti more, post. Suku kata Vietnam yang umum dilindungi, sehingga hair → hải, queen → quên, this → thí tetap menjadi bahasa Vietnam.</p><p>Di dalam kalimat bahasa Inggris (setelah kata yang pasti bahasa Inggris), kata pendek yang ambigu tetap bahasa Inggris, misalnya \"I love this game\". Konteks berakhir saat bertemu kata Vietnam, Enter, tanda . ! ? atau tombol navigasi.</p>"
+    },
+    {
+      "slug": "viet-tat-chu-hoa",
+      "title": "Singkatan HURUF KAPITAL",
+      "body": "<p>Ketik kata dengan huruf kapital semua; tanda topi dan đ tetap diterapkan, sedangkan kata dipertahankan saat menekan Space:</p><ul><li><code>HDDND</code> → HĐND</li><li><code>UBDD</code> → UBĐ</li><li><code>BCHTUW</code> → BCHTƯ</li><li><code>DDHQG</code> → ĐHQG</li></ul><p>Berlaku untuk kata 2–8 huruf, tanpa tanda nada, dan bukan kata bahasa Inggris. Aktifkan/nonaktifkan di halaman Pengetikan.</p>"
+    },
+    {
+      "slug": "tuy-chon-go",
+      "title": "Opsi pengetikan",
+      "body": "<p>Halaman <strong>Pengetikan</strong> memiliki opsi berikut (semuanya bisa diaktifkan/dinonaktifkan):</p><ul><li>Quick Telex: <code>cc</code> → ch, <code>nn</code> → ng, <code>tt</code> → th…</li><li><code>w</code> berdiri sendiri → ư; tombol <kbd>[</kbd> <kbd>]</kbd> → ư ơ.</li><li>Izinkan akhiran k (Đắk Lắk).</li><li>Pertahankan kata HURUF KAPITAL seperti API.</li><li>Kapitalisasi otomatis huruf awal kalimat.</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "title": "Singkatan",
+      "body": "<ol><li>Buka halaman <strong>Singkatan</strong>, klik <strong>Tambah</strong>.</li><li>Masukkan singkatan (misalnya <code>tphcm</code>) dan teks lengkapnya (thành phố hồ chí minh).</li><li>Pilih cakupan: global atau satu aplikasi; pilih tombol pemicu (Space, Enter, Tab, tanda baca).</li></ol><ul><li>Opsi peka huruf besar/kecil atau menyesuaikan huruf kapital (TPHCM → THÀNH PHỐ HỒ CHÍ MINH).</li><li><strong>Impor</strong> dari file JSON atau TXT (tiap baris <code>khóa=giá trị</code>), dengan pratinjau dan penanganan duplikat; <strong>Ekspor</strong> ke JSON UTF-8.</li><li>Aktifkan/nonaktifkan semua singkatan di halaman Beranda atau menu tray.</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "title": "Bilah panduan dan latihan mengetik",
+      "body": "<p>Aktifkan <strong>Panduan mengetik</strong> di halaman Beranda. Saat Anda mengetik, bilah kecil muncul di samping kursor berisi huruf yang bisa dibentuk dan cara mengetiknya, misalnya <code>ơ = o + w</code>, <code>ô = o + o</code>. Bilah ini tidak mengambil fokus aplikasi.</p><ul><li>Halaman <strong>Latihan</strong> › Tampilan: atur warna, ukuran huruf, font, tebal, jarak, sudut membulat, opasitas; pilih salah satu dari 4 gaya siap pakai; pratinjau langsung; peringatan jika kontras rendah.</li><li>Halaman <strong>Latihan</strong> › Latihan: 13 latihan mulai dari vokal, tanda nada, hingga paragraf dan teks panjang 1/2/5 menit. Hasil mencakup skor skala 100, WPM, akurasi; statistik disimpan.</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "title": "Pengaturan per aplikasi",
+      "body": "<p>Buka halaman <strong>Aplikasi</strong>, atau tekan <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd> saat berada di aplikasi yang ingin diatur.</p><ul><li>Aplikasi dikenali dari nama file EXE, path lengkap, atau package family.</li><li>Pengaturan khusus: kecualikan sepenuhnya, aktifkan/nonaktifkan bahasa Vietnam, metode ketik, panduan mengetik, singkatan, pembacaan kata.</li><li>Jalur input: default-nya Otomatis (TSF). Untuk kolom input yang sulit kompatibel, pilih Penyusun mengambang. Mode Hook kompatibilitas belum tersedia di versi ini.</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "title": "Suara",
+      "body": "<p>Aktifkan <strong>Baca setelah Space</strong> agar Én Key membacakan kata yang baru diketik. Hanya kata yang sudah final setelah Space yang dibacakan.</p><ul><li><strong>Windows SAPI</strong>: memakai suara yang ada di komputer. Perlu menginstal suara Vietnamese di Pengaturan Windows › Waktu &amp; bahasa › Ucapan.</li><li><strong>HTTP gateway</strong>: layanan pembaca melalui https. Kunci API dienkripsi dengan DPAPI per akun Windows, tidak disimpan sebagai teks biasa.</li><li>Atur kecepatan, volume, uji suara, dan periksa koneksi di <strong>Pengaturan › Suara</strong>.</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "title": "Tangkapan layar",
+      "body": "<p>Tekan <kbd>PrintScreen</kbd>, klik tombol <strong>Tangkapan layar</strong> di Én Key, atau pilih dari menu tray. Layar \"dibekukan\" agar Anda bisa memilih area.</p><ul><li>Seret mouse untuk memilih area, atau klik untuk memilih seluruh jendela. Seret 8 pegangan untuk mengubah ukuran; label menampilkan ukuran piksel asli.</li><li>Bilah alat: pena, panah, persegi, elips, teks, sorotan, mosaik (buram). Teks bisa diketik dalam bahasa Vietnam langsung di bingkai garis putus-putus transparan.</li><li>Pilih, pindahkan, ubah ukuran, hapus anotasi; <kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> untuk urungkan/ulangi.</li><li>Atur warna garis, ketebalan, ukuran huruf, intensitas sorotan, ukuran kotak mosaik.</li></ul><table><thead><tr><th>Tombol</th><th>Fungsi</th></tr></thead><tbody><tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>Salin gambar</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>Simpan sebagai file</td></tr><tr><td><kbd>F3</kbd></td><td>Sematkan gambar mengambang di layar</td></tr><tr><td><kbd>Enter</kbd></td><td>Salin lalu tutup</td></tr><tr><td><kbd>Esc</kbd></td><td>Keluar</td></tr><tr><td><kbd>Shift</kbd> + <kbd>PrintScreen</kbd></td><td>Pilih area lalu langsung simpan ke folder</td></tr></tbody></table><p>Semua tombol dapat diubah di <strong>Pengaturan › Tangkapan layar</strong>, beserta folder penyimpanan, format PNG/JPEG/BMP, kualitas JPEG, dan pola nama file.</p><p>Di Windows 11, jika tombol PrintScreen membuka Snipping Tool, matikan \"Gunakan tombol Print screen untuk membuka pengambilan layar\" (Use the Print screen key to open screen capture) di Pengaturan Windows › Aksesibilitas › Keyboard, atau ubah tombol tangkap di Én Key.</p>"
+    },
+    {
+      "slug": "ma-mau",
+      "title": "Piksel, warna, dan gambar sematan",
+      "body": "<ul><li>Panel <strong>Piksel &amp; warna</strong>: kaca pembesar 4×/8×/16× (gulir mouse untuk mengganti), koordinat X/Y, kode warna HEX/RGB/HSL/HSV, dan tombol salin.</li><li>Penggaris piksel berupa garis lurus atau persegi; pipet warna.</li><li>Palet favorit tersimpan: tambah, ganti nama, urutkan, hapus, pakai sebagai warna garis.</li><li><strong>Ambil kode warna</strong> dari menu tray: klik titik mana saja di layar untuk menyalin kode warnanya.</li><li>Gambar sematan mengambang di atas semua jendela: seret untuk memindahkan, gulir mouse untuk memperbesar/memperkecil, klik kanan untuk menyalin, menyimpan, atau menutup.</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "title": "Konversi pengodean dan penyusun mengambang",
+      "body": "<ul><li><strong>Pengaturan › Konverter pengodean</strong>: konversi teks antara Unicode prakomposisi (NFC), Unicode dekomposisi (NFD), dan VIQR. Clipboard tidak berubah sampai Anda mengklik Salin hasil.</li><li><strong>Penyusun mengambang</strong> (menu tray): ketik di jendela terpisah, klik Salin Unicode, lalu tempel ke aplikasi yang tidak menerima metode input.</li></ul>"
+    },
+    {
+      "slug": "cai-dat",
+      "title": "Pengaturan, bahasa, dan cadangan",
+      "body": "<ul><li><strong>Pengaturan › Umum</strong>: berjalan saat Windows dimulai, minimalkan ke tray saat ditutup, notifikasi, tombol beralih Vietnam/Inggris, dan <strong>Bahasa antarmuka</strong> (11 bahasa, berganti seketika).</li><li><strong>Pengaturan › Cadangan</strong>: cadangkan dan pulihkan pengaturan beserta kamus singkatan.</li><li><strong>Pengaturan › Diagnostik</strong>: ekspor informasi teknis saat perlu melaporkan masalah (tanpa isi ketikan Anda).</li><li>Data tersimpan di <code>%LOCALAPPDATA%\\BoGoTiengViet\\data\\bogotiengviet.db</code>.</li></ul>"
+    },
+    {
+      "slug": "menu-khay",
+      "title": "Menu system tray",
+      "body": "<p>Tombol X hanya meminimalkan Én Key ke system tray. Klik kanan ikon di tray untuk:</p><ul><li>Mengaktifkan bahasa Vietnam; memilih Telex/VNI; mengaktifkan panduan mengetik, singkatan, suara.</li><li>Membuka penyusun mengambang, tangkapan layar, ambil kode warna, menutup gambar sematan.</li><li>Membuka pengaturan, situs web resmi, jendela tentang.</li><li>Memulai ulang atau <strong>Keluar sepenuhnya</strong>.</li></ul>"
+    },
+    {
+      "slug": "rieng-tu",
+      "title": "Privasi dan keamanan",
+      "body": "<ul><li>Én Key tidak merekam tombol yang Anda ketik dan tidak menyimpan log isi ketikan.</li><li>Inti pengetikan bekerja offline; tidak mengirim teks, clipboard, atau tangkapan layar.</li><li>Hanya jika Anda mengaktifkan HTTP gateway untuk suara, kata yang sudah final dikirim ke alamat yang Anda atur.</li><li>Kunci API dienkripsi dengan DPAPI; otomatis mati di kolom kata sandi.</li></ul>"
+    }
+  ],
+  "install": [
+    {
+      "slug": "yeu-cau",
+      "title": "Persyaratan sistem",
+      "body": "<ul><li>Windows 10 atau Windows 11, versi 64-bit (x64).</li><li>Hak administrator untuk mendaftarkan metode input ke Windows.</li><li>Ruang kosong sekitar 10 MB.</li></ul>"
+    },
+    {
+      "slug": "tai-ve",
+      "title": "1. Unduh penginstal",
+      "body": "<p>Unduh <code>{file}</code> di <a href=\"{download}\">halaman unduhan</a>. Unduh hanya dari bogotiengviet.com. Anda bisa mencocokkan kode SHA-256 di halaman unduhan dengan file yang diunduh.</p>"
+    },
+    {
+      "slug": "chay-bo-cai",
+      "title": "2. Jalankan penginstal",
+      "body": "<ol><li>Buka file yang baru diunduh dan izinkan perubahan (UAC).</li><li>Jika Windows SmartScreen memberi peringatan, pilih <strong>Info selengkapnya</strong> › <strong>Tetap jalankan</strong>.</li><li>Biarkan opsi <strong>Tambahkan Én Key ke daftar keyboard saya</strong> tetap dicentang. Penginstal tidak otomatis menjadikan Én Key keyboard default.</li><li>Klik Instal dan tunggu hingga selesai. Penginstal mendaftarkan metode input untuk aplikasi 64-bit dan 32-bit.</li></ol>"
+    },
+    {
+      "slug": "chon-bo-go",
+      "title": "3. Pilih keyboard",
+      "body": "<ol><li>Tekan <kbd>Win</kbd> + <kbd>Space</kbd> dan pilih <strong>Bộ gõ tiếng Việt</strong> (keyboard bahasa Vietnam).</li><li>Ikon <strong>VI/EN</strong> muncul di taskbar. VI berarti sedang mengetik bahasa Vietnam.</li><li>Matikan UniKey, EVKey, atau keyboard Vietnam lain jika sedang berjalan.</li><li>Buka Én Key, pilih Telex atau VNI di halaman Beranda, lalu coba mengetik.</li></ol>"
+    },
+    {
+      "slug": "nang-cap",
+      "title": "Memperbarui",
+      "body": "<p>Jalankan penginstal versi baru di atas versi lama. Penginstal otomatis menutup Én Key yang sedang berjalan; kamus singkatan, profil aplikasi, dan pengaturan tetap dipertahankan.</p>"
+    },
+    {
+      "slug": "go-cai-dat",
+      "title": "Mencopot instalasi",
+      "body": "<ol><li>Buka Pengaturan Windows › Aplikasi, pilih <strong>Én Key - Bộ gõ tiếng Việt</strong> › Copot instalasi.</li><li>Pada pertanyaan terakhir, pilih simpan data (default) atau hapus data akun yang sedang dicopot.</li></ol><p>Pencopot instalasi menghapus bersih pendaftaran metode input dan tidak menyentuh keyboard lain.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Apakah Én Key bisa berjalan bersama UniKey atau EVKey?",
+      "a": "Sebaiknya jangan dijalankan bersamaan. Dua metode input yang memproses tombol yang sama akan menimbulkan kesalahan seperti \"naày\", \"tiêếng\". Matikan metode input lainnya atau alihkan ke mode E (bahasa Inggris)."
+    },
+    {
+      "q": "Mengapa Windows menampilkan peringatan SmartScreen saat instalasi?",
+      "a": "SmartScreen biasanya memperingatkan perangkat lunak yang baru dirilis dan belum banyak diunduh. Pastikan file diunduh dari bogotiengviet.com, cocokkan kode SHA-256 di halaman unduhan, lalu pilih \"Info selengkapnya\" › \"Tetap jalankan\"."
+    },
+    {
+      "q": "Én Key tidak muncul saat menekan Win + Space?",
+      "a": "Keyboard ini tampil dengan nama \"Bộ gõ tiếng Việt\". Jika tidak ada, jalankan ulang penginstal dan biarkan opsi \"Tambahkan Én Key ke daftar keyboard saya\" dicentang, atau tambahkan manual di Pengaturan Windows › Waktu & bahasa › Bahasa & wilayah."
+    },
+    {
+      "q": "Apakah harus mematikan keyboard untuk mengetik bahasa Inggris?",
+      "a": "Biasanya tidak. Én Key otomatis mengembalikan huruf yang Anda ketik jika tidak mungkin bahasa Vietnam, dan mempertahankan bahasa Inggris dalam konteks kalimat Inggris. Untuk kata yang ambigu, ulangi tombol tanda (misalnya mixx → mix) atau tekan Ctrl + Shift untuk beralih ke EN."
+    },
+    {
+      "q": "Tombol PrintScreen membuka Snipping Tool, bukan Én Key?",
+      "a": "Di Windows 11, matikan \"Gunakan tombol Print screen untuk membuka pengambilan layar\" (Use the Print screen key to open screen capture) di Pengaturan Windows › Aksesibilitas › Keyboard, atau ubah tombol tangkap di Pengaturan › Tangkapan layar pada Én Key."
+    },
+    {
+      "q": "Apakah Én Key mengumpulkan data ketikan saya?",
+      "a": "Tidak. Én Key tidak merekam tombol yang diketik, inti pengetikan berjalan offline, dan tidak mengirim teks, clipboard, atau tangkapan layar. Hanya jika Anda sendiri mengaktifkan HTTP gateway untuk suara, kata yang sudah final dikirim ke alamat yang Anda atur."
+    },
+    {
+      "q": "Bagaimana memindahkan kamus singkatan ke komputer lain?",
+      "a": "Gunakan Pengaturan › Cadangan untuk mencadangkan semua pengaturan dan kamus, atau tombol Ekspor di halaman Singkatan untuk mendapatkan file JSON, lalu Impor di komputer baru."
+    },
+    {
+      "q": "Bagaimana jika sebuah aplikasi tidak bisa diketik bahasa Vietnam?",
+      "a": "Tekan Ctrl + Alt + U saat berada di aplikasi tersebut untuk memastikan aplikasi tidak dikecualikan dan bahasa Vietnam aktif. Untuk kolom input yang sulit kompatibel, pilih Jalur input Penyusun mengambang, atau buka Penyusun mengambang dari menu tray, ketik, lalu tempel hasilnya."
+    },
+    {
+      "q": "Bahasa antarmuka apa saja yang didukung Én Key?",
+      "a": "11 bahasa: Tiếng Việt, English, 中文 (简体), Español, Français, Deutsch, Português, Русский, 日本語, 한국어, dan Bahasa Indonesia. Ganti di Pengaturan › Umum."
+    },
+    {
+      "q": "Bagaimana cara keluar sepenuhnya dari Én Key?",
+      "a": "Tombol X hanya meminimalkan Én Key ke system tray. Klik kanan ikon di tray dan pilih \"Keluar sepenuhnya\"."
+    }
+  ]
+}

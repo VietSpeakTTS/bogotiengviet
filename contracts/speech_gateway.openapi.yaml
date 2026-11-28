@@ -1,0 +1,41 @@
+openapi: 3.0.3
+info:
+  title: BoGoTiengViet Speech Gateway Contract
+  version: 1.0.0
+  description: Product-owned integration contract, not a claim about any third-party provider API.
+paths:
+  /v1/speech:
+    post:
+      summary: Synthesize committed Vietnamese text into a PCM WAV response
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [request_id, text, language, format]
+              properties:
+                request_id: {type: string, minLength: 1, maxLength: 96}
+                text: {type: string, minLength: 1, maxLength: 4096}
+                language: {type: string, enum: [vi-VN]}
+                voice: {type: string, maxLength: 200}
+                speed: {type: number, minimum: 0.5, maximum: 2.0, default: 1.0}
+                format: {type: string, enum: [wav_pcm16]}
+      responses:
+        '200':
+          description: RIFF/WAVE PCM16, one or two channels, supported sample rate 8k–48kHz, maximum 10MiB
+          content:
+            audio/wav:
+              schema: {type: string, format: binary}
+        '400': {description: Invalid request; JSON error with non-secret code}
+        '401': {description: Invalid credential}
+        '429': {description: Rate limited; may include Retry-After}
+        '503': {description: Provider unavailable}
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer

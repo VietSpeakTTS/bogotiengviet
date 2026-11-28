@@ -1,0 +1,19 @@
+== Edge 158 textarea (method Telex) ==
+PASS dau cuoi                 keys="tieengs" want="tiếng" got="tiếng"
+PASS dau giua                 keys="tieesng" want="tiếng" got="tiếng"
+PASS space mot lan            keys="vieetj nam " want="việt nam " got="việt nam "
+PASS escape                   keys="dowwnload" want="download" got="download"
+PASS uu tien viet             keys="mix too" want="mĩ tô" got="mĩ tô"
+PASS backspace                keys="tieengs<BS>" want="tiến" got="tiến"
+PASS backspace rebase         keys="tieengs<BS>g" want="tiếng" got="tiếng"
+PASS go tat                   keys="tphcm " want="thành phố hồ chí minh " got="thành phố hồ chí minh "
+PASS duong                    keys="dduowngf" want="đường" got="đường"
+PASS chu hoa                  keys="Nguyeenx" want="Nguyễn" got="Nguyễn"
+PASS dau cau                  keys="xin, chaof." want="xin, chào." got="xin, chào."
+PASS enter                    keys="vieetj\nnam" want="việt
+nam" got="việt
+nam"
+PASS shift so                 keys="abc@gmail.com !#" want="abc@gmail.com !#" got="abc@gmail.com !#"
+PASS chong lap                keys="nafy looix tieengs vieetj" want="này lỗi tiếng việt" got="này lỗi tiếng việt"
+PASS chuot khi dang soan      want="xin chàoX" got="xin chàoX"
+RESULT Edge 158 textarea: 15 passed, 0 failed

@@ -1,0 +1,19 @@
+# Build outputs
+/build/
+/dist/
+/stage/
+*.obj
+*.pdb
+*.ilk
+.vs/
+*.user
+
+# Website runtime data and binaries (installer is published as a release asset / uploaded to the server)
+/web/data/*.sqlite
+/web/data/*.sqlite-*
+/web/downloads/*.exe
+
+# Local
+*.log
+Thumbs.db
+desktop.ini

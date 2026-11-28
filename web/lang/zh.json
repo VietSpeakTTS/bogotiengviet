@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "code": "zh",
+    "native": "中文 (简体)",
+    "locale": "zh_CN"
+  },
+  "strings": {
+    "site_tagline": "越南语输入法",
+    "nav_features": "功能",
+    "nav_guide": "使用指南",
+    "nav_install": "安装",
+    "nav_faq": "常见问题",
+    "nav_download": "下载",
+    "lang_label": "语言",
+    "menu": "菜单",
+    "skip": "跳到正文",
+    "breadcrumb_home": "首页",
+    "hero_kicker": "Én Key — 越南语输入法",
+    "hero_title_1": "轻松输入越南语。",
+    "hero_title_2": "工作更高效。",
+    "hero_sub": "支持 Telex、VNI，并附带实用的 Windows 办公小工具。",
+    "cta_download": "下载 Windows 版",
+    "cta_guide": "查看指南",
+    "cta_meta": "版本 {version} · Windows 10/11 64 位 · {size}",
+    "hero_caption": "直观的输入提示。随心定制缩写。按应用程序单独设置。",
+    "home_feat_title": "输入越南语所需的一切",
+    "home_feat_sub": "一款遵循 Windows 标准的输入法，外加您每天都会用到的小工具。",
+    "home_feat_more": "查看全部功能",
+    "shot_kicker": "屏幕工具",
+    "shot_title_1": "截图、标注。",
+    "shot_title_2": "就在屏幕上完成。",
+    "shot_desc": "选区、标注、取色、贴图，一个工具全部搞定。",
+    "shot_more": "截图工具使用方法",
+    "privacy_title": "默认保护隐私",
+    "privacy_text": "Én Key 不记录您的按键。输入核心完全离线运行，不会向任何地方发送文字、剪贴板内容或截图。",
+    "start_title": "开始使用 Én Key",
+    "start_sub": "下载安装程序，完成安装，选择 Telex 或 VNI。",
+    "start_install": "安装指南",
+    "start_faq": "常见问题",
+    "mock_vi_on": "越南语已开启",
+    "mock_guide": "打字指引",
+    "mock_macro": "缩写",
+    "mock_try": "试打",
+    "mock_speech": "语音",
+    "mock_read_space": "按 Space 后朗读",
+    "mock_voice": "语音：",
+    "mock_voice_val": "Windows SAPI",
+    "mock_per_app": "按应用程序",
+    "mock_manage": "管理",
+    "mock_per_app_hint": "在某个应用程序中按 Ctrl + Alt + U，即可打开该应用的专属设置。",
+    "mock_pixel": "像素与颜色",
+    "mock_pixel_color": "像素颜色",
+    "mock_palette": "调色板",
+    "mock_copy": "复制",
+    "mock_save": "保存",
+    "mock_shot_hint": "Ctrl+C：复制图像 · Ctrl+S：保存 · F3：贴图 · Esc：退出",
+    "features_title": "Én Key 的功能",
+    "features_sub": "一款像真正的 Windows 键盘一样运行的越南语输入法，并提供缩写、打字练习、按应用程序配置、语音朗读和截图工具。",
+    "guide_title": "使用指南",
+    "guide_sub": "Én Key 的全部功能及每项功能的使用方法。",
+    "install_title": "安装 Én Key",
+    "install_sub": "约一分钟即可装好。安装程序会在 Windows 中为 64 位和 32 位应用程序注册输入法。",
+    "faq_title": "常见问题",
+    "faq_sub": "使用 Én Key 安装和输入越南语时的常见疑问。",
+    "download_title": "下载 Én Key Windows 版",
+    "download_sub": "官方安装程序，直接从 bogotiengviet.com 下载。",
+    "download_btn": "下载安装程序",
+    "download_file": "文件",
+    "download_version": "版本",
+    "download_size": "大小",
+    "download_req": "系统要求",
+    "download_req_val": "Windows 10 或 Windows 11，64 位 (x64)。安装时需要管理员权限。",
+    "download_sha": "SHA-256",
+    "download_note": "运行新发布的安装程序时，Windows SmartScreen 可能会弹出警告。请只运行从 bogotiengviet.com 下载的文件，必要时核对 SHA-256，然后选择“更多信息” › “仍要运行”。",
+    "download_unavailable": "安装程序正在更新，请稍后再来。",
+    "download_next": "下载完成后，请按照安装指南操作。",
+    "toc": "本页内容",
+    "back_top": "返回顶部",
+    "footer_privacy": "无广告。无跟踪。不发送输入数据。",
+    "footer_product": "产品",
+    "footer_help": "帮助",
+    "notfound_title": "页面未找到",
+    "notfound_text": "您访问的页面不存在或已被移动。",
+    "notfound_home": "返回首页",
+    "seo_home_title": "Én Key - Windows 越南语输入法（Telex、VNI）",
+    "seo_home_desc": "Én Key 是适用于 Windows 10/11 的越南语输入法：支持 Telex、VNI，自动还原英文单词，提供缩写、打字练习、按应用程序配置和截图工具，完全离线运行。",
+    "seo_features_title": "功能 - Én Key Windows 越南语输入法",
+    "seo_features_desc": "Én Key 完整功能列表：TSF 输入法、Telex/VNI、音节拼写检查、SQLite 缩写词典、打字练习、应用程序配置、语音朗读、截图与取色。",
+    "seo_guide_title": "Én Key 使用指南 - 越南语输入法",
+    "seo_guide_desc": "详细介绍如何用 Én Key 输入 Telex、VNI，放置声调，中英混打，大写缩略词，缩写，打字练习，按应用程序配置，语音朗读及截图。",
+    "seo_install_title": "在 Windows 10/11 上安装 Én Key 越南语输入法",
+    "seo_install_desc": "下载并安装 Én Key 的步骤：将输入法添加到 Windows 键盘列表，用 Win + Space 切换，以及升级和卸载方法。",
+    "seo_faq_title": "常见问题 - Én Key 越南语输入法",
+    "seo_faq_desc": "解答声调字母重复、与 UniKey/EVKey 共存、SmartScreen 警告、PrintScreen 键、输入英文、数据备份及 Én Key 隐私等问题。",
+    "seo_download_title": "下载 Én Key 1.0.0 Windows 版 - 越南语输入法",
+    "seo_download_desc": "下载 Én Key 官方安装程序，适用于 Windows 10/11 64 位，附 SHA-256 校验码用于验证文件。",
+    "gallery_title": "软件界面",
+    "gallery_sub": "Én Key 1.0.0 的真实截图（显示为越南语界面；软件提供 11 种界面语言）。",
+    "shot_overview": "主页",
+    "shot_typing": "输入方式",
+    "shot_learn": "打字练习",
+    "shot_learn_style": "指引栏外观",
+    "shot_macros": "缩写",
+    "shot_apps": "应用配置",
+    "shot_settings": "常规设置",
+    "shot_settings_capture": "截图设置",
+    "shot_settings_speech": "语音",
+    "shot_settings_convert": "编码转换"
+  },
+  "features": [
+    {
+      "slug": "bo-go",
+      "icon": "keyboard",
+      "title": "符合 Windows 标准的越南语输入法",
+      "summary": "像真正的 Windows 键盘一样运行 (TSF)，支持 64 位和 32 位应用程序。",
+      "body": "<ul><li>与其他键盘一样，用 <kbd>Win</kbd> + <kbd>Space</kbd> 切换；不使用钩子拦截按键。</li><li>输入方式：Telex、VNI、Simple Telex、VIQR。</li><li>声调可按传统位置 (hòa, thúy) 或新式位置 (hoà, thuý) 标注。</li><li>灵活输入声调：在词中或词尾输入均可（<code>tieesng</code>、<code>tieengs</code> → tiếng）。</li><li>Backspace 只删除一个显示的字母，声调不会乱跳。</li><li>在密码框中自动关闭；Shift + 数字、@ 等始终输出正确字符。</li><li>用 <kbd>Ctrl</kbd> + <kbd>Shift</kbd>、<kbd>Alt</kbd> + <kbd>Z</kbd> 或任务栏上的 VI/EN 按钮切换越南语/英语。</li></ul>"
+    },
+    {
+      "slug": "chinh-ta",
+      "icon": "spell",
+      "title": "中英混打，无需关闭输入法",
+      "summary": "检查音节结构，当输入内容不是越南语时自动还原为您键入的字母。",
+      "body": "<ul><li>仅在音节可能是越南语时才添加声调。</li><li>输入过程中即时还原（<code>dơnl</code> → downl），按 Space 时也会还原（office、power、coins、user、law…）。</li><li>重复按键取消声调：<code>mixx</code> → mix，<code>dowwnload</code> → download。</li><li>内置小型英语词典和受保护的越南语音节列表：more、post 保持英文；hair → hải、queen → quên 仍为越南语。</li><li>英语句子上下文：在一个确定是英语的单词之后，有歧义的短词会保持英文（\"I love this game\"）。</li></ul>"
+    },
+    {
+      "slug": "viet-tat",
+      "icon": "caps",
+      "title": "大写缩略词",
+      "summary": "快速输入 HĐND、UBĐ、ĐHQG 等缩略词，不会被还原成原始字母。",
+      "body": "<ul><li><code>HDDND</code> → HĐND，<code>UBDD</code> → UBĐ，<code>BCHTUW</code> → BCHTƯ，<code>DDHQG</code> → ĐHQG。</li><li>适用于长度为 2–8 个字母、全部大写且不带声调的单词。</li><li>可在“输入方式”页中开启/关闭。</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "icon": "macro",
+      "title": "缩写",
+      "summary": "缩写词典存储在 SQLite 中，可全局生效或仅对某个应用程序生效。",
+      "body": "<ul><li>逐条添加、编辑、删除、开启/关闭；范围为全局或按应用程序。</li><li>触发键：Space、Enter、Tab、标点；可区分大小写或自动适配大写。</li><li>搜索和筛选；导入 JSON/TXT 时可预览并处理重复项；导出为 UTF-8 JSON。</li><li>示例：<code>tphcm</code> + Space → thành phố hồ chí minh。</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "icon": "learn",
+      "title": "打字练习与指引栏",
+      "summary": "指引栏在光标旁显示输入方法，另有 13 节带评分的练习课程。",
+      "body": "<ul><li>输入 \"a\" 即可看到 ă â à ả ã á ạ 及其输入方法，适用于所有应用程序，且不会抢占焦点。</li><li>可自定义颜色（调色板、HEX、RGB）、字号、字体、间距、圆角、不透明度；4 种预设样式；对比度警告。</li><li>13 节课程：元音、声调、单词、句子、段落，以及 1/2/5 分钟长文练习。</li><li>逐字对比，百分制评分，计时，显示 WPM 和准确率，并保存统计数据。</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "icon": "apps",
+      "title": "按应用程序配置",
+      "summary": "每个应用程序都可拥有独立设置；按 Ctrl + Alt + U 快速打开。",
+      "body": "<ul><li>为每个应用程序单独开启/关闭越南语、输入方式、指引、缩写、单词朗读，或完全排除。</li><li>按 EXE 文件名、完整路径或 Store 应用的包名识别。</li><li><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd> 立即打开当前应用程序的配置。</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "icon": "speech",
+      "title": "语音",
+      "summary": "按 Space 后朗读刚输入的单词，用耳朵检查拼写。",
+      "body": "<ul><li>只朗读按 Space 确认后的单词（在缩写、声调和大写处理之后）。</li><li>使用本机自带的 Windows SAPI 语音或 HTTP 网关；API 密钥通过 DPAPI 加密。</li><li>可调节语速、音量；试听；测试连接。关闭后不会发送任何内容。</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "icon": "camera",
+      "title": "截图与标注",
+      "summary": "选区、绘制标注、测量像素、获取颜色代码，并将图像贴在屏幕上。",
+      "body": "<ul><li>按 <kbd>PrintScreen</kbd> 截图，按 <kbd>Shift</kbd> + <kbd>PrintScreen</kbd> 选区后立即保存。</li><li>拖动鼠标选择区域或单击选择窗口；8 个控制点调整大小；显示实际尺寸标签。</li><li>画笔、箭头、矩形、椭圆、文本（可直接在图上输入越南语）、荧光笔、马赛克；撤销/重做。</li><li>“像素与颜色”面板：4×/8×/16× 放大镜、坐标、HEX/RGB/HSL/HSV 颜色代码；标尺；吸管；收藏调色板。</li><li>复制图像，保存为 PNG/JPEG/BMP，将图像贴在屏幕上。</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "icon": "tools",
+      "title": "其他实用功能",
+      "summary": "编码转换、浮动输入框、备份、11 种界面语言和完整的托盘菜单。",
+      "body": "<ul><li>在预组合 Unicode (NFC)、组合 Unicode (NFD) 和 VIQR 之间转换文本。</li><li>浮动输入框：在独立窗口中输入，然后“复制 Unicode”，供兼容性差的应用程序使用。</li><li>备份/恢复设置和词典；导出诊断信息。</li><li>11 种界面语言，即时切换，无需重启。</li><li>开机启动，最小化到系统托盘，切换越/英时播放提示音。</li></ul>"
+    }
+  ],
+  "guide": [
+    {
+      "slug": "bat-dau",
+      "title": "快速入门",
+      "body": "<ol><li>按照<a href=\"{install}\">安装指南</a>安装 Én Key。</li><li>按 <kbd>Win</kbd> + <kbd>Space</kbd>，选择 <strong>Bộ gõ tiếng Việt</strong>（越南语输入法）。</li><li>查看任务栏上的 <strong>VI/EN</strong> 图标：VI 表示正在输入越南语，EN 表示输入英语。点击即可切换。</li><li>在 Én Key “主页”页的 <strong>试打</strong> 框中试着输入。</li></ol><p>如果电脑上正在运行 UniKey、EVKey 或其他输入法，请将其关闭（或切换到 E 模式），以免两个输入法同时处理同一按键——这正是 \"naày\"、\"tiêếng\" 这类错误的常见原因。</p>"
+    },
+    {
+      "slug": "doi-viet-anh",
+      "title": "开启、关闭及切换越南语/英语",
+      "body": "<ul><li><kbd>Ctrl</kbd> + <kbd>Shift</kbd>：按下后松开，不按其他键。<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> 等组合键不会切换模式。</li><li>可在 <strong>设置 › 常规</strong> 中改为 <kbd>Alt</kbd> + <kbd>Z</kbd> 或不使用快捷键。</li><li>“主页”页上的 <strong>越南语已开启</strong> 开关和托盘菜单也可以开启/关闭。</li><li>可选：切换越/英时播放提示音。</li></ul>"
+    },
+    {
+      "slug": "telex-vni",
+      "title": "Telex 与 VNI 输入",
+      "body": "<table><thead><tr><th>想要输入</th><th>Telex</th><th>VNI</th></tr></thead><tbody><tr><td>â ê ô</td><td><code>aa ee oo</code></td><td><code>a6 e6 o6</code></td></tr><tr><td>ă ơ ư</td><td><code>aw ow uw</code></td><td><code>a8 o7 u7</code></td></tr><tr><td>đ</td><td><code>dd</code></td><td><code>d9</code></td></tr><tr><td>锐声 玄声 问声 跌声 重声</td><td><code>s f r x j</code></td><td><code>1 2 3 4 5</code></td></tr><tr><td>去掉声调</td><td><code>z</code></td><td><code>0</code></td></tr></tbody></table><p>在“主页”页 (Telex/VNI) 或 <strong>输入方式</strong> 页（另有 Simple Telex 和 VIQR）中选择输入方式。</p>"
+    },
+    {
+      "slug": "dat-dau",
+      "title": "灵活放置声调",
+      "body": "<ul><li>声调可在词中或词尾输入：<code>tieengs</code>、<code>tieesng</code> → tiếng；<code>hoafng</code>、<code>hoangf</code> → hoàng。</li><li>在“输入方式”页中选择传统声调位置 (hòa, thúy) 或新式位置 (hoà, thuý)。</li><li>再次按声调键可取消声调并输出原字母：<code>mixx</code> → mix，<code>gooogle</code> → google。</li><li>Backspace 只删除一个显示的字母：<code>tiếng</code> → <code>tiến</code>。</li></ul>"
+    },
+    {
+      "slug": "tieng-anh",
+      "title": "中英混打",
+      "body": "<p>Én Key 会检查音节结构。当您输入的内容不可能是越南语时，输入法会自动还原为您键入的按键：</p><ul><li>输入过程中：<code>dơnl</code> → downl。</li><li>按 Space 时：office、power、coins、user、law… 保持原样。</li><li>词中连续两个声调键（office、current、tariff）不再丢失字母。</li></ul><p>一个小型英语词典可保留 more、post 等单词。常见的越南语音节受到保护，因此 hair → hải、queen → quên、this → thí 仍输出越南语。</p><p>处于英语句子中时（在一个确定是英语的单词之后），有歧义的短词会保持英文，例如 \"I love this game\"。遇到越南语单词、Enter、. ! ? 或光标移动键时，上下文结束。</p>"
+    },
+    {
+      "slug": "viet-tat-chu-hoa",
+      "title": "大写缩略词",
+      "body": "<p>输入全大写单词时，帽形符号和 đ 仍会生效，按 Space 时单词保持不变：</p><ul><li><code>HDDND</code> → HĐND</li><li><code>UBDD</code> → UBĐ</li><li><code>BCHTUW</code> → BCHTƯ</li><li><code>DDHQG</code> → ĐHQG</li></ul><p>适用于长度为 2–8 个字母、不带声调且不是英语单词的词。可在“输入方式”页中开启/关闭。</p>"
+    },
+    {
+      "slug": "tuy-chon-go",
+      "title": "输入方式选项",
+      "body": "<p><strong>输入方式</strong> 页提供以下选项（均可开启/关闭）：</p><ul><li>Quick Telex：<code>cc</code> → ch，<code>nn</code> → ng，<code>tt</code> → th…</li><li>单独的 <code>w</code> → ư；按键 <kbd>[</kbd> <kbd>]</kbd> → ư ơ。</li><li>允许尾音 k (Đắk Lắk)。</li><li>保留 API 等大写单词原样。</li><li>句首字母自动大写。</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "title": "缩写",
+      "body": "<ol><li>打开 <strong>缩写</strong> 页，点击 <strong>添加</strong>。</li><li>输入缩写（例如 <code>tphcm</code>）和完整内容 (thành phố hồ chí minh)。</li><li>选择范围：全局或某个应用程序；选择触发键（Space、Enter、Tab、标点）。</li></ol><ul><li>可选择区分大小写或自动适配大写（TPHCM → THÀNH PHỐ HỒ CHÍ MINH）。</li><li>从 JSON 或 TXT 文件<strong>导入</strong>（每行 <code>khóa=giá trị</code>），可预览并处理重复项；<strong>导出</strong>为 UTF-8 JSON。</li><li>在“主页”页或托盘菜单中开启/关闭全部缩写。</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "title": "指引栏与打字练习",
+      "body": "<p>在“主页”页开启 <strong>打字指引</strong>。输入时，光标旁会出现一个小栏，显示可组成的字母及其输入方法，例如 <code>ơ = o + w</code>、<code>ô = o + o</code>。该栏不会抢占应用程序的焦点。</p><ul><li><strong>练习</strong> 页 › 外观：调整颜色、字号、字体、粗体、间距、圆角、不透明度；从 4 种预设样式中选择；实时预览；对比度过低时发出警告。</li><li><strong>练习</strong> 页 › 练习：13 节课程，从元音、声调到段落，以及 1/2/5 分钟长文练习。结果包括百分制得分、WPM 和准确率；统计数据会被保存。</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "title": "按应用程序配置",
+      "body": "<p>打开 <strong>应用</strong> 页，或在需要配置的应用程序中按 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd>。</p><ul><li>按 EXE 文件名、完整路径或 package family 识别应用程序。</li><li>独立设置：完全排除、开启/关闭越南语、输入方式、打字指引、缩写、单词朗读。</li><li>输入途径：默认为自动 (TSF)。对于兼容性较差的输入框，请选择浮动输入框。此版本暂不提供兼容性钩子 (Hook) 模式。</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "title": "语音",
+      "body": "<p>开启 <strong>按 Space 后朗读</strong>，Én Key 会朗读刚输入的单词。只有按 Space 确认的单词才会被朗读。</p><ul><li><strong>Windows SAPI</strong>：使用本机已安装的语音。需要在 Windows 设置 › 时间和语言 › 语音 中安装 Vietnamese（越南语）语音。</li><li><strong>HTTP 网关</strong>：通过 https 提供的朗读服务。API 密钥按 Windows 账户使用 DPAPI 加密，不以明文保存。</li><li>在 <strong>设置 › 语音</strong> 中调节语速、音量，试听并测试连接。</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "title": "截图",
+      "body": "<p>按 <kbd>PrintScreen</kbd>，点击 Én Key 中的 <strong>截图</strong> 按钮，或从托盘菜单中选择。屏幕会被“冻结”，方便您选择区域。</p><ul><li>拖动鼠标选择区域，或单击选择整个窗口。拖动 8 个控制点调整大小；标签显示实际像素尺寸。</li><li>工具栏：画笔、箭头、矩形、椭圆、文本、荧光笔、马赛克（模糊）。文本可直接在透明虚线框内输入越南语。</li><li>选择、移动、调整大小、删除标注；<kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> 撤销/重做。</li><li>调整线条颜色、粗细、字号、荧光笔浓度、马赛克块大小。</li></ul><table><thead><tr><th>按键</th><th>作用</th></tr></thead><tbody><tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>复制图像</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>保存为文件</td></tr><tr><td><kbd>F3</kbd></td><td>将图像贴在屏幕上</td></tr><tr><td><kbd>Enter</kbd></td><td>复制并关闭</td></tr><tr><td><kbd>Esc</kbd></td><td>退出</td></tr><tr><td><kbd>Shift</kbd> + <kbd>PrintScreen</kbd></td><td>选区后立即保存到文件夹</td></tr></tbody></table><p>所有按键均可在 <strong>设置 › 截图</strong> 中更改，同时可设置保存文件夹、PNG/JPEG/BMP 格式、JPEG 质量和文件名格式。</p><p>在 Windows 11 上，如果 PrintScreen 键打开的是截图工具 (Snipping Tool)，请在 Windows 设置 › 辅助功能 › 键盘 中关闭“使用 Print Screen 键打开屏幕截图”，或更改 Én Key 的截图按键。</p>"
+    },
+    {
+      "slug": "ma-mau",
+      "title": "像素、颜色与贴图",
+      "body": "<ul><li><strong>像素与颜色</strong> 面板：4×/8×/16× 放大镜（滚动鼠标滚轮切换）、X/Y 坐标、HEX/RGB/HSL/HSV 颜色代码及复制按钮。</li><li>按线段或矩形测量像素的标尺；吸管。</li><li>收藏调色板会被保存：添加、重命名、排序、删除，或用作画笔颜色。</li><li>从托盘菜单使用 <strong>取色</strong>：单击屏幕上任意一点即可复制颜色代码。</li><li>贴图浮于所有窗口之上：拖动以移动，滚动鼠标滚轮缩放，右键复制、保存或关闭。</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "title": "编码转换与浮动输入框",
+      "body": "<ul><li><strong>设置 › 编码转换</strong>：在预组合 Unicode (NFC)、组合 Unicode (NFD) 和 VIQR 之间转换文本。在您点击“复制结果”之前，剪贴板不会改变。</li><li><strong>浮动输入框</strong>（托盘菜单）：在独立窗口中输入，点击“复制 Unicode”，再粘贴到不支持输入法的应用程序中。</li></ul>"
+    },
+    {
+      "slug": "cai-dat",
+      "title": "设置、语言与备份",
+      "body": "<ul><li><strong>设置 › 常规</strong>：开机启动、关闭时最小化到托盘、通知、越/英切换键以及 <strong>界面语言</strong>（11 种语言，即时切换）。</li><li><strong>设置 › 备份</strong>：备份和恢复设置及缩写词典。</li><li><strong>设置 › 诊断</strong>：需要报告错误时导出技术信息（不含您输入的内容）。</li><li>数据位于 <code>%LOCALAPPDATA%\\BoGoTiengViet\\data\\bogotiengviet.db</code>。</li></ul>"
+    },
+    {
+      "slug": "menu-khay",
+      "title": "系统托盘菜单",
+      "body": "<p>X 按钮只会将 Én Key 最小化到系统托盘。右键单击托盘图标可以：</p><ul><li>开启越南语；选择 Telex/VNI；开启打字指引、缩写、发音。</li><li>打开浮动输入框、截图、取色、关闭所有贴图。</li><li>打开设置、官方网站、关于窗口。</li><li>重新启动或 <strong>完全退出</strong>。</li></ul>"
+    },
+    {
+      "slug": "rieng-tu",
+      "title": "隐私与安全",
+      "body": "<ul><li>Én Key 不记录您的按键，也不保存输入内容日志。</li><li>输入核心离线运行；不发送文字、剪贴板内容或截图。</li><li>只有当您为语音功能开启 HTTP 网关时，已确认的单词才会发送到您配置的地址。</li><li>API 密钥使用 DPAPI 加密；在密码框中自动关闭。</li></ul>"
+    }
+  ],
+  "install": [
+    {
+      "slug": "yeu-cau",
+      "title": "系统要求",
+      "body": "<ul><li>Windows 10 或 Windows 11，64 位 (x64) 版本。</li><li>需要管理员权限以在 Windows 中注册输入法。</li><li>约 10 MB 可用空间。</li></ul>"
+    },
+    {
+      "slug": "tai-ve",
+      "title": "1. 下载安装程序",
+      "body": "<p>在<a href=\"{download}\">下载页面</a>下载 <code>{file}</code>。请只从 bogotiengviet.com 下载。您可以将下载页面上显示的 SHA-256 与已下载的文件进行比对。</p>"
+    },
+    {
+      "slug": "chay-bo-cai",
+      "title": "2. 运行安装程序",
+      "body": "<ol><li>打开刚下载的文件，并允许其进行更改 (UAC)。</li><li>如果 Windows SmartScreen 发出警告，请选择 <strong>更多信息</strong> › <strong>仍要运行</strong>。</li><li>保持勾选 <strong>将 Én Key 添加到我的键盘列表</strong>。安装程序不会自动将 Én Key 设为默认键盘。</li><li>点击“安装”并等待完成。安装程序会为 64 位和 32 位应用程序注册输入法。</li></ol>"
+    },
+    {
+      "slug": "chon-bo-go",
+      "title": "3. 选择输入法",
+      "body": "<ol><li>按 <kbd>Win</kbd> + <kbd>Space</kbd>，选择 <strong>Bộ gõ tiếng Việt</strong>（越南语输入法）。</li><li>任务栏上会出现 <strong>VI/EN</strong> 图标。VI 表示正在输入越南语。</li><li>如果 UniKey、EVKey 或其他输入法正在运行，请将其关闭。</li><li>打开 Én Key，在“主页”页选择 Telex 或 VNI，然后试着输入。</li></ol>"
+    },
+    {
+      "slug": "nang-cap",
+      "title": "升级",
+      "body": "<p>直接运行新版本的安装程序覆盖旧版本。安装程序会自动关闭正在运行的 Én Key；缩写词典、应用配置和设置都会保留。</p>"
+    },
+    {
+      "slug": "go-cai-dat",
+      "title": "卸载",
+      "body": "<ol><li>打开 Windows 设置 › 应用，选择 <strong>Én Key - Bộ gõ tiếng Việt</strong> › 卸载。</li><li>在最后一个问题中，选择保留数据（默认）或删除当前账户的数据。</li></ol><p>卸载程序会彻底清除输入法注册信息，不会影响其他键盘。</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Én Key 能与 UniKey 或 EVKey 同时运行吗？",
+      "a": "不建议同时运行。两个输入法同时处理同一按键会产生 \"naày\"、\"tiêếng\" 之类的错误。请关闭另一个输入法，或将其切换到 E（英语）模式。"
+    },
+    {
+      "q": "为什么安装时 Windows 会显示 SmartScreen 警告？",
+      "a": "SmartScreen 通常会对下载量还不多的新发布软件发出警告。请确认文件是从 bogotiengviet.com 下载的，核对下载页面上的 SHA-256，然后选择“更多信息” › “仍要运行”。"
+    },
+    {
+      "q": "按 Win + Space 时看不到 Én Key？",
+      "a": "输入法显示的名称是 \"Bộ gõ tiếng Việt\"（越南语输入法）。如果没有，请重新运行安装程序并保持勾选“将 Én Key 添加到我的键盘列表”，或在 Windows 设置 › 时间和语言 › 语言和区域 中手动添加。"
+    },
+    {
+      "q": "输入英语时需要关闭输入法吗？",
+      "a": "通常不需要。当输入内容不可能是越南语时，Én Key 会自动还原为您键入的字母，并在英语句子上下文中保持英文。遇到有歧义的单词时，可重复按声调键（例如 mixx → mix），或按 Ctrl + Shift 切换到 EN。"
+    },
+    {
+      "q": "PrintScreen 键打开的是截图工具而不是 Én Key？",
+      "a": "在 Windows 11 上，请在 Windows 设置 › 辅助功能 › 键盘 中关闭“使用 Print Screen 键打开屏幕截图”，或在 Én Key 的 设置 › 截图 中更改截图按键。"
+    },
+    {
+      "q": "Én Key 会收集我输入的数据吗？",
+      "a": "不会。Én Key 不记录按键，输入核心离线运行，不发送文字、剪贴板内容或截图。只有当您自行为语音功能开启 HTTP 网关时，已确认的单词才会发送到您配置的地址。"
+    },
+    {
+      "q": "如何将缩写词典迁移到另一台电脑？",
+      "a": "使用 设置 › 备份 备份全部设置和词典，或在“缩写”页使用“导出”按钮获取 JSON 文件，然后在新电脑上“导入”。"
+    },
+    {
+      "q": "某个应用程序无法输入越南语怎么办？",
+      "a": "在该应用程序中按 Ctrl + Alt + U，确认该应用未被排除且越南语已开启。对于兼容性较差的输入框，可将输入途径设为浮动输入框，或从托盘菜单打开浮动输入框，输入后再粘贴结果。"
+    },
+    {
+      "q": "Én Key 支持哪些界面语言？",
+      "a": "11 种语言：Tiếng Việt、English、中文 (简体)、Español、Français、Deutsch、Português、Русский、日本語、한국어 和 Bahasa Indonesia。可在 设置 › 常规 中切换。"
+    },
+    {
+      "q": "如何彻底退出 Én Key？",
+      "a": "X 按钮只会将 Én Key 最小化到系统托盘。右键单击托盘图标，选择“完全退出”。"
+    }
+  ]
+}

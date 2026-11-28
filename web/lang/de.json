@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "code": "de",
+    "native": "Deutsch",
+    "locale": "de_DE"
+  },
+  "strings": {
+    "site_tagline": "Vietnamesische Tastatur",
+    "nav_features": "Funktionen",
+    "nav_guide": "Anleitung",
+    "nav_install": "Installation",
+    "nav_faq": "Häufige Fragen",
+    "nav_download": "Download",
+    "lang_label": "Sprache",
+    "menu": "Menü",
+    "skip": "Zum Inhalt springen",
+    "breadcrumb_home": "Startseite",
+    "hero_kicker": "Én Key — Vietnamesische Tastatur",
+    "hero_title_1": "Vietnamesisch tippen.",
+    "hero_title_2": "Einfacher arbeiten.",
+    "hero_sub": "Telex, VNI und praktische Werkzeuge für den Arbeitsalltag unter Windows.",
+    "cta_download": "Für Windows herunterladen",
+    "cta_guide": "Zur Anleitung",
+    "cta_meta": "Version {version} · Windows 10/11 64-Bit · {size}",
+    "hero_caption": "Visuelle Tipphilfe. Eigene Kürzel. Einstellungen pro Anwendung.",
+    "home_feat_title": "Alles, was Sie zum Vietnamesisch-Tippen brauchen",
+    "home_feat_sub": "Eine Eingabemethode, die sauber nach Windows-Standard arbeitet – plus kleine Werkzeuge, die Sie täglich nutzen.",
+    "home_feat_more": "Alle Funktionen ansehen",
+    "shot_kicker": "Bildschirmwerkzeug",
+    "shot_title_1": "Aufnehmen und markieren.",
+    "shot_title_2": "Direkt auf dem Bildschirm.",
+    "shot_desc": "Bereich wählen, beschriften, Farben aufnehmen und Bilder anheften – alles in einem Werkzeug.",
+    "shot_more": "So funktioniert das Screenshot-Werkzeug",
+    "privacy_title": "Privat ab Werk",
+    "privacy_text": "Én Key zeichnet Ihre Tastenanschläge nicht auf. Der Eingabekern arbeitet komplett offline und sendet weder Text noch Zwischenablage oder Screenshots irgendwohin.",
+    "start_title": "Loslegen mit Én Key",
+    "start_sub": "Installer herunterladen. Installieren. Telex oder VNI wählen.",
+    "start_install": "Installationsanleitung",
+    "start_faq": "Häufige Fragen",
+    "mock_vi_on": "Vietnamesisch ist ein",
+    "mock_guide": "Tipphilfe",
+    "mock_macro": "Kürzel",
+    "mock_try": "Testen",
+    "mock_speech": "Sprache",
+    "mock_read_space": "Nach Space vorlesen",
+    "mock_voice": "Stimme:",
+    "mock_voice_val": "Windows SAPI",
+    "mock_per_app": "Pro Anwendung",
+    "mock_manage": "Verwalten",
+    "mock_per_app_hint": "Drücken Sie Ctrl + Alt + U in einer Anwendung, um deren eigene Einstellungen zu öffnen.",
+    "mock_pixel": "Pixel & Farbe",
+    "mock_pixel_color": "Pixelfarbe",
+    "mock_palette": "Palette",
+    "mock_copy": "Kopieren",
+    "mock_save": "Speichern",
+    "mock_shot_hint": "Ctrl+C: Bild kopieren · Ctrl+S: Speichern · F3: Anheften · Esc: Beenden",
+    "features_title": "Funktionen von Én Key",
+    "features_sub": "Eine vietnamesische Eingabemethode, die wie eine echte Windows-Tastatur arbeitet – mit Kürzeln, Tipptraining, Profilen pro Anwendung, Sprachausgabe und Screenshot-Werkzeug.",
+    "guide_title": "Anleitung",
+    "guide_sub": "Alles, was Én Key kann, und wie Sie jede Funktion nutzen.",
+    "install_title": "Én Key installieren",
+    "install_sub": "In etwa einer Minute installiert. Der Installer registriert die Eingabemethode bei Windows für 64-Bit- und 32-Bit-Anwendungen.",
+    "faq_title": "Häufige Fragen",
+    "faq_sub": "Antworten auf typische Fragen zur Installation und zum Vietnamesisch-Tippen mit Én Key.",
+    "download_title": "Én Key für Windows herunterladen",
+    "download_sub": "Offizieller Installer, direkt von bogotiengviet.com.",
+    "download_btn": "Installer herunterladen",
+    "download_file": "Datei",
+    "download_version": "Version",
+    "download_size": "Größe",
+    "download_req": "Voraussetzungen",
+    "download_req_val": "Windows 10 oder Windows 11, 64-Bit (x64). Für die Installation sind Administratorrechte nötig.",
+    "download_sha": "SHA-256",
+    "download_note": "Windows SmartScreen kann bei neuen Installern eine Warnung anzeigen. Führen Sie nur Dateien von bogotiengviet.com aus, prüfen Sie bei Bedarf den SHA-256-Wert und wählen Sie dann „Weitere Informationen“ › „Trotzdem ausführen“.",
+    "download_unavailable": "Der Installer wird gerade aktualisiert. Bitte schauen Sie später wieder vorbei.",
+    "download_next": "Folgen Sie nach dem Download der Installationsanleitung.",
+    "toc": "Auf dieser Seite",
+    "back_top": "Nach oben",
+    "footer_privacy": "Keine Werbung. Kein Tracking. Keine Übertragung von Eingaben.",
+    "footer_product": "Produkt",
+    "footer_help": "Hilfe",
+    "notfound_title": "Seite nicht gefunden",
+    "notfound_text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "notfound_home": "Zur Startseite",
+    "seo_home_title": "Én Key – Vietnamesische Tastatur für Windows (Telex, VNI)",
+    "seo_home_desc": "Vietnamesisch tippen unter Windows 10/11: Telex, VNI, Englisch ohne Umschalten, Kürzel, Tipptraining, Profile pro App und Screenshot-Tool. Offline.",
+    "seo_features_title": "Funktionen – Én Key, vietnamesische Tastatur für Windows",
+    "seo_features_desc": "Alle Funktionen von Én Key: TSF-Eingabemethode, Telex/VNI, Silbenprüfung, SQLite-Kürzel, Tipptraining, App-Profile, Sprachausgabe, Screenshots und Farbcodes.",
+    "seo_guide_title": "Anleitung: Vietnamesisch tippen mit Én Key",
+    "seo_guide_desc": "So tippen Sie mit Telex und VNI, setzen Tonzeichen, mischen Englisch, nutzen Kürzel, Tipptraining, App-Profile, Sprachausgabe und Screenshots in Én Key.",
+    "seo_install_title": "Én Key unter Windows 10/11 installieren",
+    "seo_install_desc": "Én Key herunterladen und installieren, zur Windows-Tastaturliste hinzufügen, mit Win + Space auswählen, aktualisieren und deinstallieren.",
+    "seo_faq_title": "Häufige Fragen – Én Key, vietnamesische Tastatur",
+    "seo_faq_desc": "Hilfe bei doppelten Tonzeichen, UniKey/EVKey, SmartScreen-Warnung, PrintScreen-Taste, Englisch tippen, Datensicherung und Datenschutz in Én Key.",
+    "seo_download_title": "Én Key 1.0.0 für Windows herunterladen – Vietnamesisch tippen",
+    "seo_download_desc": "Offiziellen Én Key-Installer für Windows 10/11 64-Bit herunterladen – mit SHA-256-Prüfsumme zur Kontrolle der Datei.",
+    "gallery_title": "Die App im Überblick",
+    "gallery_sub": "Echte Screenshots von Én Key 1.0.0 (vietnamesische Oberfläche; die App hat 11 Sprachen).",
+    "shot_overview": "Start",
+    "shot_typing": "Eingabe",
+    "shot_learn": "Tippübung",
+    "shot_learn_style": "Stil der Tipphilfe",
+    "shot_macros": "Kürzel",
+    "shot_apps": "App-Profile",
+    "shot_settings": "Allgemeine Einstellungen",
+    "shot_settings_capture": "Screenshot-Einstellungen",
+    "shot_settings_speech": "Sprachausgabe",
+    "shot_settings_convert": "Kodierung umwandeln"
+  },
+  "features": [
+    {
+      "slug": "bo-go",
+      "icon": "keyboard",
+      "title": "Vietnamesische Eingabe nach Windows-Standard",
+      "summary": "Arbeitet wie eine echte Windows-Tastatur (TSF) – für 64-Bit- und 32-Bit-Anwendungen.",
+      "body": "<ul><li>Auswahl mit <kbd>Win</kbd> + <kbd>Space</kbd> wie bei jeder anderen Tastatur; kein Abfangen von Tasten per Hook.</li><li>Eingabemethoden: Telex, VNI, Simple Telex, VIQR.</li><li>Tonzeichen traditionell (hòa, thúy) oder modern (hoà, thuý) platzieren.</li><li>Flexible Zeichenreihenfolge: Tonzeichen in der Mitte oder am Wortende (<code>tieesng</code>, <code>tieengs</code> → tiếng).</li><li>Backspace löscht genau einen sichtbaren Buchstaben, ohne dass Zeichen verspringen.</li><li>Automatisch aus in Passwortfeldern; Shift + Ziffer, @ … liefern immer das richtige Zeichen.</li><li>Wechsel Vietnamesisch/Englisch mit <kbd>Ctrl</kbd> + <kbd>Shift</kbd>, <kbd>Alt</kbd> + <kbd>Z</kbd> oder der VI/EN-Schaltfläche in der Taskleiste.</li></ul>"
+    },
+    {
+      "slug": "chinh-ta",
+      "icon": "spell",
+      "title": "Englisch tippen, ohne die Eingabemethode auszuschalten",
+      "summary": "Prüft die Silbenstruktur und stellt automatisch Ihre Eingabe wieder her, wenn das Wort kein Vietnamesisch ist.",
+      "body": "<ul><li>Tonzeichen werden nur gesetzt, wenn die Silbe vietnamesisch sein kann.</li><li>Stellt die getippten Tasten sofort beim Tippen (<code>dơnl</code> → downl) und beim Drücken von Space wieder her (office, power, coins, user, law…).</li><li>Taste wiederholen, um ein Zeichen aufzuheben: <code>mixx</code> → mix, <code>dowwnload</code> → download.</li><li>Kleines englisches Wörterbuch plus geschützte vietnamesische Silben: more, post bleiben Englisch; hair → hải, queen → quên bleiben Vietnamesisch.</li><li>Englischer Satzkontext: Nach einem eindeutig englischen Wort bleiben kurze, mehrdeutige Wörter Englisch („I love this game“).</li></ul>"
+    },
+    {
+      "slug": "viet-tat",
+      "icon": "caps",
+      "title": "Abkürzungen in GROSSBUCHSTABEN",
+      "summary": "Abkürzungen wie HĐND, UBĐ, ĐHQG schnell tippen, ohne dass sie zurückverwandelt werden.",
+      "body": "<ul><li><code>HDDND</code> → HĐND, <code>UBDD</code> → UBĐ, <code>BCHTUW</code> → BCHTƯ, <code>DDHQG</code> → ĐHQG.</li><li>Gilt für komplett großgeschriebene Wörter mit 2–8 Buchstaben ohne Tonzeichen.</li><li>Auf der Seite Eingabe ein- und ausschaltbar.</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "icon": "macro",
+      "title": "Kürzel",
+      "summary": "Kürzelwörterbuch in SQLite – global oder nur für einzelne Anwendungen.",
+      "body": "<ul><li>Einträge hinzufügen, bearbeiten, löschen, einzeln ein-/ausschalten; Bereich global oder pro Anwendung.</li><li>Auslösetasten: Space, Enter, Tab, Satzzeichen; Groß-/Kleinschreibung beachten oder automatisch anpassen.</li><li>Suchen und filtern; Import aus JSON/TXT mit Vorschau und Duplikatbehandlung; Export als UTF-8-JSON.</li><li>Beispiel: <code>tphcm</code> + Space → thành phố hồ chí minh.</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "icon": "learn",
+      "title": "Tipptraining und Hilfeleiste",
+      "summary": "Die Hilfeleiste zeigt die Tippweise direkt neben der Einfügemarke – dazu 13 Lektionen mit Bewertung.",
+      "body": "<ul><li>Tippen Sie „a“ und sehen Sie ă â à ả ã á ạ samt Tippweise – in jeder Anwendung, ohne den Fokus zu stehlen.</li><li>Farben (Palette, HEX, RGB), Schriftgröße, Schriftart, Abstände, Eckenradius und Deckkraft anpassen; 4 Vorlagen; Kontrastwarnung.</li><li>13 Lektionen: Vokale, Tonzeichen, Wörter, Sätze, Absätze, lange Texte mit 1/2/5 Minuten.</li><li>Zeichengenauer Vergleich, Punkte bis 100, Timer, WPM, Genauigkeit und gespeicherte Statistik.</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "icon": "apps",
+      "title": "Profile pro Anwendung",
+      "summary": "Jede Anwendung kann eigene Einstellungen haben – schnell geöffnet mit Ctrl + Alt + U.",
+      "body": "<ul><li>Vietnamesisch, Eingabemethode, Tipphilfe, Kürzel und Vorlesen pro Anwendung ein-/ausschalten oder die App komplett ausschließen.</li><li>Erkennung über EXE-Dateiname, vollständigen Pfad oder Paket einer Store-App.</li><li><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd> öffnet sofort das Profil der aktiven Anwendung.</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "icon": "speech",
+      "title": "Sprachausgabe",
+      "summary": "Liest das gerade getippte Wort nach Space vor – so prüfen Sie die Rechtschreibung mit dem Ohr.",
+      "body": "<ul><li>Liest nur mit Space bestätigte Wörter (nach Kürzeln, Tonzeichen und Großschreibung).</li><li>Nutzt die installierten Windows-SAPI-Stimmen oder ein HTTP-Gateway; der API-Schlüssel wird mit DPAPI verschlüsselt.</li><li>Tempo und Lautstärke einstellen, Stimme testen, Verbindung testen. Ausgeschaltet wird nichts gesendet.</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "icon": "camera",
+      "title": "Screenshots und Anmerkungen",
+      "summary": "Bereich wählen, beschriften, Pixel messen, Farbcodes aufnehmen und Bilder auf dem Bildschirm anheften.",
+      "body": "<ul><li><kbd>PrintScreen</kbd> zum Aufnehmen, <kbd>Shift</kbd> + <kbd>PrintScreen</kbd> zum Auswählen und sofortigen Speichern.</li><li>Bereich mit der Maus aufziehen oder Fenster anklicken; 8 Ziehpunkte zum Anpassen; Anzeige der echten Pixelgröße.</li><li>Stift, Pfeil, Rechteck, Ellipse, Text (Vietnamesisch direkt im Bild tippen), Textmarker, Mosaik; Rückgängig/Wiederholen.</li><li>Bereich „Pixel &amp; Farbe“: Lupe 4×/8×/16×, Koordinaten, Farbcodes HEX/RGB/HSL/HSV; Lineal; Pipette; Lieblingsfarben-Palette.</li><li>Bild kopieren, als PNG/JPEG/BMP speichern oder auf dem Bildschirm anheften.</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "icon": "tools",
+      "title": "Weitere Werkzeuge",
+      "summary": "Kodierungskonverter, schwebender Editor, Sicherung, 11 Oberflächensprachen und ein umfassendes Infobereich-Menü.",
+      "body": "<ul><li>Text zwischen vorkomponiertem Unicode (NFC), zerlegtem Unicode (NFD) und VIQR umwandeln.</li><li>Schwebender Editor: in einem eigenen Fenster tippen und per „Unicode kopieren“ in schwer kompatible Apps übernehmen.</li><li>Einstellungen und Wörterbuch sichern/wiederherstellen; Diagnose exportieren.</li><li>Oberfläche in 11 Sprachen, sofort umschaltbar ohne Neustart.</li><li>Start mit Windows, Minimieren in den Infobereich, Signalton beim Wechsel Vietnamesisch/Englisch.</li></ul>"
+    }
+  ],
+  "guide": [
+    {
+      "slug": "bat-dau",
+      "title": "Schnellstart",
+      "body": "<ol><li>Installieren Sie Én Key gemäß der <a href=\"{install}\">Installationsanleitung</a>.</li><li>Drücken Sie <kbd>Win</kbd> + <kbd>Space</kbd> und wählen Sie <strong>Bộ gõ tiếng Việt</strong> (vietnamesische Eingabemethode).</li><li>Achten Sie auf das Symbol <strong>VI/EN</strong> in der Taskleiste: VI bedeutet Vietnamesisch, EN Englisch. Ein Klick wechselt den Modus.</li><li>Probieren Sie es im Feld <strong>Testen</strong> auf der Seite Start von Én Key aus.</li></ol><p>Läuft auf Ihrem PC UniKey, EVKey oder eine andere Eingabemethode, schalten Sie diese aus (oder in den E-Modus), damit nicht zwei Eingabemethoden dieselbe Taste verarbeiten – die häufigste Ursache für Fehler wie „naày“ oder „tiêếng“.</p>"
+    },
+    {
+      "slug": "doi-viet-anh",
+      "title": "Ein-, Ausschalten und Vietnamesisch/Englisch wechseln",
+      "body": "<ul><li><kbd>Ctrl</kbd> + <kbd>Shift</kbd>: drücken und loslassen, ohne andere Taste. Kombinationen wie <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> wechseln den Modus nicht.</li><li>Sie können auf <kbd>Alt</kbd> + <kbd>Z</kbd> umstellen oder ganz auf ein Tastenkürzel verzichten – unter <strong>Einstellungen › Allgemein</strong>.</li><li>Auch der Schalter <strong>Vietnamesisch ist ein</strong> auf der Seite Start und das Infobereich-Menü schalten die Eingabe ein/aus.</li><li>Optional ertönt beim Wechsel Vietnamesisch/Englisch ein Signalton.</li></ul>"
+    },
+    {
+      "slug": "telex-vni",
+      "title": "Tippen mit Telex und VNI",
+      "body": "<table><thead><tr><th>Gewünscht</th><th>Telex</th><th>VNI</th></tr></thead><tbody><tr><td>â ê ô</td><td><code>aa ee oo</code></td><td><code>a6 e6 o6</code></td></tr><tr><td>ă ơ ư</td><td><code>aw ow uw</code></td><td><code>a8 o7 u7</code></td></tr><tr><td>đ</td><td><code>dd</code></td><td><code>d9</code></td></tr><tr><td>Akut, Gravis, Haken, Tilde, Punkt (sắc huyền hỏi ngã nặng)</td><td><code>s f r x j</code></td><td><code>1 2 3 4 5</code></td></tr><tr><td>Tonzeichen entfernen</td><td><code>z</code></td><td><code>0</code></td></tr></tbody></table><p>Die Eingabemethode wählen Sie auf der Seite Start (Telex/VNI) oder auf der Seite <strong>Eingabe</strong> (zusätzlich Simple Telex und VIQR).</p>"
+    },
+    {
+      "slug": "dat-dau",
+      "title": "Flexible Tonzeichen",
+      "body": "<ul><li>Tonzeichen können in der Mitte oder am Wortende getippt werden: <code>tieengs</code>, <code>tieesng</code> → tiếng; <code>hoafng</code>, <code>hoangf</code> → hoàng.</li><li>Auf der Seite Eingabe zwischen traditioneller (hòa, thúy) und moderner Platzierung (hoà, thuý) wählen.</li><li>Tonzeichentaste erneut drücken, um das Zeichen aufzuheben und den einfachen Buchstaben zu erhalten: <code>mixx</code> → mix, <code>gooogle</code> → google.</li><li>Backspace löscht genau einen sichtbaren Buchstaben: <code>tiếng</code> → <code>tiến</code>.</li></ul>"
+    },
+    {
+      "slug": "tieng-anh",
+      "title": "Englisch zwischendurch tippen",
+      "body": "<p>Én Key prüft die Silbenstruktur. Kann Ihre Eingabe kein vietnamesisches Wort sein, stellt die Eingabemethode automatisch die getippten Tasten wieder her:</p><ul><li>Sofort beim Tippen: <code>dơnl</code> → downl.</li><li>Beim Drücken von Space: office, power, coins, user, law… bleiben unverändert.</li><li>Doppelte Tonzeichentasten mitten im Wort (office, current, tariff) verschlucken keine Buchstaben mehr.</li></ul><p>Ein kleines englisches Wörterbuch bewahrt Wörter wie more und post. Häufige vietnamesische Silben sind geschützt, daher werden hair → hải, queen → quên, this → thí weiterhin vietnamesisch.</p><p>Innerhalb eines englischen Satzes (nach einem eindeutig englischen Wort) bleiben kurze, mehrdeutige Wörter Englisch, z. B. „I love this game“. Der Kontext endet bei einem vietnamesischen Wort, Enter, den Satzzeichen . ! ? oder einer Navigationstaste.</p>"
+    },
+    {
+      "slug": "viet-tat-chu-hoa",
+      "title": "Abkürzungen in GROSSBUCHSTABEN",
+      "body": "<p>Tippen Sie ein komplett großgeschriebenes Wort: Dach, Haken und đ werden angewendet, und das Wort bleibt beim Drücken von Space erhalten:</p><ul><li><code>HDDND</code> → HĐND</li><li><code>UBDD</code> → UBĐ</li><li><code>BCHTUW</code> → BCHTƯ</li><li><code>DDHQG</code> → ĐHQG</li></ul><p>Gilt für Wörter mit 2–8 Buchstaben ohne Tonzeichen, die keine englischen Wörter sind. Ein-/ausschalten auf der Seite Eingabe.</p>"
+    },
+    {
+      "slug": "tuy-chon-go",
+      "title": "Eingabeoptionen",
+      "body": "<p>Die Seite <strong>Eingabe</strong> bietet folgende Optionen (alle ein-/ausschaltbar):</p><ul><li>Quick Telex: <code>cc</code> → ch, <code>nn</code> → ng, <code>tt</code> → th…</li><li>Einzelnes <code>w</code> → ư; Tasten <kbd>[</kbd> <kbd>]</kbd> → ư ơ.</li><li>End-k erlauben (Đắk Lắk).</li><li>GROSSGESCHRIEBENE Wörter wie API beibehalten.</li><li>Satzanfang großschreiben.</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "title": "Kürzel",
+      "body": "<ol><li>Öffnen Sie die Seite <strong>Kürzel</strong> und klicken Sie auf <strong>Eintrag hinzufügen</strong>.</li><li>Geben Sie das Kürzel (z. B. <code>tphcm</code>) und die Ersetzung (thành phố hồ chí minh) ein.</li><li>Bereich wählen: global oder eine Anwendung; Auslösetasten wählen (Space, Enter, Tab, Satzzeichen).</li></ol><ul><li>Optional Groß-/Kleinschreibung beachten oder an die Großschreibung anpassen (TPHCM → THÀNH PHỐ HỒ CHÍ MINH).</li><li><strong>Importieren</strong> aus JSON- oder TXT-Dateien (eine Zeile pro Eintrag: <code>khóa=giá trị</code>, also Kürzel=Text) mit Vorschau und Duplikatbehandlung; <strong>Exportieren</strong> als UTF-8-JSON.</li><li>Alle Kürzel auf der Seite Start oder im Infobereich-Menü ein-/ausschalten.</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "title": "Hilfeleiste und Tipptraining",
+      "body": "<p>Aktivieren Sie <strong>Tipphilfe</strong> auf der Seite Start. Beim Tippen erscheint direkt neben der Einfügemarke eine kleine Leiste mit möglichen Buchstaben und deren Tippweise, z. B. <code>ơ = o + w</code>, <code>ô = o + o</code>. Die Leiste nimmt der Anwendung nie den Fokus.</p><ul><li>Seite <strong>Übung</strong> › Aussehen der Hilfeleiste: Farben, Schriftgröße, Schriftart, Fett, Abstände, Eckenradius und Deckkraft anpassen; eine von 4 Vorlagen wählen; Live-Vorschau; Warnung bei geringem Kontrast.</li><li>Seite <strong>Übung</strong> › Lektionen: 13 Lektionen von Vokalen und Tonzeichen bis zu Absätzen und langen Texten mit 1/2/5 Minuten. Ergebnisse mit Punkten bis 100, WPM und Genauigkeit; die Statistik wird gespeichert.</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "title": "Einstellungen pro Anwendung",
+      "body": "<p>Öffnen Sie die Seite <strong>Apps</strong> oder drücken Sie <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd> in der Anwendung, die Sie konfigurieren möchten.</p><ul><li>Erkennung der Anwendung über EXE-Dateiname, vollständigen Pfad oder Package Family.</li><li>Eigene Einstellungen: komplett ausschließen, Vietnamesisch ein/aus, Eingabemethode, Tipphilfe, Kürzel, Vorlesen.</li><li>Eingabeweg: Standard ist Automatisch (TSF). Für schwer kompatible Eingabefelder wählen Sie Schwebender Editor. Der Kompatibilitäts-Hook ist in dieser Version nicht verfügbar.</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "title": "Sprachausgabe",
+      "body": "<p>Aktivieren Sie <strong>Nach Space vorlesen</strong>, damit Én Key das gerade getippte Wort laut vorliest. Vorgelesen werden nur mit Space bestätigte Wörter.</p><ul><li><strong>Windows SAPI</strong>: nutzt die auf dem PC installierten Stimmen. Installieren Sie dazu die Stimme „Vietnamese“ unter Windows-Einstellungen › Zeit und Sprache › Spracherkennung.</li><li><strong>HTTP-Gateway</strong>: Vorlesedienst über https. Der API-Schlüssel wird mit DPAPI für Ihr Windows-Konto verschlüsselt und nie im Klartext gespeichert.</li><li>Tempo, Lautstärke, Stimme testen und Verbindung testen finden Sie unter <strong>Einstellungen › Sprache</strong>.</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "title": "Screenshots",
+      "body": "<p>Drücken Sie <kbd>PrintScreen</kbd>, klicken Sie in Én Key auf <strong>Screenshot</strong> oder wählen Sie den Eintrag im Infobereich-Menü. Der Bildschirm wird „eingefroren“, damit Sie einen Bereich wählen können.</p><ul><li>Bereich mit der Maus aufziehen oder ein ganzes Fenster anklicken. Mit 8 Ziehpunkten die Größe anpassen; die Anzeige zeigt die echte Pixelgröße.</li><li>Werkzeugleiste: Stift, Pfeil, Rechteck, Ellipse, Text, Textmarker, Mosaik (Verpixeln). Text tippen Sie direkt auf Vietnamesisch in einen transparenten, gestrichelten Rahmen.</li><li>Anmerkungen auswählen, verschieben, skalieren, löschen; <kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> für Rückgängig/Wiederholen.</li><li>Strichfarbe, Strichbreite, Textgröße, Textmarker-Deckkraft und Mosaik-Blockgröße einstellen.</li></ul><table><thead><tr><th>Taste</th><th>Funktion</th></tr></thead><tbody><tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>Bild kopieren</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>Als Datei speichern</td></tr><tr><td><kbd>F3</kbd></td><td>Bild auf dem Bildschirm anheften</td></tr><tr><td><kbd>Enter</kbd></td><td>Kopieren und schließen</td></tr><tr><td><kbd>Esc</kbd></td><td>Beenden</td></tr><tr><td><kbd>Shift</kbd> + <kbd>PrintScreen</kbd></td><td>Bereich wählen und sofort im Ordner speichern</td></tr></tbody></table><p>Alle Tasten lassen sich unter <strong>Einstellungen › Screenshot</strong> ändern – ebenso Speicherordner, Format PNG/JPEG/BMP, JPEG-Qualität und Dateinamenmuster.</p><p>Öffnet die PrintScreen-Taste unter Windows 11 das Snipping Tool, deaktivieren Sie „Bildschirmaufnahme mit der Drucktaste öffnen“ unter Windows-Einstellungen › Barrierefreiheit › Tastatur oder ändern Sie die Aufnahmetaste von Én Key.</p>"
+    },
+    {
+      "slug": "ma-mau",
+      "title": "Pixel, Farben und angeheftete Bilder",
+      "body": "<ul><li>Bereich <strong>Pixel &amp; Farbe</strong>: Lupe 4×/8×/16× (mit dem Mausrad umschalten), X/Y-Koordinaten, Farbcodes HEX/RGB/HSL/HSV und Kopier-Schaltfläche.</li><li>Pixellineal für Strecken oder Rechtecke; Pipette.</li><li>Gespeicherte Lieblingsfarben-Palette: hinzufügen, umbenennen, sortieren, löschen, als Stiftfarbe verwenden.</li><li><strong>Farbcode aufnehmen</strong> im Infobereich-Menü: Ein Klick auf einen beliebigen Bildschirmpunkt kopiert dessen Farbcode.</li><li>Angeheftete Bilder schweben über allen Fenstern: ziehen zum Verschieben, Mausrad zum Zoomen, Rechtsklick zum Kopieren, Speichern oder Schließen.</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "title": "Kodierungskonverter und schwebender Editor",
+      "body": "<ul><li><strong>Einstellungen › Kodierungskonverter</strong>: Text zwischen vorkomponiertem Unicode (NFC), zerlegtem Unicode (NFD) und VIQR umwandeln. Die Zwischenablage bleibt unverändert, bis Sie auf Ergebnis kopieren klicken.</li><li><strong>Schwebender Editor</strong> (Infobereich-Menü): in einem eigenen Fenster tippen, auf Unicode kopieren klicken und in Anwendungen einfügen, die keine Eingabemethode annehmen.</li></ul>"
+    },
+    {
+      "slug": "cai-dat",
+      "title": "Einstellungen, Sprache und Sicherung",
+      "body": "<ul><li><strong>Einstellungen › Allgemein</strong>: mit Windows starten, beim Schließen in den Infobereich minimieren, Benachrichtigungen, Umschalttaste Vietnamesisch/Englisch und <strong>Oberflächensprache</strong> (11 Sprachen, sofort wirksam).</li><li><strong>Einstellungen › Sicherung</strong>: Einstellungen und Kürzelwörterbuch sichern und wiederherstellen.</li><li><strong>Einstellungen › Diagnose</strong>: technische Informationen für Fehlerberichte exportieren (ohne Ihre getippten Inhalte).</li><li>Die Daten liegen unter <code>%LOCALAPPDATA%\\BoGoTiengViet\\data\\bogotiengviet.db</code>.</li></ul>"
+    },
+    {
+      "slug": "menu-khay",
+      "title": "Infobereich-Menü",
+      "body": "<p>Die X-Schaltfläche minimiert Én Key nur in den Infobereich. Klicken Sie mit der rechten Maustaste auf das Symbol im Infobereich, um:</p><ul><li>Vietnamesisch einzuschalten; Telex/VNI zu wählen; Tipphilfe, Kürzel und Sprachausgabe zu aktivieren.</li><li>den schwebenden Editor, Screenshots und die Farbaufnahme zu öffnen oder angeheftete Bilder zu schließen.</li><li>Einstellungen, die offizielle Website oder das Info-Fenster zu öffnen.</li><li>neu zu starten oder <strong>Vollständig beenden</strong> zu wählen.</li></ul>"
+    },
+    {
+      "slug": "rieng-tu",
+      "title": "Datenschutz und Sicherheit",
+      "body": "<ul><li>Én Key zeichnet Ihre Tastenanschläge nicht auf und führt kein Protokoll über getippte Inhalte.</li><li>Der Eingabekern arbeitet offline; es werden weder Text noch Zwischenablage oder Screenshots gesendet.</li><li>Nur wenn Sie das HTTP-Gateway für die Sprachausgabe aktivieren, werden bestätigte Wörter an die von Ihnen konfigurierte Adresse gesendet.</li><li>Der API-Schlüssel wird mit DPAPI verschlüsselt; in Passwortfeldern schaltet sich die Eingabe automatisch aus.</li></ul>"
+    }
+  ],
+  "install": [
+    {
+      "slug": "yeu-cau",
+      "title": "Systemvoraussetzungen",
+      "body": "<ul><li>Windows 10 oder Windows 11, 64-Bit (x64).</li><li>Administratorrechte, um die Eingabemethode bei Windows zu registrieren.</li><li>Etwa 10 MB freier Speicherplatz.</li></ul>"
+    },
+    {
+      "slug": "tai-ve",
+      "title": "1. Installer herunterladen",
+      "body": "<p>Laden Sie <code>{file}</code> auf der <a href=\"{download}\">Download-Seite</a> herunter. Laden Sie nur von bogotiengviet.com. Sie können den auf der Download-Seite angezeigten SHA-256-Wert mit der heruntergeladenen Datei vergleichen.</p>"
+    },
+    {
+      "slug": "chay-bo-cai",
+      "title": "2. Installer ausführen",
+      "body": "<ol><li>Öffnen Sie die heruntergeladene Datei und erlauben Sie Änderungen (UAC).</li><li>Warnt Windows SmartScreen, wählen Sie <strong>Weitere Informationen</strong> › <strong>Trotzdem ausführen</strong>.</li><li>Lassen Sie die Option <strong>Én Key zu meiner Tastaturliste hinzufügen</strong> aktiviert. Der Installer macht Én Key nicht automatisch zur Standardtastatur.</li><li>Klicken Sie auf Installieren und warten Sie, bis der Vorgang abgeschlossen ist. Die Eingabemethode wird für 64-Bit- und 32-Bit-Anwendungen registriert.</li></ol>"
+    },
+    {
+      "slug": "chon-bo-go",
+      "title": "3. Eingabemethode auswählen",
+      "body": "<ol><li>Drücken Sie <kbd>Win</kbd> + <kbd>Space</kbd> und wählen Sie <strong>Bộ gõ tiếng Việt</strong> (vietnamesische Eingabemethode).</li><li>In der Taskleiste erscheint das Symbol <strong>VI/EN</strong>. VI bedeutet, dass Vietnamesisch aktiv ist.</li><li>Schalten Sie UniKey, EVKey oder andere laufende Eingabemethoden aus.</li><li>Öffnen Sie Én Key, wählen Sie auf der Seite Start Telex oder VNI und tippen Sie zur Probe.</li></ol>"
+    },
+    {
+      "slug": "nang-cap",
+      "title": "Aktualisieren",
+      "body": "<p>Führen Sie den Installer der neuen Version einfach über der alten aus. Er schließt ein laufendes Én Key automatisch; Kürzelwörterbuch, Anwendungsprofile und Einstellungen bleiben erhalten.</p>"
+    },
+    {
+      "slug": "go-cai-dat",
+      "title": "Deinstallieren",
+      "body": "<ol><li>Öffnen Sie Windows-Einstellungen › Apps, wählen Sie <strong>Én Key - Bộ gõ tiếng Việt</strong> › Deinstallieren.</li><li>Entscheiden Sie bei der letzten Frage, ob die Daten erhalten bleiben (Standard) oder die Daten des aktuellen Kontos gelöscht werden.</li></ol><p>Das Deinstallationsprogramm entfernt die Registrierung der Eingabemethode vollständig und lässt andere Tastaturen unberührt.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kann Én Key zusammen mit UniKey oder EVKey laufen?",
+      "a": "Besser nicht gleichzeitig. Verarbeiten zwei Eingabemethoden dieselbe Taste, entstehen Fehler wie „naày“ oder „tiêếng“. Schalten Sie die andere Eingabemethode aus oder in den E-Modus (Englisch)."
+    },
+    {
+      "q": "Warum zeigt Windows bei der Installation eine SmartScreen-Warnung?",
+      "a": "SmartScreen warnt häufig bei neu veröffentlichter Software mit wenigen Downloads. Stellen Sie sicher, dass die Datei von bogotiengviet.com stammt, vergleichen Sie den SHA-256-Wert auf der Download-Seite und wählen Sie dann „Weitere Informationen“ › „Trotzdem ausführen“."
+    },
+    {
+      "q": "Ich sehe Én Key nicht, wenn ich Win + Space drücke?",
+      "a": "Die Eingabemethode erscheint unter dem Namen „Bộ gõ tiếng Việt“. Fehlt sie, führen Sie den Installer erneut aus und lassen Sie „Én Key zu meiner Tastaturliste hinzufügen“ aktiviert – oder fügen Sie sie manuell unter Windows-Einstellungen › Zeit und Sprache › Sprache hinzu."
+    },
+    {
+      "q": "Muss ich die Eingabemethode zum Englisch-Tippen ausschalten?",
+      "a": "Meist nicht. Én Key stellt Ihre Eingabe automatisch wieder her, wenn sie kein Vietnamesisch sein kann, und behält Englisch im englischen Satzkontext bei. Bei mehrdeutigen Wörtern die Tonzeichentaste wiederholen (z. B. mixx → mix) oder mit Ctrl + Shift auf EN umschalten."
+    },
+    {
+      "q": "Die PrintScreen-Taste öffnet das Snipping Tool statt Én Key?",
+      "a": "Deaktivieren Sie unter Windows 11 „Bildschirmaufnahme mit der Drucktaste öffnen“ in Windows-Einstellungen › Barrierefreiheit › Tastatur oder ändern Sie die Aufnahmetaste unter Einstellungen › Screenshot in Én Key."
+    },
+    {
+      "q": "Sammelt Én Key meine Eingaben?",
+      "a": "Nein. Én Key zeichnet keine Tastenanschläge auf, der Eingabekern läuft offline und sendet weder Text noch Zwischenablage oder Screenshots. Nur wenn Sie selbst das HTTP-Gateway für die Sprachausgabe aktivieren, werden bestätigte Wörter an die von Ihnen konfigurierte Adresse gesendet."
+    },
+    {
+      "q": "Wie übertrage ich mein Kürzelwörterbuch auf einen anderen PC?",
+      "a": "Sichern Sie unter Einstellungen › Sicherung alle Einstellungen samt Wörterbuch, oder exportieren Sie auf der Seite Kürzel eine JSON-Datei und importieren Sie diese auf dem neuen PC."
+    },
+    {
+      "q": "Was tun, wenn eine Anwendung kein Vietnamesisch annimmt?",
+      "a": "Drücken Sie Ctrl + Alt + U in dieser Anwendung und prüfen Sie, ob die App nicht ausgeschlossen und Vietnamesisch eingeschaltet ist. Bei schwer kompatiblen Eingabefeldern wählen Sie den Eingabeweg Schwebender Editor – oder öffnen den schwebenden Editor im Infobereich-Menü, tippen dort und fügen das Ergebnis ein."
+    },
+    {
+      "q": "Welche Oberflächensprachen unterstützt Én Key?",
+      "a": "11 Sprachen: Tiếng Việt, English, 中文 (简体), Español, Français, Deutsch, Português, Русский, 日本語, 한국어 und Bahasa Indonesia. Umstellen unter Einstellungen › Allgemein."
+    },
+    {
+      "q": "Wie beende ich Én Key vollständig?",
+      "a": "Die X-Schaltfläche minimiert Én Key nur in den Infobereich. Klicken Sie mit der rechten Maustaste auf das Symbol im Infobereich und wählen Sie „Vollständig beenden“."
+    }
+  ]
+}

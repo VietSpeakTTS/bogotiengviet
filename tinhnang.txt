@@ -1,0 +1,100 @@
+ÉN KEY - BỘ GÕ TIẾNG VIỆT 1.0.0 — DANH SÁCH TÍNH NĂNG
+Smart Keyboard & Desktop Tools · Type smarter. Work faster.
+Developed by ÉN · Powered by ENXanh Labs · https://bogotiengviet.com
+Copyright © 2026 ENXanh Labs. All rights reserved.
+
+====================================================================
+1. BỘ GÕ TIẾNG VIỆT (TSF — bộ gõ hệ thống thật của Windows)
+====================================================================
+- Chạy như một bàn phím Windows (Win+Space), 64-bit và 32-bit; không chặn phím kiểu hook.
+- Kiểu gõ: Telex, VNI, Simple Telex, VIQR.
+- Đặt dấu thanh kiểu truyền thống (hòa, thúy) hoặc kiểu mới (hoà, thuý).
+- Gõ dấu linh hoạt: dấu ở giữa hoặc cuối từ đều được (tieesng, tieengs → tiếng).
+- Lặp phím để hủy dấu, ra chữ gốc (mixx → mix, gooogle → google, DDDR → DDR).
+- Kiểm tra cấu trúc âm tiết: chỉ đặt dấu khi âm tiết có thể là tiếng Việt.
+- Tự trả về đúng phím đã gõ khi chữ không thể là tiếng Việt:
+  + ngay khi gõ (dơnl → downl), và khi bấm Space (office, power, coins, user, law…);
+  + phím thanh gõ đôi giữa từ (office, current, tariff) không còn mất chữ.
+- Từ điển tiếng Anh nhỏ + danh sách âm tiết Việt được bảo vệ:
+  + more, post giữ tiếng Anh; hair → hải, queen → quên, this → thí vẫn là tiếng Việt.
+- Ngữ cảnh câu tiếng Anh: sau một từ chắc chắn là tiếng Anh, từ ngắn nhập nhằng giữ tiếng Anh
+  ("I love this game"); hết ngữ cảnh khi gặp từ tiếng Việt, Enter, dấu . ! ?, phím di chuyển.
+- Viết tắt chữ HOA: HDDND → HĐND, UBDD → UBĐ, BCHTUW → BCHTƯ, DDHQG → ĐHQG.
+- Quick Telex (cc→ch, nn→ng, tt→th…), w đứng riêng → ư, phím [ ] → ư ơ, cho phép âm cuối k
+  (Đắk Lắk), giữ từ VIẾT HOA nguyên dạng (API), viết hoa chữ đầu câu — đều là tùy chọn.
+- Backspace xóa theo chữ hiển thị, không làm nhảy dấu.
+- Phím đổi Việt/Anh: Ctrl+Shift, Alt+Z hoặc không dùng (nút VI/EN trên thanh tác vụ).
+- Tự tắt trong ô mật khẩu; Shift+số, @ … luôn ra đúng ký tự kể cả khi Windows đang dùng bàn phím Vietnamese.
+
+====================================================================
+2. GÕ TẮT (TỪ ĐIỂN SQLITE)
+====================================================================
+- Thêm/sửa/xóa/bật-tắt mục gõ tắt; phạm vi toàn cục hoặc riêng từng ứng dụng.
+- Phím kích hoạt: Space, Enter, Tab, dấu câu; phân biệt hoa/thường; thích nghi chữ hoa.
+- Tìm kiếm, lọc; nhập (JSON/TXT, có xem trước, xử lý mục trùng) và xuất từ điển.
+
+====================================================================
+3. TẬP GÕ
+====================================================================
+- Thanh gợi ý cạnh con trỏ ở mọi ứng dụng: gõ "a" hiện ă â à ả ã á ạ kèm cách gõ.
+- Tùy chỉnh giao diện thanh gợi ý: màu (bảng màu, HEX, RGB), cỡ chữ, font, in đậm, khoảng cách,
+  bo góc, độ đục, 4 kiểu có sẵn, xem trước trực tiếp, cảnh báo độ tương phản.
+- Ô "Gõ thử" ở trang Tổng quan dùng chung giao diện với thanh gợi ý.
+- Luyện gõ: 13 bài (nguyên âm, dấu thanh, từ, câu, đoạn văn, bài dài 1/2/5 phút),
+  so sánh từng ký tự, chấm điểm thang 100, đồng hồ, WPM, độ chính xác, lưu thống kê.
+
+====================================================================
+4. HỒ SƠ THEO ỨNG DỤNG
+====================================================================
+- Cấu hình riêng cho từng ứng dụng (bật/tắt tiếng Việt, kiểu gõ, gợi ý, gõ tắt, đọc từ, loại trừ).
+- Ctrl+Alt+U mở ngay hồ sơ của ứng dụng đang dùng; nhận diện theo tên EXE / đường dẫn / package.
+
+====================================================================
+5. GIỌNG NÓI
+====================================================================
+- Đọc từ vừa gõ sau phím Space (chỉ chữ đã chốt).
+- Windows SAPI (giọng Vietnamese của Windows) hoặc HTTP gateway (khóa API mã hóa DPAPI).
+- Chỉnh tốc độ, âm lượng; đọc thử; kiểm tra kết nối.
+
+====================================================================
+6. CHỤP MÀN HÌNH
+====================================================================
+- Mở bằng PrintScreen (hoặc tab "Chụp ảnh", menu khay); Shift+PrintScreen = chọn vùng rồi lưu ngay.
+- Chọn vùng bằng kéo chuột hoặc click chọn cửa sổ; viền + 8 tay nắm chỉnh kích thước; nhãn kích thước thật.
+- Vẽ chú thích: bút, mũi tên, chữ nhật, elip, chữ (gõ tiếng Việt trực tiếp trên ảnh, khung nét đứt
+  trong suốt), tô sáng, mosaic (làm mờ); chọn/di chuyển/đổi cỡ/xóa; hoàn tác/làm lại.
+- Màu nét, độ dày, cỡ chữ, độ đậm tô sáng, cỡ ô mosaic.
+- Bảng "Pixel & màu": kính lúp 4×/8×/16×, tọa độ X/Y, mã màu HEX/RGB/HSL/HSV, sao chép mã màu.
+- Thước đo pixel (đoạn thẳng, hình chữ nhật), ống hút màu.
+- Bảng màu yêu thích (lưu SQLite): thêm, đổi tên, sắp xếp, xóa, dùng làm màu nét.
+- Sao chép ảnh / tọa độ / mã màu; lưu PNG/JPEG/BMP (Lưu thành… hoặc lưu nhanh vào thư mục);
+  ghim ảnh nổi trên màn hình (kéo, phóng to/nhỏ, sao chép, lưu).
+- "Lấy mã màu" từ menu khay: click một điểm là sao chép mã màu.
+- Phím trong lúc chụp và phím tắt toàn hệ thống đều đổi được; thư mục lưu, định dạng,
+  chất lượng JPEG, mẫu tên file cấu hình trong Cài đặt › Chụp màn hình.
+
+====================================================================
+7. TIỆN ÍCH KHÁC
+====================================================================
+- Chuyển bảng mã văn bản.
+- Soạn nổi: gõ trong cửa sổ riêng rồi sao chép Unicode cho ứng dụng khó tương thích.
+- Sao lưu / khôi phục cấu hình + từ điển; xuất thông tin chẩn đoán; xóa toàn bộ dữ liệu.
+- Chạy cùng Windows, thu về khay hệ thống, thông báo, âm báo khi chuyển Việt/Anh.
+- Menu khay: bật tiếng Việt, Telex/VNI, gợi ý tập gõ, gõ tắt, phát âm, soạn nổi, chụp màn hình,
+  lấy mã màu, đóng ảnh ghim, cài đặt, website chính thức, giới thiệu, khởi động lại, thoát.
+
+====================================================================
+8. GIAO DIỆN & NHẬN DIỆN
+====================================================================
+- Ngôn ngữ giao diện (Cài đặt › Chung), 11 thứ tiếng, đổi ngay không cần khởi động lại:
+  Tiếng Việt, English, 中文 (简体), Español, Français, Deutsch, Português, Русский, 日本語, 한국어,
+  Bahasa Indonesia. Bài luyện gõ và ví dụ tiếng Việt luôn giữ nguyên tiếng Việt.
+- Cửa sổ "Giới thiệu Én Key", website bogotiengviet.com ở footer, Cài đặt, menu khay.
+- Hỗ trợ DPI cao (Per-Monitor V2), giao diện Direct2D/DirectWrite, màu chủ đạo #C8102E.
+
+====================================================================
+9. CÀI ĐẶT & BẢO MẬT
+====================================================================
+- Bộ cài EnKey-Setup-1.0.0-x64.exe (~3 MB): đăng ký bộ gõ 64/32-bit, nâng cấp giữ dữ liệu,
+  gỡ cài đặt sạch (hỏi giữ hay xóa dữ liệu).
+- Không ghi lại phím đã gõ; lõi gõ hoạt động offline; không gửi dữ liệu gõ, clipboard hay ảnh chụp.

@@ -1,0 +1,264 @@
+// End-to-end Windows test: launches a real Notepad (x64 or SysWOW64 x86), activates the
+// "Bộ gõ tiếng Việt" TIP, sends physical-like key events with SendInput and reads the Edit
+// control text back. Aborts if Notepad is not the foreground window (never types elsewhere).
+//   bgtv_tsf_e2e <notepad.exe path>
+#include <windows.h>
+#include <msctf.h>
+#include <objbase.h>
+
+#include <cstdio>
+#include <string>
+#include <vector>
+
+#include "../../src/platform/windows/common/bgtv_win.h"
+
+using namespace bgtv::win;
+
+static HWND g_np = nullptr, g_edit = nullptr;
+static int g_fail = 0, g_pass = 0;
+
+static bool ensure_foreground() {
+    for (int i = 0; i < 20; ++i) {
+        if (GetForegroundWindow() == g_np) return true;
+        DWORD fg = GetWindowThreadProcessId(GetForegroundWindow(), nullptr), me = GetCurrentThreadId();
+        AttachThreadInput(me, fg, TRUE);
+        SetForegroundWindow(g_np);
+        AttachThreadInput(me, fg, FALSE);
+        Sleep(100);
+    }
+    return GetForegroundWindow() == g_np;
+}
+
+static bool key(WORD vk, bool shift = false) {
+    if (!ensure_foreground()) return false;
+    std::vector<INPUT> in;
+    auto push = [&](WORD v, bool up) {
+        INPUT i{};
+        i.type = INPUT_KEYBOARD;
+        i.ki.wVk = v;
+        i.ki.wScan = static_cast<WORD>(MapVirtualKeyW(v, MAPVK_VK_TO_VSC));
+        i.ki.dwFlags = up ? KEYEVENTF_KEYUP : 0;
+        in.push_back(i);
+    };
+    if (shift) push(VK_SHIFT, false);
+    push(vk, false);
+    push(vk, true);
+    if (shift) push(VK_SHIFT, true);
+    SendInput(static_cast<UINT>(in.size()), in.data(), sizeof(INPUT));
+    Sleep(35);
+    return true;
+}
+
+static bool type(const char* s) {
+    for (const char* p = s; *p; ++p) {
+        char c = *p;
+        bool ok;
+        if (c == ' ') ok = key(VK_SPACE);
+        else if (c == '\b') ok = key(VK_BACK);
+        else if (c == '\n') ok = key(VK_RETURN);
+        else if (c >= 'a' && c <= 'z') ok = key(static_cast<WORD>('A' + (c - 'a')));
+        else if (c >= 'A' && c <= 'Z') ok = key(static_cast<WORD>(c), true);
+        else if (c >= '0' && c <= '9') ok = key(static_cast<WORD>(c));
+        else if (c == ',') ok = key(VK_OEM_COMMA);
+        else if (c == '@') ok = key('2', true);
+        else if (c == '!') ok = key('1', true);
+        else if (c == '#') ok = key('3', true);
+        else if (c == '$') ok = key('4', true);
+        else if (c == '(') ok = key('9', true);
+        else if (c == ')') ok = key('0', true);
+        else if (c == '.') ok = key(VK_OEM_PERIOD);
+        else ok = true;
+        if (!ok) return false;
+    }
+    Sleep(250);
+    return true;
+}
+
+static std::wstring text() {
+    int n = static_cast<int>(SendMessageW(g_edit, WM_GETTEXTLENGTH, 0, 0));
+    std::wstring s(static_cast<size_t>(n) + 1, L'\0');
+    SendMessageW(g_edit, WM_GETTEXT, static_cast<WPARAM>(n) + 1, reinterpret_cast<LPARAM>(s.data()));
+    s.resize(static_cast<size_t>(n));
+    return s;
+}
+
+static void click_at_start() {
+    // Mouse click at the very beginning of the Edit control (like a user clicking/selecting with the mouse).
+    POINT p{3, 8};
+    ClientToScreen(g_edit, &p);
+    SetCursorPos(p.x, p.y);
+    INPUT m[2] = {};
+    m[0].type = m[1].type = INPUT_MOUSE;
+    m[0].mi.dwFlags = MOUSEEVENTF_LEFTDOWN;
+    m[1].mi.dwFlags = MOUSEEVENTF_LEFTUP;
+    SendInput(2, m, sizeof(INPUT));
+    Sleep(300);
+}
+
+static void expect_click(const char* name, const char* before, const char* after, const wchar_t* want) {
+    SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+    Sleep(100);
+    if (!type(before)) { ++g_fail; return; }
+    click_at_start();
+    if (!type(after)) { ++g_fail; return; }
+    key(VK_END);
+    Sleep(250);
+    std::wstring got = text();
+    const bool ok = got == want;
+    ok ? ++g_pass : ++g_fail;
+    std::printf("%s %-28s want=\"%s\" got=\"%s\"\n", ok ? "PASS" : "FAIL", name, wide_to_utf8(want).c_str(), wide_to_utf8(got).c_str());
+}
+
+static void clear() {
+    SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+    Sleep(100);
+}
+
+static void expect(const char* name, const char* keys, const wchar_t* want) {
+    clear();
+    if (!type(keys)) {
+        ++g_fail;
+        std::printf("ABORT %s: Notepad lost foreground\n", name);
+        return;
+    }
+    key(VK_END);  // like a user moving the caret: the TIP commits the open word, then forwards End
+    Sleep(250);
+    std::wstring got = text();
+    std::wstring w = want;
+    const bool ok = got == w;
+    ok ? ++g_pass : ++g_fail;
+    std::string g8 = wide_to_utf8(got), w8 = wide_to_utf8(w);
+    std::printf("%s %-28s keys=\"%s\" want=\"%s\" got=\"%s\"\n", ok ? "PASS" : "FAIL", name, keys, w8.c_str(), g8.c_str());
+}
+
+int wmain(int argc, wchar_t** argv) {
+    if (argc < 2) return 2;
+    SetConsoleOutputCP(CP_UTF8);
+    CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED);
+    // Make sure the TIP is in the user's input list, then activate it for the session.
+    ITfInputProcessorProfileMgr* mgr = nullptr;
+    if (FAILED(CoCreateInstance(CLSID_TF_InputProcessorProfiles, nullptr, CLSCTX_INPROC_SERVER, IID_ITfInputProcessorProfileMgr,
+                                reinterpret_cast<void**>(&mgr)))) {
+        std::printf("cannot create profile manager\n");
+        return 3;
+    }
+    STARTUPINFOW si{sizeof si};
+    PROCESS_INFORMATION pi{};
+    std::wstring cmd = L"\"" + std::wstring(argv[1]) + L"\"";
+    if (!CreateProcessW(nullptr, cmd.data(), nullptr, nullptr, FALSE, 0, nullptr, nullptr, &si, &pi)) {
+        std::printf("cannot start notepad\n");
+        return 4;
+    }
+    WaitForInputIdle(pi.hProcess, 5000);
+    for (int i = 0; i < 50 && !g_np; ++i) {
+        EnumWindows([](HWND h, LPARAM lp) -> BOOL {
+            DWORD pid = 0;
+            GetWindowThreadProcessId(h, &pid);
+            if (pid == static_cast<DWORD>(lp) && IsWindowVisible(h)) {
+                g_np = h;
+                return FALSE;
+            }
+            return TRUE;
+        }, static_cast<LPARAM>(pi.dwProcessId));
+        Sleep(100);
+    }
+    g_edit = g_np ? FindWindowExW(g_np, nullptr, L"Edit", nullptr) : nullptr;
+    if (!g_edit) {
+        std::printf("notepad Edit control not found\n");
+        TerminateProcess(pi.hProcess, 0);
+        return 5;
+    }
+    ensure_foreground();
+    HRESULT hr = mgr->ActivateProfile(TF_PROFILETYPE_INPUTPROCESSOR, kLangId, CLSID_TextService, GUID_Profile, nullptr,
+                                      TF_IPPMF_FORSESSION | TF_IPPMF_ENABLEPROFILE);
+    std::printf("ActivateProfile(for session) hr=0x%08lX\n", static_cast<unsigned long>(hr));
+    // Also ask the Notepad thread itself to switch to the Vietnamese input language.
+    PostMessageW(g_np, WM_INPUTLANGCHANGEREQUEST, 0, reinterpret_cast<LPARAM>(reinterpret_cast<HKL>(static_cast<ULONG_PTR>(0x042A042A))));
+    Sleep(800);
+    ensure_foreground();
+    SetFocus(g_edit);
+
+    std::string snap;
+    read_file_utf8(snapshot_path(), snap, 8u << 20);
+    const bool vni = snap.find("\"method\":\"vni\"") != std::string::npos;
+    std::printf("configured method: %s\n", vni ? "VNI" : "Telex");
+    if (vni) {
+        expect("shift digits", "abc@gmail.com !#$()", L"abc@gmail.com !#$()");
+        expect("vni tiếng (dấu cuối)", "tie6ng1", L"tiếng");
+        expect("vni tiếng (dấu giữa)", "tie61ng", L"tiếng");
+        expect("vni space commits once", "vie6t5 nam ", L"việt nam ");
+        expect("vni escape a66", "a66", L"a6");
+        expect("vni duong", "d9u7o7ng2", L"đường");
+        expect("vni backspace grapheme", "tie6ng1\b", L"tiến");
+        expect("vni backspace rebase", "tie6ng1\bg", L"tiếng");
+        expect("macro tphcm", "tphcm ", L"thành phố hồ chí minh ");
+        expect("macro ko", "ko ", L"không ");
+        expect("vni uppercase", "Nguye6n4", L"Nguyễn");
+        expect("vni punctuation", "xin, chao2.", L"xin, chào.");
+        expect("vni enter forwarded", "vie6t5\nnam", L"việt\r\nnam");
+        expect("vni no leading digit", "1a", L"1a");
+        expect("vni anti double", "na2y lo64i tie6ng1 vie6t5", L"này lỗi tiếng việt");
+        std::printf("\nE2E %S: %d passed, %d failed\n", argv[1], g_pass, g_fail);
+        SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+        PostMessageW(g_np, WM_CLOSE, 0, 0);
+        Sleep(500);
+        TerminateProcess(pi.hProcess, 0);
+        mgr->Release();
+        return g_fail ? 1 : 0;
+    }
+    expect_click("mouse click while composing", "xin chaof", "X", L"Xxin chào");
+    expect_click("mouse click after space", "xin chaof ", "X", L"Xxin chào ");
+    if (argc > 3 && std::wstring(argv[2]) == L"--demo") {  // show the bar for a screenshot, then close
+        type(wide_to_utf8(argv[3]).c_str());
+        Sleep(5000);
+        SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+        PostMessageW(g_np, WM_CLOSE, 0, 0);
+        Sleep(300);
+        TerminateProcess(pi.hProcess, 0);
+        return 0;
+    }
+    expect("shift digits", "abc@gmail.com !#$()", L"abc@gmail.com !#$()");
+    expect("telex digits", "so 12345", L"so 12345");
+    expect("live restore downl", "downl", L"downl");
+    expect("live restore download", "download ", L"download ");
+    expect("live restore case", "case ", L"case ");
+        expect("double tone key office", "office ", L"office ");
+        expect("marked nucleus power", "power ", L"power ");
+        expect("incomplete user", "user ", L"user ");
+        expect("open nucleus coins", "coins ", L"coins ");
+        expect("vn nguoi still ok", "nguwowif ", L"người ");
+        expect("vn thich still ok", "thichs ", L"thích ");
+        expect("english sentence keeps this", "I love this game ", L"I love this game ");
+        expect("vn thi alone", "this ", L"thí ");
+        expect("dictionary more", "more ", L"more ");
+        expect("protected hai", "hair ", L"hải ");
+        expect("protected quen", "queen ", L"quên ");
+        expect("escape honoured in english", "love off ", L"love of ");
+        expect("caps abbreviation HDND", "HDDND ", L"HĐND ");
+        expect("caps abbreviation BCHTU", "BCHTUW ", L"BCHTƯ ");
+        expect("caps english stays", "SCHOOL ", L"SCHOOL ");
+        expect("caps vietnamese word", "VIEETJ NAM ", L"VIỆT NAM ");
+    expect("telex tiếng (dấu cuối)", "tieengs", L"tiếng");
+    expect("telex tiếng (dấu giữa)", "tieesng", L"tiếng");
+    expect("space commits once", "vieetj nam ", L"việt nam ");
+    expect("escape dowwnload", "dowwnload", L"download");
+    expect("viet priority mix", "mix too", L"mĩ tô");
+    expect("backspace grapheme", "tieengs\b", L"tiến");
+    expect("backspace rebase", "tieengs\bg", L"tiếng");
+    expect("macro tphcm", "tphcm ", L"thành phố hồ chí minh ");
+    expect("macro ko", "ko ", L"không ");
+    expect("duowng uow", "dduowngf", L"đường");
+    expect("uppercase", "Nguyeenx", L"Nguyễn");
+    expect("punctuation commits", "xin, chaof.", L"xin, chào.");
+    expect("enter forwarded", "vieetj\nnam", L"việt\r\nnam");
+    expect("no reopen after space", "tieeng s", L"tiêng s");
+    expect("anti double naay", "nafy looix tieengs vieetj", L"này lỗi tiếng việt");
+
+    std::printf("\nE2E %S: %d passed, %d failed\n", argv[1], g_pass, g_fail);
+    SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+    PostMessageW(g_np, WM_CLOSE, 0, 0);
+    Sleep(500);
+    TerminateProcess(pi.hProcess, 0);
+    mgr->Release();
+    return g_fail ? 1 : 0;
+}

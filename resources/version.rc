@@ -1,0 +1,49 @@
+// Shared VERSIONINFO for every binary. Identity comes from app_info.h (single source, UTF-8).
+// Targets may override BGTV_RC_FILENAME / BGTV_RC_INTERNAL / BGTV_RC_COMMENTS (ASCII) and BGTV_RC_DLL.
+#pragma code_page(65001)
+#include <winver.h>
+#include "app_info.h"
+
+#ifndef BGTV_RC_FILENAME
+#define BGTV_RC_FILENAME APPINFO_EXE_NAME
+#endif
+#ifndef BGTV_RC_INTERNAL
+#define BGTV_RC_INTERNAL APPINFO_PRODUCT_NAME_ASCII
+#endif
+#ifndef BGTV_RC_COMMENTS
+#define BGTV_RC_COMMENTS APPINFO_DESCRIPTION
+#endif
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION APPINFO_VERSION_RC
+ PRODUCTVERSION APPINFO_VERSION_RC
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+#ifdef BGTV_RC_DLL
+ FILETYPE VFT_DLL
+#else
+ FILETYPE VFT_APP
+#endif
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "042a04b0"
+        BEGIN
+            VALUE "CompanyName", APPINFO_TECH_PROVIDER
+            VALUE "FileDescription", APPINFO_PRODUCT_NAME
+            VALUE "FileVersion", APPINFO_FILE_VERSION
+            VALUE "InternalName", BGTV_RC_INTERNAL
+            VALUE "LegalCopyright", APPINFO_COPYRIGHT_FULL
+            VALUE "OriginalFilename", BGTV_RC_FILENAME
+            VALUE "ProductName", APPINFO_PRODUCT_NAME
+            VALUE "ProductVersion", APPINFO_VERSION
+            VALUE "Comments", BGTV_RC_COMMENTS
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x042a, 1200
+    END
+END

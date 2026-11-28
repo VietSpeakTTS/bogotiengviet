@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "code": "vi",
+    "native": "Tiếng Việt",
+    "locale": "vi_VN"
+  },
+  "strings": {
+    "site_tagline": "Bộ gõ tiếng Việt",
+    "nav_features": "Tính năng",
+    "nav_guide": "Hướng dẫn sử dụng",
+    "nav_install": "Cài đặt",
+    "nav_faq": "Câu hỏi thường gặp",
+    "nav_download": "Tải về",
+    "lang_label": "Ngôn ngữ",
+    "menu": "Menu",
+    "skip": "Bỏ qua đến nội dung",
+    "breadcrumb_home": "Trang chủ",
+    "hero_kicker": "Én Key — Bộ gõ tiếng Việt",
+    "hero_title_1": "Gõ tiếng Việt.",
+    "hero_title_2": "Làm việc gọn hơn.",
+    "hero_sub": "Telex, VNI và những tiện ích thiết thực cho công việc trên Windows.",
+    "cta_download": "Tải cho Windows",
+    "cta_guide": "Xem hướng dẫn",
+    "cta_meta": "Phiên bản {version} · Windows 10/11 64-bit · {size}",
+    "hero_caption": "Gợi ý trực quan. Gõ tắt theo ý bạn. Thiết lập theo ứng dụng.",
+    "home_feat_title": "Mọi thứ bạn cần để gõ tiếng Việt",
+    "home_feat_sub": "Một bộ gõ chạy đúng chuẩn Windows, kèm các công cụ nhỏ mà bạn dùng mỗi ngày.",
+    "home_feat_more": "Xem tất cả tính năng",
+    "shot_kicker": "Công cụ màn hình",
+    "shot_title_1": "Chụp và ghi chú.",
+    "shot_title_2": "Ngay trên màn hình.",
+    "shot_desc": "Chọn vùng, đánh dấu, lấy màu và ghim ảnh trong cùng một công cụ.",
+    "shot_more": "Cách dùng công cụ chụp",
+    "privacy_title": "Riêng tư theo mặc định",
+    "privacy_text": "Én Key không ghi lại phím bạn gõ. Lõi gõ hoạt động hoàn toàn offline, không gửi văn bản, clipboard hay ảnh chụp đi đâu cả.",
+    "start_title": "Bắt đầu với Én Key",
+    "start_sub": "Tải bộ cài. Cài đặt. Chọn Telex hoặc VNI.",
+    "start_install": "Hướng dẫn cài đặt",
+    "start_faq": "Câu hỏi thường gặp",
+    "mock_vi_on": "Tiếng Việt đang bật",
+    "mock_guide": "Gợi ý tập gõ",
+    "mock_macro": "Gõ tắt",
+    "mock_try": "Gõ thử",
+    "mock_speech": "Giọng nói",
+    "mock_read_space": "Đọc sau phím Space",
+    "mock_voice": "Giọng nói:",
+    "mock_voice_val": "Windows SAPI",
+    "mock_per_app": "Theo ứng dụng",
+    "mock_manage": "Quản lý",
+    "mock_per_app_hint": "Nhấn Ctrl + Alt + U khi đang ở một ứng dụng để mở cấu hình riêng cho ứng dụng đó.",
+    "mock_pixel": "Pixel & màu",
+    "mock_pixel_color": "Màu điểm ảnh",
+    "mock_palette": "Bảng màu",
+    "mock_copy": "Sao chép",
+    "mock_save": "Lưu",
+    "mock_shot_hint": "Ctrl+C: Sao chép ảnh · Ctrl+S: Lưu · F3: Ghim · Esc: Thoát",
+    "features_title": "Tính năng của Én Key",
+    "features_sub": "Bộ gõ tiếng Việt chạy như một bàn phím thật của Windows, cùng gõ tắt, tập gõ, hồ sơ theo ứng dụng, giọng nói và công cụ chụp màn hình.",
+    "guide_title": "Hướng dẫn sử dụng",
+    "guide_sub": "Tất cả những gì Én Key làm được và cách dùng từng tính năng.",
+    "install_title": "Cài đặt Én Key",
+    "install_sub": "Cài trong khoảng một phút. Bộ cài đăng ký bộ gõ với Windows cho cả ứng dụng 64-bit và 32-bit.",
+    "faq_title": "Câu hỏi thường gặp",
+    "faq_sub": "Những thắc mắc phổ biến khi cài đặt và gõ tiếng Việt với Én Key.",
+    "download_title": "Tải Én Key cho Windows",
+    "download_sub": "Bộ cài chính thức, tải trực tiếp từ bogotiengviet.com.",
+    "download_btn": "Tải bộ cài",
+    "download_file": "Tệp",
+    "download_version": "Phiên bản",
+    "download_size": "Dung lượng",
+    "download_req": "Yêu cầu",
+    "download_req_val": "Windows 10 hoặc Windows 11, 64-bit (x64). Cần quyền quản trị khi cài.",
+    "download_sha": "SHA-256",
+    "download_note": "Windows SmartScreen có thể hiện cảnh báo khi chạy bộ cài mới. Chỉ chạy tệp tải từ bogotiengviet.com, kiểm tra mã SHA-256 nếu cần, rồi chọn \"Thông tin thêm\" › \"Vẫn chạy\".",
+    "download_unavailable": "Bộ cài đang được cập nhật. Vui lòng quay lại sau.",
+    "download_next": "Sau khi tải xong, làm theo hướng dẫn cài đặt.",
+    "toc": "Trong trang này",
+    "back_top": "Lên đầu trang",
+    "footer_privacy": "Không quảng cáo. Không theo dõi. Không gửi dữ liệu gõ.",
+    "footer_product": "Sản phẩm",
+    "footer_help": "Trợ giúp",
+    "notfound_title": "Không tìm thấy trang",
+    "notfound_text": "Trang bạn tìm không tồn tại hoặc đã được chuyển đi.",
+    "notfound_home": "Về trang chủ",
+    "seo_home_title": "Én Key - Bộ gõ tiếng Việt cho Windows (Telex, VNI)",
+    "seo_home_desc": "Én Key là bộ gõ tiếng Việt cho Windows 10/11: Telex, VNI, tự sửa chữ tiếng Anh, gõ tắt, tập gõ, cấu hình theo ứng dụng và công cụ chụp màn hình. Hoạt động offline.",
+    "seo_features_title": "Tính năng - Én Key, bộ gõ tiếng Việt cho Windows",
+    "seo_features_desc": "Danh sách đầy đủ tính năng của Én Key: bộ gõ TSF, Telex/VNI, kiểm tra chính tả âm tiết, gõ tắt SQLite, tập gõ, hồ sơ ứng dụng, giọng nói, chụp màn hình và lấy mã màu.",
+    "seo_guide_title": "Hướng dẫn sử dụng Én Key - Bộ gõ tiếng Việt",
+    "seo_guide_desc": "Hướng dẫn chi tiết cách gõ Telex, VNI, đặt dấu, gõ tiếng Anh xen kẽ, viết tắt chữ hoa, gõ tắt, tập gõ, cấu hình theo ứng dụng, giọng nói và chụp màn hình với Én Key.",
+    "seo_install_title": "Cài đặt Én Key trên Windows 10/11",
+    "seo_install_desc": "Các bước tải và cài Én Key, thêm bộ gõ vào danh sách bàn phím Windows, chọn bằng Win + Space, nâng cấp và gỡ cài đặt.",
+    "seo_faq_title": "Câu hỏi thường gặp - Én Key",
+    "seo_faq_desc": "Giải đáp lỗi gõ dấu bị lặp, chạy cùng UniKey/EVKey, cảnh báo SmartScreen, phím PrintScreen, gõ tiếng Anh, sao lưu dữ liệu và quyền riêng tư của Én Key.",
+    "seo_download_title": "Tải Én Key 1.0.0 cho Windows - Bộ gõ tiếng Việt",
+    "seo_download_desc": "Tải bộ cài chính thức Én Key cho Windows 10/11 64-bit, kèm mã SHA-256 để kiểm tra tệp.",
+    "gallery_title": "Giao diện phần mềm",
+    "gallery_sub": "Ảnh chụp thật từ Én Key 1.0.0.",
+    "shot_overview": "Tổng quan",
+    "shot_typing": "Kiểu gõ",
+    "shot_learn": "Luyện gõ",
+    "shot_learn_style": "Giao diện thanh gợi ý",
+    "shot_macros": "Gõ tắt",
+    "shot_apps": "Theo ứng dụng",
+    "shot_settings": "Cài đặt chung",
+    "shot_settings_capture": "Cài đặt chụp màn hình",
+    "shot_settings_speech": "Giọng nói",
+    "shot_settings_convert": "Chuyển bảng mã"
+  },
+  "features": [
+    {
+      "slug": "bo-go",
+      "icon": "keyboard",
+      "title": "Bộ gõ tiếng Việt chuẩn Windows",
+      "summary": "Chạy như một bàn phím thật của Windows (TSF), cho cả ứng dụng 64-bit và 32-bit.",
+      "body": "<ul><li>Chọn bằng <kbd>Win</kbd> + <kbd>Space</kbd> như mọi bàn phím khác; không chặn phím kiểu hook.</li><li>Kiểu gõ: Telex, VNI, Simple Telex, VIQR.</li><li>Đặt dấu kiểu truyền thống (hòa, thúy) hoặc kiểu mới (hoà, thuý).</li><li>Gõ dấu linh hoạt: dấu ở giữa hoặc cuối từ đều được (<code>tieesng</code>, <code>tieengs</code> → tiếng).</li><li>Backspace xóa đúng một chữ hiển thị, không làm nhảy dấu.</li><li>Tự tắt trong ô mật khẩu; Shift + số, @ … luôn ra đúng ký tự.</li><li>Đổi Việt/Anh bằng <kbd>Ctrl</kbd> + <kbd>Shift</kbd>, <kbd>Alt</kbd> + <kbd>Z</kbd> hoặc nút VI/EN trên thanh tác vụ.</li></ul>"
+    },
+    {
+      "slug": "chinh-ta",
+      "icon": "spell",
+      "title": "Gõ tiếng Anh xen kẽ không cần tắt bộ gõ",
+      "summary": "Kiểm tra cấu trúc âm tiết và tự trả về đúng chữ bạn gõ khi đó không phải tiếng Việt.",
+      "body": "<ul><li>Chỉ đặt dấu khi âm tiết có thể là tiếng Việt.</li><li>Tự trả về phím đã gõ ngay khi gõ (<code>dơnl</code> → downl) và khi nhấn Space (office, power, coins, user, law…).</li><li>Lặp phím để hủy dấu: <code>mixx</code> → mix, <code>dowwnload</code> → download.</li><li>Từ điển tiếng Anh nhỏ cùng danh sách âm tiết Việt được bảo vệ: more, post giữ tiếng Anh; hair → hải, queen → quên vẫn là tiếng Việt.</li><li>Ngữ cảnh câu tiếng Anh: sau một từ chắc chắn là tiếng Anh, từ ngắn nhập nhằng được giữ tiếng Anh (\"I love this game\").</li></ul>"
+    },
+    {
+      "slug": "viet-tat",
+      "icon": "caps",
+      "title": "Viết tắt chữ HOA",
+      "summary": "Gõ nhanh các từ viết tắt như HĐND, UBĐ, ĐHQG mà không bị trả về chữ gốc.",
+      "body": "<ul><li><code>HDDND</code> → HĐND, <code>UBDD</code> → UBĐ, <code>BCHTUW</code> → BCHTƯ, <code>DDHQG</code> → ĐHQG.</li><li>Áp dụng cho từ viết hoa toàn bộ dài 2–8 chữ, không có dấu thanh.</li><li>Có thể bật/tắt trong trang Kiểu gõ.</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "icon": "macro",
+      "title": "Gõ tắt",
+      "summary": "Từ điển gõ tắt lưu trong SQLite, áp dụng toàn cục hoặc riêng từng ứng dụng.",
+      "body": "<ul><li>Thêm, sửa, xóa, bật/tắt từng mục; phạm vi toàn cục hoặc theo ứng dụng.</li><li>Phím kích hoạt: Space, Enter, Tab, dấu câu; phân biệt hoa/thường hoặc tự thích nghi chữ hoa.</li><li>Tìm kiếm và lọc; nhập JSON/TXT có xem trước và xử lý mục trùng; xuất ra JSON UTF-8.</li><li>Ví dụ: <code>tphcm</code> + Space → thành phố hồ chí minh.</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "icon": "learn",
+      "title": "Tập gõ và thanh gợi ý",
+      "summary": "Thanh gợi ý hiện cách gõ ngay cạnh con trỏ, kèm 13 bài luyện có chấm điểm.",
+      "body": "<ul><li>Gõ \"a\" là thấy ă â à ả ã á ạ cùng cách gõ, ở mọi ứng dụng, không lấy mất focus.</li><li>Tùy chỉnh màu (bảng màu, HEX, RGB), cỡ chữ, font, khoảng cách, bo góc, độ đục; 4 kiểu có sẵn; cảnh báo độ tương phản.</li><li>13 bài luyện: nguyên âm, dấu thanh, từ, câu, đoạn văn, bài dài 1/2/5 phút.</li><li>So sánh từng ký tự, chấm điểm thang 100, đồng hồ, WPM, độ chính xác và lưu thống kê.</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "icon": "apps",
+      "title": "Hồ sơ theo ứng dụng",
+      "summary": "Mỗi ứng dụng có thể có cấu hình riêng; mở nhanh bằng Ctrl + Alt + U.",
+      "body": "<ul><li>Bật/tắt tiếng Việt, kiểu gõ, gợi ý, gõ tắt, đọc từ hoặc loại trừ hoàn toàn cho từng ứng dụng.</li><li>Nhận diện theo tên tệp EXE, đường dẫn đầy đủ hoặc package của ứng dụng Store.</li><li><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd> mở ngay hồ sơ của ứng dụng đang dùng.</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "icon": "speech",
+      "title": "Giọng nói",
+      "summary": "Đọc to từ vừa gõ sau phím Space, giúp kiểm tra chính tả bằng tai.",
+      "body": "<ul><li>Chỉ đọc chữ đã chốt sau Space (sau gõ tắt, dấu, chữ hoa).</li><li>Dùng giọng Windows SAPI có sẵn trên máy hoặc HTTP gateway; khóa API được mã hóa bằng DPAPI.</li><li>Chỉnh tốc độ, âm lượng; đọc thử; kiểm tra kết nối. Tắt là không gửi gì.</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "icon": "camera",
+      "title": "Chụp màn hình và ghi chú",
+      "summary": "Chọn vùng, vẽ chú thích, đo pixel, lấy mã màu và ghim ảnh nổi trên màn hình.",
+      "body": "<ul><li><kbd>PrintScreen</kbd> để chụp, <kbd>Shift</kbd> + <kbd>PrintScreen</kbd> để chọn vùng rồi lưu ngay.</li><li>Kéo chuột chọn vùng hoặc click chọn cửa sổ; 8 tay nắm chỉnh kích thước; nhãn kích thước thật.</li><li>Bút, mũi tên, chữ nhật, elip, chữ (gõ tiếng Việt trực tiếp trên ảnh), tô sáng, mosaic; hoàn tác/làm lại.</li><li>Bảng \"Pixel & màu\": kính lúp 4×/8×/16×, tọa độ, mã màu HEX/RGB/HSL/HSV; thước đo; ống hút màu; bảng màu yêu thích.</li><li>Sao chép ảnh, lưu PNG/JPEG/BMP, ghim ảnh nổi trên màn hình.</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "icon": "tools",
+      "title": "Tiện ích khác",
+      "summary": "Chuyển bảng mã, soạn nổi, sao lưu, 11 ngôn ngữ giao diện và menu khay đầy đủ.",
+      "body": "<ul><li>Chuyển văn bản giữa Unicode dựng sẵn (NFC), Unicode tổ hợp (NFD) và VIQR.</li><li>Soạn nổi: gõ trong cửa sổ riêng rồi sao chép Unicode cho ứng dụng khó tương thích.</li><li>Sao lưu / khôi phục cấu hình và từ điển; xuất thông tin chẩn đoán.</li><li>Giao diện 11 ngôn ngữ, đổi ngay không cần khởi động lại.</li><li>Chạy cùng Windows, thu về khay hệ thống, âm báo khi chuyển Việt/Anh.</li></ul>"
+    }
+  ],
+  "guide": [
+    {
+      "slug": "bat-dau",
+      "title": "Bắt đầu nhanh",
+      "body": "<ol><li>Cài Én Key theo <a href=\"{install}\">hướng dẫn cài đặt</a>.</li><li>Nhấn <kbd>Win</kbd> + <kbd>Space</kbd> và chọn <strong>Bộ gõ tiếng Việt</strong>.</li><li>Nhìn biểu tượng <strong>VI/EN</strong> trên thanh tác vụ: VI là đang gõ tiếng Việt, EN là gõ tiếng Anh. Bấm vào để đổi.</li><li>Gõ thử trong ô <strong>Gõ thử</strong> ở trang Tổng quan của Én Key.</li></ol><p>Nếu máy đang chạy UniKey, EVKey hay bộ gõ khác, hãy tắt chúng (hoặc chuyển sang chế độ E) để hai bộ gõ không cùng xử lý một phím — đây là nguyên nhân thường gặp của lỗi \"naày\", \"tiêếng\".</p>"
+    },
+    {
+      "slug": "doi-viet-anh",
+      "title": "Bật, tắt và đổi Việt/Anh",
+      "body": "<ul><li><kbd>Ctrl</kbd> + <kbd>Shift</kbd>: nhấn rồi thả, không kèm phím khác. Các tổ hợp như <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> không đổi chế độ.</li><li>Có thể đổi sang <kbd>Alt</kbd> + <kbd>Z</kbd> hoặc không dùng phím tắt, trong <strong>Cài đặt › Chung</strong>.</li><li>Công tắc <strong>Tiếng Việt đang bật</strong> ở trang Tổng quan và menu khay cũng bật/tắt được.</li><li>Tùy chọn phát âm báo khi chuyển Việt/Anh.</li></ul>"
+    },
+    {
+      "slug": "telex-vni",
+      "title": "Gõ Telex và VNI",
+      "body": "<table><thead><tr><th>Muốn có</th><th>Telex</th><th>VNI</th></tr></thead><tbody><tr><td>â ê ô</td><td><code>aa ee oo</code></td><td><code>a6 e6 o6</code></td></tr><tr><td>ă ơ ư</td><td><code>aw ow uw</code></td><td><code>a8 o7 u7</code></td></tr><tr><td>đ</td><td><code>dd</code></td><td><code>d9</code></td></tr><tr><td>sắc huyền hỏi ngã nặng</td><td><code>s f r x j</code></td><td><code>1 2 3 4 5</code></td></tr><tr><td>bỏ dấu thanh</td><td><code>z</code></td><td><code>0</code></td></tr></tbody></table><p>Chọn kiểu gõ ở trang Tổng quan (Telex/VNI) hoặc trang <strong>Kiểu gõ</strong> (thêm Simple Telex và VIQR).</p>"
+    },
+    {
+      "slug": "dat-dau",
+      "title": "Đặt dấu linh hoạt",
+      "body": "<ul><li>Dấu thanh có thể gõ ở giữa hoặc cuối từ: <code>tieengs</code>, <code>tieesng</code> → tiếng; <code>hoafng</code>, <code>hoangf</code> → hoàng.</li><li>Chọn kiểu đặt dấu truyền thống (hòa, thúy) hoặc kiểu mới (hoà, thuý) trong trang Kiểu gõ.</li><li>Gõ lại phím dấu để hủy dấu và ra chữ gốc: <code>mixx</code> → mix, <code>gooogle</code> → google.</li><li>Backspace xóa đúng một chữ hiển thị: <code>tiếng</code> → <code>tiến</code>.</li></ul>"
+    },
+    {
+      "slug": "tieng-anh",
+      "title": "Gõ tiếng Anh xen kẽ",
+      "body": "<p>Én Key kiểm tra cấu trúc âm tiết. Khi chữ bạn gõ không thể là tiếng Việt, bộ gõ tự trả về đúng các phím đã gõ:</p><ul><li>Ngay khi gõ: <code>dơnl</code> → downl.</li><li>Khi nhấn Space: office, power, coins, user, law… giữ nguyên.</li><li>Phím thanh gõ đôi giữa từ (office, current, tariff) không còn bị mất chữ.</li></ul><p>Một từ điển tiếng Anh nhỏ giúp giữ các từ như more, post. Những âm tiết Việt phổ biến được bảo vệ, nên hair → hải, queen → quên, this → thí vẫn ra tiếng Việt.</p><p>Khi đang trong một câu tiếng Anh (sau một từ chắc chắn là tiếng Anh), từ ngắn nhập nhằng được giữ tiếng Anh, ví dụ \"I love this game\". Ngữ cảnh kết thúc khi gặp từ tiếng Việt, Enter, dấu . ! ? hoặc phím di chuyển.</p>"
+    },
+    {
+      "slug": "viet-tat-chu-hoa",
+      "title": "Viết tắt chữ HOA",
+      "body": "<p>Gõ từ viết hoa toàn bộ, dấu mũ và đ vẫn được áp dụng, còn chữ được giữ nguyên khi nhấn Space:</p><ul><li><code>HDDND</code> → HĐND</li><li><code>UBDD</code> → UBĐ</li><li><code>BCHTUW</code> → BCHTƯ</li><li><code>DDHQG</code> → ĐHQG</li></ul><p>Áp dụng cho từ dài 2–8 chữ, không có dấu thanh và không phải từ tiếng Anh. Bật/tắt tại trang Kiểu gõ.</p>"
+    },
+    {
+      "slug": "tuy-chon-go",
+      "title": "Tùy chọn kiểu gõ",
+      "body": "<p>Trang <strong>Kiểu gõ</strong> có các tùy chọn (đều có thể bật/tắt):</p><ul><li>Quick Telex: <code>cc</code> → ch, <code>nn</code> → ng, <code>tt</code> → th…</li><li><code>w</code> đứng riêng → ư; phím <kbd>[</kbd> <kbd>]</kbd> → ư ơ.</li><li>Cho phép âm cuối k (Đắk Lắk).</li><li>Giữ nguyên từ VIẾT HOA như API.</li><li>Tự viết hoa chữ đầu câu.</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "title": "Gõ tắt",
+      "body": "<ol><li>Mở trang <strong>Gõ tắt</strong>, bấm <strong>Thêm</strong>.</li><li>Nhập từ tắt (ví dụ <code>tphcm</code>) và nội dung đầy đủ (thành phố hồ chí minh).</li><li>Chọn phạm vi: toàn cục hoặc một ứng dụng; chọn phím kích hoạt (Space, Enter, Tab, dấu câu).</li></ol><ul><li>Tùy chọn phân biệt hoa/thường hoặc thích nghi chữ hoa (TPHCM → THÀNH PHỐ HỒ CHÍ MINH).</li><li><strong>Nhập</strong> từ tệp JSON hoặc TXT (mỗi dòng <code>khóa=giá trị</code>), có xem trước và xử lý mục trùng; <strong>Xuất</strong> ra JSON UTF-8.</li><li>Bật/tắt toàn bộ gõ tắt ở trang Tổng quan hoặc menu khay.</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "title": "Thanh gợi ý và luyện gõ",
+      "body": "<p>Bật <strong>Gợi ý tập gõ</strong> ở trang Tổng quan. Khi bạn gõ, một thanh nhỏ hiện ngay cạnh con trỏ với các chữ có thể tạo và cách gõ, ví dụ <code>ơ = o + w</code>, <code>ô = o + o</code>. Thanh này không lấy focus của ứng dụng.</p><ul><li>Trang <strong>Tập gõ</strong> › Giao diện: chỉnh màu, cỡ chữ, font, in đậm, khoảng cách, bo góc, độ đục; chọn 1 trong 4 kiểu có sẵn; xem trước trực tiếp; cảnh báo khi độ tương phản thấp.</li><li>Trang <strong>Tập gõ</strong> › Luyện gõ: 13 bài từ nguyên âm, dấu thanh đến đoạn văn và bài dài 1/2/5 phút. Kết quả gồm điểm thang 100, WPM, độ chính xác; thống kê được lưu lại.</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "title": "Cấu hình theo ứng dụng",
+      "body": "<p>Mở trang <strong>Ứng dụng</strong>, hoặc nhấn <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd> khi đang ở ứng dụng cần cấu hình.</p><ul><li>Nhận diện ứng dụng theo tên tệp EXE, đường dẫn đầy đủ hoặc package family.</li><li>Cấu hình riêng: loại trừ hoàn toàn, bật/tắt tiếng Việt, kiểu gõ, gợi ý tập gõ, gõ tắt, đọc từ.</li><li>Đường nhập: mặc định là Tự động (TSF). Với ô nhập khó tương thích, chọn Soạn nổi. Chế độ Hook tương thích chưa có trong bản này.</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "title": "Giọng nói",
+      "body": "<p>Bật <strong>Đọc sau phím Space</strong> để Én Key đọc to từ vừa gõ. Chỉ chữ đã chốt sau Space mới được đọc.</p><ul><li><strong>Windows SAPI</strong>: dùng giọng có sẵn trên máy. Cần cài giọng Vietnamese trong Windows Settings › Time &amp; Language › Speech.</li><li><strong>HTTP gateway</strong>: dịch vụ đọc qua https. Khóa API được mã hóa bằng DPAPI theo tài khoản Windows, không lưu dạng văn bản thường.</li><li>Chỉnh tốc độ, âm lượng, đọc thử và kiểm tra kết nối trong <strong>Cài đặt › Giọng nói</strong>.</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "title": "Chụp màn hình",
+      "body": "<p>Nhấn <kbd>PrintScreen</kbd>, bấm nút <strong>Chụp ảnh</strong> trong Én Key hoặc chọn trong menu khay. Màn hình được \"đóng băng\" để bạn chọn vùng.</p><ul><li>Kéo chuột để chọn vùng, hoặc click để chọn cả một cửa sổ. Kéo 8 tay nắm để chỉnh kích thước; nhãn hiện kích thước pixel thật.</li><li>Thanh công cụ: bút, mũi tên, chữ nhật, elip, chữ, tô sáng, mosaic (làm mờ). Chữ được gõ tiếng Việt trực tiếp trong khung nét đứt trong suốt.</li><li>Chọn, di chuyển, đổi cỡ, xóa chú thích; <kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> để hoàn tác/làm lại.</li><li>Chỉnh màu nét, độ dày, cỡ chữ, độ đậm tô sáng, cỡ ô mosaic.</li></ul><table><thead><tr><th>Phím</th><th>Tác dụng</th></tr></thead><tbody><tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>Sao chép ảnh</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>Lưu thành tệp</td></tr><tr><td><kbd>F3</kbd></td><td>Ghim ảnh nổi trên màn hình</td></tr><tr><td><kbd>Enter</kbd></td><td>Sao chép rồi đóng</td></tr><tr><td><kbd>Esc</kbd></td><td>Thoát</td></tr><tr><td><kbd>Shift</kbd> + <kbd>PrintScreen</kbd></td><td>Chọn vùng rồi lưu ngay vào thư mục</td></tr></tbody></table><p>Mọi phím đều đổi được trong <strong>Cài đặt › Chụp màn hình</strong>, cùng thư mục lưu, định dạng PNG/JPEG/BMP, chất lượng JPEG và mẫu tên tệp.</p><p>Trên Windows 11, nếu phím PrintScreen mở Snipping Tool, hãy tắt \"Use the Print screen key to open screen capture\" trong Windows Settings › Accessibility › Keyboard, hoặc đổi phím chụp của Én Key.</p>"
+    },
+    {
+      "slug": "ma-mau",
+      "title": "Pixel, màu và ảnh ghim",
+      "body": "<ul><li>Bảng <strong>Pixel &amp; màu</strong>: kính lúp 4×/8×/16× (lăn chuột để đổi), tọa độ X/Y, mã màu HEX/RGB/HSL/HSV và nút sao chép.</li><li>Thước đo pixel theo đoạn thẳng hoặc hình chữ nhật; ống hút màu.</li><li>Bảng màu yêu thích được lưu lại: thêm, đổi tên, sắp xếp, xóa, dùng làm màu nét.</li><li><strong>Lấy mã màu</strong> từ menu khay: click một điểm bất kỳ trên màn hình là sao chép mã màu.</li><li>Ảnh ghim nổi trên mọi cửa sổ: kéo để di chuyển, lăn chuột để phóng to/nhỏ, chuột phải để sao chép, lưu hoặc đóng.</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "title": "Chuyển bảng mã và soạn nổi",
+      "body": "<ul><li><strong>Cài đặt › Chuyển bảng mã</strong>: chuyển văn bản giữa Unicode dựng sẵn (NFC), Unicode tổ hợp (NFD) và VIQR. Clipboard không bị thay đổi cho đến khi bạn bấm Sao chép kết quả.</li><li><strong>Soạn nổi</strong> (menu khay): gõ trong một cửa sổ riêng, bấm Sao chép Unicode rồi dán vào ứng dụng không nhận bộ gõ.</li></ul>"
+    },
+    {
+      "slug": "cai-dat",
+      "title": "Cài đặt, ngôn ngữ và sao lưu",
+      "body": "<ul><li><strong>Cài đặt › Chung</strong>: chạy cùng Windows, thu về khay khi đóng, thông báo, phím đổi Việt/Anh và <strong>ngôn ngữ giao diện</strong> (11 ngôn ngữ, đổi ngay).</li><li><strong>Cài đặt › Sao lưu</strong>: sao lưu và khôi phục cấu hình cùng từ điển gõ tắt.</li><li><strong>Cài đặt › Chẩn đoán</strong>: xuất thông tin kỹ thuật khi cần báo lỗi (không chứa nội dung bạn gõ).</li><li>Dữ liệu nằm tại <code>%LOCALAPPDATA%\\BoGoTiengViet\\data\\bogotiengviet.db</code>.</li></ul>"
+    },
+    {
+      "slug": "menu-khay",
+      "title": "Menu khay hệ thống",
+      "body": "<p>Nút X chỉ thu Én Key về khay hệ thống. Chuột phải vào biểu tượng ở khay để:</p><ul><li>Bật tiếng Việt; chọn Telex/VNI; bật gợi ý tập gõ, gõ tắt, phát âm.</li><li>Mở soạn nổi, chụp màn hình, lấy mã màu, đóng các ảnh ghim.</li><li>Mở cài đặt, website chính thức, cửa sổ giới thiệu.</li><li>Khởi động lại hoặc <strong>Thoát hoàn toàn</strong>.</li></ul>"
+    },
+    {
+      "slug": "rieng-tu",
+      "title": "Riêng tư và bảo mật",
+      "body": "<ul><li>Én Key không ghi lại phím bạn gõ và không lưu nhật ký nội dung gõ.</li><li>Lõi gõ hoạt động offline; không gửi văn bản, clipboard hay ảnh chụp.</li><li>Chỉ khi bạn bật HTTP gateway cho giọng nói, từ đã chốt mới được gửi tới địa chỉ bạn cấu hình.</li><li>Khóa API được mã hóa bằng DPAPI; tự tắt trong ô mật khẩu.</li></ul>"
+    }
+  ],
+  "install": [
+    {
+      "slug": "yeu-cau",
+      "title": "Yêu cầu hệ thống",
+      "body": "<ul><li>Windows 10 hoặc Windows 11, bản 64-bit (x64).</li><li>Quyền quản trị để đăng ký bộ gõ với Windows.</li><li>Khoảng 10 MB dung lượng trống.</li></ul>"
+    },
+    {
+      "slug": "tai-ve",
+      "title": "1. Tải bộ cài",
+      "body": "<p>Tải <code>{file}</code> tại <a href=\"{download}\">trang tải về</a>. Chỉ tải từ bogotiengviet.com. Bạn có thể so mã SHA-256 hiển thị trên trang tải với tệp đã tải.</p>"
+    },
+    {
+      "slug": "chay-bo-cai",
+      "title": "2. Chạy bộ cài",
+      "body": "<ol><li>Mở tệp vừa tải và đồng ý cho phép thay đổi (UAC).</li><li>Nếu Windows SmartScreen cảnh báo, chọn <strong>Thông tin thêm</strong> › <strong>Vẫn chạy</strong>.</li><li>Giữ tùy chọn <strong>Thêm Én Key vào danh sách bàn phím của tôi</strong>. Bộ cài không tự đặt Én Key làm bàn phím mặc định.</li><li>Bấm Cài đặt và chờ hoàn tất. Bộ cài đăng ký bộ gõ cho cả ứng dụng 64-bit và 32-bit.</li></ol>"
+    },
+    {
+      "slug": "chon-bo-go",
+      "title": "3. Chọn bộ gõ",
+      "body": "<ol><li>Nhấn <kbd>Win</kbd> + <kbd>Space</kbd> và chọn <strong>Bộ gõ tiếng Việt</strong>.</li><li>Biểu tượng <strong>VI/EN</strong> xuất hiện trên thanh tác vụ. VI là đang gõ tiếng Việt.</li><li>Tắt UniKey, EVKey hoặc bộ gõ khác nếu đang chạy.</li><li>Mở Én Key, chọn Telex hoặc VNI ở trang Tổng quan và gõ thử.</li></ol>"
+    },
+    {
+      "slug": "nang-cap",
+      "title": "Nâng cấp",
+      "body": "<p>Chạy bộ cài phiên bản mới đè lên bản cũ. Bộ cài tự đóng Én Key đang chạy; từ điển gõ tắt, hồ sơ ứng dụng và cài đặt được giữ nguyên.</p>"
+    },
+    {
+      "slug": "go-cai-dat",
+      "title": "Gỡ cài đặt",
+      "body": "<ol><li>Mở Windows Settings › Apps, chọn <strong>Én Key - Bộ gõ tiếng Việt</strong> › Uninstall.</li><li>Ở câu hỏi cuối, chọn giữ dữ liệu (mặc định) hoặc xóa dữ liệu của tài khoản đang gỡ.</li></ol><p>Bộ gỡ cài đặt xóa sạch phần đăng ký bộ gõ và không động đến các bàn phím khác.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Én Key có chạy cùng UniKey hoặc EVKey được không?",
+      "a": "Không nên chạy cùng lúc. Hai bộ gõ cùng xử lý một phím sẽ sinh lỗi như \"naày\", \"tiêếng\". Hãy tắt bộ gõ kia hoặc chuyển nó sang chế độ E (tiếng Anh)."
+    },
+    {
+      "q": "Vì sao Windows hiện cảnh báo SmartScreen khi cài?",
+      "a": "SmartScreen thường cảnh báo với phần mềm mới phát hành chưa có nhiều lượt tải. Hãy chắc chắn tệp được tải từ bogotiengviet.com, so mã SHA-256 trên trang tải, rồi chọn \"Thông tin thêm\" › \"Vẫn chạy\"."
+    },
+    {
+      "q": "Tôi không thấy Én Key khi nhấn Win + Space?",
+      "a": "Bộ gõ hiện với tên \"Bộ gõ tiếng Việt\". Nếu không có, chạy lại bộ cài và giữ tùy chọn \"Thêm Én Key vào danh sách bàn phím của tôi\", hoặc thêm thủ công trong Windows Settings › Time & Language › Language."
+    },
+    {
+      "q": "Gõ tiếng Anh có phải tắt bộ gõ không?",
+      "a": "Thường là không. Én Key tự trả về đúng chữ bạn gõ khi đó không thể là tiếng Việt, và giữ tiếng Anh trong ngữ cảnh câu tiếng Anh. Với từ nhập nhằng, gõ lặp phím dấu (ví dụ mixx → mix) hoặc nhấn Ctrl + Shift để chuyển sang EN."
+    },
+    {
+      "q": "Phím PrintScreen mở Snipping Tool thay vì Én Key?",
+      "a": "Trên Windows 11, tắt \"Use the Print screen key to open screen capture\" trong Windows Settings › Accessibility › Keyboard, hoặc đổi phím chụp trong Cài đặt › Chụp màn hình của Én Key."
+    },
+    {
+      "q": "Én Key có thu thập dữ liệu tôi gõ không?",
+      "a": "Không. Én Key không ghi lại phím gõ, lõi gõ chạy offline và không gửi văn bản, clipboard hay ảnh chụp. Chỉ khi bạn tự bật HTTP gateway cho giọng nói thì từ đã chốt mới được gửi tới địa chỉ bạn cấu hình."
+    },
+    {
+      "q": "Làm sao chuyển từ điển gõ tắt sang máy khác?",
+      "a": "Dùng Cài đặt › Sao lưu để sao lưu toàn bộ cấu hình và từ điển, hoặc dùng nút Xuất ở trang Gõ tắt để lấy tệp JSON, rồi Nhập trên máy mới."
+    },
+    {
+      "q": "Một ứng dụng không gõ được tiếng Việt thì làm sao?",
+      "a": "Nhấn Ctrl + Alt + U khi đang ở ứng dụng đó để kiểm tra ứng dụng không bị loại trừ và tiếng Việt đang bật. Với ô nhập khó tương thích, chọn Đường nhập Soạn nổi, hoặc mở Soạn nổi từ menu khay, gõ rồi dán kết quả."
+    },
+    {
+      "q": "Én Key hỗ trợ những ngôn ngữ giao diện nào?",
+      "a": "11 ngôn ngữ: Tiếng Việt, English, 中文 (简体), Español, Français, Deutsch, Português, Русский, 日本語, 한국어 và Bahasa Indonesia. Đổi trong Cài đặt › Chung."
+    },
+    {
+      "q": "Làm sao thoát hẳn Én Key?",
+      "a": "Nút X chỉ thu Én Key về khay hệ thống. Chuột phải vào biểu tượng ở khay và chọn \"Thoát hoàn toàn\"."
+    }
+  ]
+}

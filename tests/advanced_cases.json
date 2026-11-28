@@ -1,0 +1,2656 @@
+{
+  "schema_version": "1.0.0",
+  "product": "Bộ gõ tiếng Việt",
+  "contract": "spec/advanced_rules.md",
+  "status": "hand-authored optional-module acceptance targets; implementation not supplied or executed",
+  "release_gate": "Do not enable a feature unless its module and relevant acceptance cases are implemented and pass. Unsupported features must remain visibly disabled.",
+  "notes": [
+    "These are explicit product semantics, not claims of identical behavior to other IMEs.",
+    "Do not reuse Telex repeated-modifier escape rules for VIQR.",
+    "All cases inherit only the literal full config shown in that case.",
+    "Expected strings have been checked for NFC; the engine itself has not been tested by these data checks."
+  ],
+  "case_count": 64,
+  "cases": [
+    {
+      "id": "SIMPLE-01",
+      "feature": "simple_telex",
+      "tier": "core",
+      "config": {
+        "method": "simple_telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "aa"
+        }
+      ],
+      "expected": {
+        "document": "â"
+      }
+    },
+    {
+      "id": "SIMPLE-02",
+      "feature": "simple_telex",
+      "tier": "core",
+      "config": {
+        "method": "simple_telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "ow"
+        }
+      ],
+      "expected": {
+        "document": "ơ"
+      }
+    },
+    {
+      "id": "SIMPLE-03",
+      "feature": "simple_telex",
+      "tier": "core",
+      "config": {
+        "method": "simple_telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "uwow"
+        }
+      ],
+      "expected": {
+        "document": "ươ"
+      }
+    },
+    {
+      "id": "SIMPLE-04",
+      "feature": "simple_telex",
+      "tier": "core",
+      "config": {
+        "method": "simple_telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "tieengs"
+        }
+      ],
+      "expected": {
+        "document": "tiếng"
+      }
+    },
+    {
+      "id": "SIMPLE-05",
+      "feature": "simple_telex",
+      "tier": "core",
+      "config": {
+        "method": "simple_telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "w"
+        }
+      ],
+      "expected": {
+        "document": "w"
+      }
+    },
+    {
+      "id": "SIMPLE-06",
+      "feature": "simple_telex",
+      "tier": "core",
+      "config": {
+        "method": "simple_telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "dowwnload"
+        }
+      ],
+      "expected": {
+        "document": "download"
+      }
+    },
+    {
+      "id": "QUICK-01",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "cc"
+        }
+      ],
+      "expected": {
+        "document": "ch"
+      }
+    },
+    {
+      "id": "QUICK-02",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "gg"
+        }
+      ],
+      "expected": {
+        "document": "gi"
+      }
+    },
+    {
+      "id": "QUICK-03",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "kk"
+        }
+      ],
+      "expected": {
+        "document": "kh"
+      }
+    },
+    {
+      "id": "QUICK-04",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "nn"
+        }
+      ],
+      "expected": {
+        "document": "ng"
+      }
+    },
+    {
+      "id": "QUICK-05",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "qq"
+        }
+      ],
+      "expected": {
+        "document": "qu"
+      }
+    },
+    {
+      "id": "QUICK-06",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "pp"
+        }
+      ],
+      "expected": {
+        "document": "ph"
+      }
+    },
+    {
+      "id": "QUICK-07",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "tt"
+        }
+      ],
+      "expected": {
+        "document": "th"
+      }
+    },
+    {
+      "id": "QUICK-08",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "ccaof"
+        }
+      ],
+      "expected": {
+        "document": "chào"
+      }
+    },
+    {
+      "id": "QUICK-09",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "ggas"
+        }
+      ],
+      "expected": {
+        "document": "giá"
+      }
+    },
+    {
+      "id": "QUICK-10",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "kkong"
+        }
+      ],
+      "expected": {
+        "document": "khong"
+      }
+    },
+    {
+      "id": "QUICK-11",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "nnayf"
+        }
+      ],
+      "expected": {
+        "document": "ngày"
+      }
+    },
+    {
+      "id": "QUICK-12",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "qqas"
+        }
+      ],
+      "expected": {
+        "document": "quá"
+      }
+    },
+    {
+      "id": "QUICK-13",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "ppoos"
+        }
+      ],
+      "expected": {
+        "document": "phố"
+      }
+    },
+    {
+      "id": "QUICK-14",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "ttichs"
+        }
+      ],
+      "expected": {
+        "document": "thích"
+      }
+    },
+    {
+      "id": "QUICK-15",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "ccc"
+        }
+      ],
+      "expected": {
+        "document": "cc"
+      }
+    },
+    {
+      "id": "QUICK-16",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "ggg"
+        }
+      ],
+      "expected": {
+        "document": "gg"
+      }
+    },
+    {
+      "id": "QUICK-17",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "nnn"
+        }
+      ],
+      "expected": {
+        "document": "nn"
+      }
+    },
+    {
+      "id": "QUICK-18",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "acc"
+        }
+      ],
+      "expected": {
+        "document": "acc"
+      }
+    },
+    {
+      "id": "QUICK-19",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "CC"
+        }
+      ],
+      "expected": {
+        "document": "CH"
+      }
+    },
+    {
+      "id": "QUICK-20",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "Cc"
+        }
+      ],
+      "expected": {
+        "document": "Ch"
+      }
+    },
+    {
+      "id": "QUICK-21",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "cC"
+        }
+      ],
+      "expected": {
+        "document": "Ch"
+      }
+    },
+    {
+      "id": "QUICK-DISABLED",
+      "feature": "quick_telex",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "cc"
+        }
+      ],
+      "expected": {
+        "document": "cc"
+      }
+    },
+    {
+      "id": "VIQR-01",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a'"
+        }
+      ],
+      "expected": {
+        "document": "á"
+      }
+    },
+    {
+      "id": "VIQR-02",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a`"
+        }
+      ],
+      "expected": {
+        "document": "à"
+      }
+    },
+    {
+      "id": "VIQR-03",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a?"
+        }
+      ],
+      "expected": {
+        "document": "ả"
+      }
+    },
+    {
+      "id": "VIQR-04",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a~"
+        }
+      ],
+      "expected": {
+        "document": "ã"
+      }
+    },
+    {
+      "id": "VIQR-05",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a."
+        }
+      ],
+      "expected": {
+        "document": "ạ"
+      }
+    },
+    {
+      "id": "VIQR-06",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a^"
+        }
+      ],
+      "expected": {
+        "document": "â"
+      }
+    },
+    {
+      "id": "VIQR-07",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a("
+        }
+      ],
+      "expected": {
+        "document": "ă"
+      }
+    },
+    {
+      "id": "VIQR-08",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "o+"
+        }
+      ],
+      "expected": {
+        "document": "ơ"
+      }
+    },
+    {
+      "id": "VIQR-09",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "u+"
+        }
+      ],
+      "expected": {
+        "document": "ư"
+      }
+    },
+    {
+      "id": "VIQR-10",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "dd"
+        }
+      ],
+      "expected": {
+        "document": "đ"
+      }
+    },
+    {
+      "id": "VIQR-11",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a^'"
+        }
+      ],
+      "expected": {
+        "document": "ấ"
+      }
+    },
+    {
+      "id": "VIQR-12",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "tie^ng'"
+        }
+      ],
+      "expected": {
+        "document": "tiếng"
+      }
+    },
+    {
+      "id": "VIQR-13",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "tie^'ng"
+        }
+      ],
+      "expected": {
+        "document": "tiếng"
+      }
+    },
+    {
+      "id": "VIQR-14",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "ddu+o+ng`"
+        }
+      ],
+      "expected": {
+        "document": "đường"
+      }
+    },
+    {
+      "id": "VIQR-15",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "tan\\?"
+        }
+      ],
+      "expected": {
+        "document": "tan?"
+      }
+    },
+    {
+      "id": "VIQR-16",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a\\."
+        }
+      ],
+      "expected": {
+        "document": "a."
+      }
+    },
+    {
+      "id": "VIQR-17",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a\\+"
+        }
+      ],
+      "expected": {
+        "document": "a+"
+      }
+    },
+    {
+      "id": "VIQR-18",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "\\\\"
+        }
+      ],
+      "expected": {
+        "document": "\\"
+      }
+    },
+    {
+      "id": "VIQR-19",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "d\\d"
+        }
+      ],
+      "expected": {
+        "document": "dd"
+      }
+    },
+    {
+      "id": "VIQR-20",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a'0"
+        }
+      ],
+      "expected": {
+        "document": "a"
+      }
+    },
+    {
+      "id": "VIQR-21",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a.."
+        }
+      ],
+      "expected": {
+        "document": "ạ."
+      }
+    },
+    {
+      "id": "VIQR-22",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a??"
+        }
+      ],
+      "expected": {
+        "document": "ả?"
+      }
+    },
+    {
+      "id": "VIQR-23",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "a^^"
+        }
+      ],
+      "expected": {
+        "document": "â^"
+      }
+    },
+    {
+      "id": "VIQR-24",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "ddd"
+        }
+      ],
+      "expected": {
+        "document": "đd"
+      }
+    },
+    {
+      "id": "VIQR-ESCAPE-PENDING",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "tan\\"
+        }
+      ],
+      "expected": {
+        "document": "tan\\",
+        "escape_next": true
+      }
+    },
+    {
+      "id": "VIQR-ESCAPE-SPACE",
+      "feature": "viqr",
+      "tier": "pipeline",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "tan\\"
+        },
+        {
+          "type": "key",
+          "key": "SPACE",
+          "count": 1
+        }
+      ],
+      "expected": {
+        "document": "tan\\ "
+      }
+    },
+    {
+      "id": "VIQR-ESCAPE-BACKSPACE",
+      "feature": "viqr",
+      "tier": "core",
+      "config": {
+        "method": "viqr",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "tan\\"
+        },
+        {
+          "type": "key",
+          "key": "BACKSPACE",
+          "count": 1
+        }
+      ],
+      "expected": {
+        "document": "tan"
+      }
+    },
+    {
+      "id": "CAPS-PROTECT-1",
+      "feature": "protect_uppercase_tokens",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": true,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "AS"
+        }
+      ],
+      "expected": {
+        "document": "AS"
+      }
+    },
+    {
+      "id": "CAPS-PROTECT-2",
+      "feature": "protect_uppercase_tokens",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": true,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "TIEENGS"
+        }
+      ],
+      "expected": {
+        "document": "TIEENGS"
+      }
+    },
+    {
+      "id": "CAPS-PROTECT-3",
+      "feature": "protect_uppercase_tokens",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": true,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "As"
+        }
+      ],
+      "expected": {
+        "document": "Á"
+      }
+    },
+    {
+      "id": "CAPS-PROTECT-4",
+      "feature": "protect_uppercase_tokens",
+      "tier": "core",
+      "config": {
+        "method": "vni",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": true,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "A1"
+        }
+      ],
+      "expected": {
+        "document": "Á"
+      }
+    },
+    {
+      "id": "CAPS-PROTECT-5",
+      "feature": "protect_uppercase_tokens",
+      "tier": "core",
+      "config": {
+        "method": "vni",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": true,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "API1"
+        }
+      ],
+      "expected": {
+        "document": "API1"
+      }
+    },
+    {
+      "id": "CAPS-NORMAL",
+      "feature": "protect_uppercase_tokens",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "TIEENGS"
+        }
+      ],
+      "expected": {
+        "document": "TIẾNG"
+      }
+    },
+    {
+      "id": "CAPS-OVER-QUICK",
+      "feature": "protect_uppercase_tokens",
+      "tier": "core",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": true,
+        "protect_uppercase_tokens": true,
+        "allow_final_k": false,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "CC"
+        }
+      ],
+      "expected": {
+        "document": "CC"
+      }
+    },
+    {
+      "id": "FINAL-K-ON",
+      "feature": "allow_final_k",
+      "tier": "pipeline",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": true,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "ddawsk"
+        },
+        {
+          "type": "key",
+          "key": "SPACE",
+          "count": 1
+        }
+      ],
+      "expected": {
+        "document": "đắk "
+      }
+    },
+    {
+      "id": "FINAL-K-PLACE-NAME",
+      "feature": "allow_final_k",
+      "tier": "pipeline",
+      "config": {
+        "method": "telex",
+        "vietnamese_enabled": true,
+        "tone_placement": "traditional",
+        "free_mark_order": true,
+        "spelling_check": true,
+        "restore_invalid_on_commit": true,
+        "standalone_w_to_u": false,
+        "bracket_shortcuts": false,
+        "macro_enabled": true,
+        "macro_when_vietnamese_off": false,
+        "macro_with_digits": false,
+        "macro_case_policy": "preserve_value",
+        "macro_trigger_space": true,
+        "macro_trigger_enter": false,
+        "macro_trigger_tab": false,
+        "auto_capitalize_sentence": false,
+        "preserve_uppercase": true,
+        "teacher_enabled": true,
+        "speech_enabled": false,
+        "reopen_previous_owned_token": false,
+        "undo_macro": false,
+        "quick_telex": false,
+        "protect_uppercase_tokens": false,
+        "allow_final_k": true,
+        "macro_trigger_punctuation": false
+      },
+      "events": [
+        {
+          "type": "text",
+          "text": "Ddawsk Lawsk"
+        }
+      ],
+      "expected": {
+        "document": "Đắk Lắk"
+      }
+    }
+  ]
+}

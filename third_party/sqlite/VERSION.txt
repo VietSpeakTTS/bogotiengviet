@@ -1,0 +1,9 @@
+SQLite amalgamation 3.54.1 (>= 3.51.3, includes the WAL-reset fix required by SPEC 8.4)
+Source:   https://www.sqlite.org/2026/sqlite-amalgamation-3540100.zip
+Zip size: 2990966 bytes
+Zip SHA3-256 (published by sqlite.org, verified with tools/sha3sum.cpp): 92281c86e2957f9b9305890f9ac04204caa7b677cc868dc326d942689df28e30
+Zip SHA-256 (computed): 0a9c8e34352dad46006aa82836d5383bff9dc6bc9ce5a60553c05aa30e6ad1f9
+sqlite3.c SHA-256: 0c657666d819f261cc4007526ad57e1669de9949df7a8ea847aa284a2bf0ee52
+sqlite3.h SHA-256: d6c84557261893439b341d2e6c35187ae3ea24fbfd843ad94616f72d89242b8c
+License: public domain (https://www.sqlite.org/copyright.html)
+Fetched: 2026-11-28. Do not replace without updating this file and re-running tests.

@@ -1,0 +1,32 @@
+{
+  "status": "passed-dom-model",
+  "checks": 21,
+  "results": [
+    "Six tab controls initialized",
+    "Home teaching bar formulas",
+    "beforeinput path: ow → ơ",
+    "Uppercase formula and clickable suggestion",
+    "Telex examples and repeated-key escape",
+    "Visible Backspace and undo",
+    "VNI hints and typing",
+    "Macro expands raw alias with single trailing Space",
+    "Duplicate macro checkbox synchronization",
+    "Tab switching changes visible panel",
+    "Dictionary create and safe text rendering",
+    "Dictionary search and update",
+    "Duplicate alias rejected",
+    "Application profile create",
+    "Speech config saves only in memory, does not persist secret",
+    "Final macro text is used by simulated speech event",
+    "Guided example produces trace for all keys",
+    "External IME composition is not intercepted",
+    "No network API calls in prototype source",
+    "Actual database sample imports and canonical export round-trips preserve/adapt and enabled",
+    "Unsupported macro semantics are rejected; legacy imports export canonical format"
+  ],
+  "limits": [
+    "These checks use a minimal DOM model, not a real browser.",
+    "CSS layout, screenshot rendering, file import/download and browser-specific composition behavior still need manual browser QA.",
+    "No Windows IME, native code, SQLite engine, TTS API or installer was executed."
+  ]
+}

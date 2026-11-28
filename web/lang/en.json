@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "code": "en",
+    "native": "English",
+    "locale": "en_US"
+  },
+  "strings": {
+    "site_tagline": "Vietnamese keyboard",
+    "nav_features": "Features",
+    "nav_guide": "User guide",
+    "nav_install": "Install",
+    "nav_faq": "FAQ",
+    "nav_download": "Download",
+    "lang_label": "Language",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "breadcrumb_home": "Home",
+    "hero_kicker": "Én Key — Vietnamese keyboard",
+    "hero_title_1": "Type Vietnamese.",
+    "hero_title_2": "Work smarter.",
+    "hero_sub": "Telex, VNI and practical everyday tools for working on Windows.",
+    "cta_download": "Download for Windows",
+    "cta_guide": "Read the guide",
+    "cta_meta": "Version {version} · Windows 10/11 64-bit · {size}",
+    "hero_caption": "Visual typing hints. Your own shortcuts. Per-app settings.",
+    "home_feat_title": "Everything you need to type Vietnamese",
+    "home_feat_sub": "A keyboard that works the way Windows intends, plus the small tools you use every day.",
+    "home_feat_more": "See all features",
+    "shot_kicker": "Screen tools",
+    "shot_title_1": "Capture and annotate.",
+    "shot_title_2": "Right on your screen.",
+    "shot_desc": "Select an area, mark it up, pick colours and pin images, all in one tool.",
+    "shot_more": "How to use the screenshot tool",
+    "privacy_title": "Private by default",
+    "privacy_text": "Én Key never records your keystrokes. The typing engine works fully offline and sends no text, clipboard data or screenshots anywhere.",
+    "start_title": "Get started with Én Key",
+    "start_sub": "Download the installer. Install. Choose Telex or VNI.",
+    "start_install": "Installation guide",
+    "start_faq": "FAQ",
+    "mock_vi_on": "Vietnamese is on",
+    "mock_guide": "Typing guide",
+    "mock_macro": "Shortcuts",
+    "mock_try": "Try it",
+    "mock_speech": "Speech",
+    "mock_read_space": "Read after Space",
+    "mock_voice": "Voice:",
+    "mock_voice_val": "Windows SAPI",
+    "mock_per_app": "Per application",
+    "mock_manage": "Manage",
+    "mock_per_app_hint": "Press Ctrl + Alt + U in any app to open its own settings.",
+    "mock_pixel": "Pixel & colour",
+    "mock_pixel_color": "Pixel colour",
+    "mock_palette": "Palette",
+    "mock_copy": "Copy",
+    "mock_save": "Save",
+    "mock_shot_hint": "Ctrl+C: Copy image · Ctrl+S: Save · F3: Pin · Esc: Exit",
+    "features_title": "Én Key features",
+    "features_sub": "A Vietnamese keyboard that runs as a real Windows keyboard, with shortcuts, typing practice, per-app profiles, speech and a screenshot tool.",
+    "guide_title": "User guide",
+    "guide_sub": "Everything Én Key can do and how to use each feature.",
+    "install_title": "Install Én Key",
+    "install_sub": "Installs in about a minute. The installer registers the keyboard with Windows for both 64-bit and 32-bit apps.",
+    "faq_title": "Frequently asked questions",
+    "faq_sub": "Common questions about installing Én Key and typing Vietnamese with it.",
+    "download_title": "Download Én Key for Windows",
+    "download_sub": "The official installer, downloaded directly from bogotiengviet.com.",
+    "download_btn": "Download installer",
+    "download_file": "File",
+    "download_version": "Version",
+    "download_size": "Size",
+    "download_req": "Requirements",
+    "download_req_val": "Windows 10 or Windows 11, 64-bit (x64). Administrator rights are required to install.",
+    "download_sha": "SHA-256",
+    "download_note": "Windows SmartScreen may show a warning for a newly released installer. Only run files downloaded from bogotiengviet.com, check the SHA-256 hash if needed, then select \"More info\" › \"Run anyway\".",
+    "download_unavailable": "The installer is being updated. Please check back later.",
+    "download_next": "Once the download finishes, follow the installation guide.",
+    "toc": "On this page",
+    "back_top": "Back to top",
+    "footer_privacy": "No ads. No tracking. Your typing never leaves your PC.",
+    "footer_product": "Product",
+    "footer_help": "Help",
+    "notfound_title": "Page not found",
+    "notfound_text": "The page you're looking for doesn't exist or has been moved.",
+    "notfound_home": "Back to home",
+    "seo_home_title": "Én Key - Vietnamese Keyboard for Windows (Telex, VNI)",
+    "seo_home_desc": "Én Key is a Vietnamese keyboard for Windows 10/11: Telex, VNI, smart English detection, shortcuts, typing practice, per-app settings. Works offline.",
+    "seo_features_title": "Features - Én Key Vietnamese Keyboard for Windows",
+    "seo_features_desc": "All Én Key features: TSF keyboard, Telex/VNI, syllable checking, text shortcuts, typing practice, per-app profiles, speech, screenshots and colour picker.",
+    "seo_guide_title": "Én Key User Guide - Type Vietnamese with Telex & VNI",
+    "seo_guide_desc": "How to type Vietnamese with Telex and VNI in Én Key: tone marks, mixing in English, capital acronyms, shortcuts, typing practice, speech and screenshots.",
+    "seo_install_title": "How to Install Én Key on Windows 10/11",
+    "seo_install_desc": "Download and install Én Key, add the Vietnamese keyboard to Windows, switch with Win + Space, then upgrade or uninstall when needed.",
+    "seo_faq_title": "FAQ - Én Key Vietnamese Keyboard",
+    "seo_faq_desc": "Fix doubled tone marks, use alongside UniKey/EVKey, SmartScreen warnings, the PrintScreen key, typing English, backing up data and Én Key privacy.",
+    "seo_download_title": "Download Én Key 1.0.0 - Vietnamese Keyboard for Windows",
+    "seo_download_desc": "Download the official Én Key installer for Windows 10/11 64-bit, with a SHA-256 hash to verify the file.",
+    "gallery_title": "Inside the app",
+    "gallery_sub": "Real screenshots from Én Key 1.0.0 (shown with the Vietnamese interface; the app has 11 interface languages).",
+    "shot_overview": "Home",
+    "shot_typing": "Typing",
+    "shot_learn": "Typing practice",
+    "shot_learn_style": "Guide bar style",
+    "shot_macros": "Shortcuts",
+    "shot_apps": "Per-app profiles",
+    "shot_settings": "General settings",
+    "shot_settings_capture": "Screenshot settings",
+    "shot_settings_speech": "Speech",
+    "shot_settings_convert": "Encoding converter"
+  },
+  "features": [
+    {
+      "slug": "bo-go",
+      "icon": "keyboard",
+      "title": "A native Windows Vietnamese keyboard",
+      "summary": "Runs as a real Windows keyboard (TSF) in both 64-bit and 32-bit apps.",
+      "body": "<ul><li>Switch to it with <kbd>Win</kbd> + <kbd>Space</kbd> like any other keyboard; no keyboard hooks.</li><li>Input methods: Telex, VNI, Simple Telex, VIQR.</li><li>Classic tone placement (hòa, thúy) or modern style (hoà, thuý).</li><li>Flexible tone marks: type them mid-word or at the end (<code>tieesng</code>, <code>tieengs</code> → tiếng).</li><li>Backspace deletes exactly one visible character without moving tone marks.</li><li>Turns itself off in password fields; Shift + numbers, @ and so on always give the right character.</li><li>Switch Vietnamese/English with <kbd>Ctrl</kbd> + <kbd>Shift</kbd>, <kbd>Alt</kbd> + <kbd>Z</kbd> or the VI/EN button on the taskbar.</li></ul>"
+    },
+    {
+      "slug": "chinh-ta",
+      "icon": "spell",
+      "title": "Mix in English without switching keyboards",
+      "summary": "Checks syllable structure and restores exactly what you typed when it isn't Vietnamese.",
+      "body": "<ul><li>Adds tone marks only when the syllable could be Vietnamese.</li><li>Restores your keystrokes as you type (<code>dơnl</code> → downl) and when you press Space (office, power, coins, user, law…).</li><li>Repeat a key to cancel the mark: <code>mixx</code> → mix, <code>dowwnload</code> → download.</li><li>A small English dictionary plus a list of protected Vietnamese syllables: more and post stay English, while hair → hải and queen → quên stay Vietnamese.</li><li>English sentence context: after a word that is clearly English, short ambiguous words stay English (\"I love this game\").</li></ul>"
+    },
+    {
+      "slug": "viet-tat",
+      "icon": "caps",
+      "title": "CAPITAL acronyms",
+      "summary": "Quickly type acronyms like HĐND, UBĐ and ĐHQG without them reverting to raw keys.",
+      "body": "<ul><li><code>HDDND</code> → HĐND, <code>UBDD</code> → UBĐ, <code>BCHTUW</code> → BCHTƯ, <code>DDHQG</code> → ĐHQG.</li><li>Applies to all-caps words of 2–8 letters with no tone marks.</li><li>Can be turned on or off on the Typing page.</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "icon": "macro",
+      "title": "Shortcuts",
+      "summary": "A text-shortcut dictionary stored in SQLite, applied globally or per app.",
+      "body": "<ul><li>Add, edit, delete and enable/disable each entry; global or per-app scope.</li><li>Trigger keys: Space, Enter, Tab, punctuation; case-sensitive matching or automatic capitalisation.</li><li>Search and filter; import JSON/TXT with preview and duplicate handling; export to UTF-8 JSON.</li><li>Example: <code>tphcm</code> + Space → thành phố hồ chí minh.</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "icon": "learn",
+      "title": "Typing practice and guide bar",
+      "summary": "A guide bar shows how to type each letter right next to the cursor, plus 13 scored lessons.",
+      "body": "<ul><li>Type \"a\" and see ă â à ả ã á ạ with how to type each one, in any app, without stealing focus.</li><li>Customise colours (palette, HEX, RGB), font size, font, spacing, corner radius and opacity; 4 built-in styles; contrast warnings.</li><li>13 lessons: vowels, tone marks, words, sentences, paragraphs and long 1/2/5-minute tests.</li><li>Character-by-character comparison, a score out of 100, timer, WPM, accuracy and saved stats.</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "icon": "apps",
+      "title": "Per-app profiles",
+      "summary": "Give each app its own settings; open them instantly with Ctrl + Alt + U.",
+      "body": "<ul><li>Turn Vietnamese, input method, typing guide, shortcuts and speech on or off per app, or exclude an app entirely.</li><li>Apps are matched by EXE file name, full path or Store app package.</li><li><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd> opens the profile for the app you're using.</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "icon": "speech",
+      "title": "Speech",
+      "summary": "Reads each word aloud after you press Space, so you can check spelling by ear.",
+      "body": "<ul><li>Only reads text confirmed with Space (after shortcuts, tone marks and capitalisation).</li><li>Uses the Windows SAPI voices on your PC or an HTTP gateway; the API key is encrypted with DPAPI.</li><li>Adjust speed and volume; test playback; check the connection. When it's off, nothing is sent.</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "icon": "camera",
+      "title": "Screenshots and annotation",
+      "summary": "Select an area, annotate, measure pixels, pick colour codes and pin images on screen.",
+      "body": "<ul><li><kbd>PrintScreen</kbd> to capture, <kbd>Shift</kbd> + <kbd>PrintScreen</kbd> to select an area and save it instantly.</li><li>Drag to select an area or click to pick a window; 8 resize handles; a label shows the real size.</li><li>Pen, arrow, rectangle, ellipse, text (type Vietnamese right on the image), highlighter, mosaic; undo/redo.</li><li>\"Pixel & colour\" panel: 4×/8×/16× magnifier, coordinates, HEX/RGB/HSL/HSV colour codes; ruler; eyedropper; favourite colour palette.</li><li>Copy the image, save as PNG/JPEG/BMP, or pin it on top of your screen.</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "icon": "tools",
+      "title": "More tools",
+      "summary": "Encoding converter, floating composer, backups, 11 interface languages and a full tray menu.",
+      "body": "<ul><li>Convert text between precomposed Unicode (NFC), decomposed Unicode (NFD) and VIQR.</li><li>Floating composer: type in a separate window, then copy Unicode for apps with poor compatibility.</li><li>Back up and restore settings and dictionaries; export diagnostics.</li><li>Interface in 11 languages, switchable instantly without restarting.</li><li>Starts with Windows, minimises to the system tray, plays a sound when switching Vietnamese/English.</li></ul>"
+    }
+  ],
+  "guide": [
+    {
+      "slug": "bat-dau",
+      "title": "Quick start",
+      "body": "<ol><li>Install Én Key by following the <a href=\"{install}\">installation guide</a>.</li><li>Press <kbd>Win</kbd> + <kbd>Space</kbd> and choose <strong>Bộ gõ tiếng Việt</strong> (Vietnamese keyboard).</li><li>Check the <strong>VI/EN</strong> icon on the taskbar: VI means you're typing Vietnamese, EN means English. Click it to switch.</li><li>Try typing in the <strong>Try it</strong> box on Én Key's Home page.</li></ol><p>If UniKey, EVKey or another Vietnamese keyboard is running, turn it off (or switch it to E mode) so two keyboards don't process the same key — this is the usual cause of errors like \"naày\" and \"tiêếng\".</p>"
+    },
+    {
+      "slug": "doi-viet-anh",
+      "title": "Turn on/off and switch Vietnamese/English",
+      "body": "<ul><li><kbd>Ctrl</kbd> + <kbd>Shift</kbd>: press and release without any other key. Combinations like <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> don't switch modes.</li><li>You can change it to <kbd>Alt</kbd> + <kbd>Z</kbd> or no hotkey in <strong>Settings › General</strong>.</li><li>The <strong>Vietnamese is on</strong> switch on the Home page and the tray menu also toggle it.</li><li>Optionally play a sound when switching Vietnamese/English.</li></ul>"
+    },
+    {
+      "slug": "telex-vni",
+      "title": "Typing with Telex and VNI",
+      "body": "<table><thead><tr><th>To get</th><th>Telex</th><th>VNI</th></tr></thead><tbody><tr><td>â ê ô</td><td><code>aa ee oo</code></td><td><code>a6 e6 o6</code></td></tr><tr><td>ă ơ ư</td><td><code>aw ow uw</code></td><td><code>a8 o7 u7</code></td></tr><tr><td>đ</td><td><code>dd</code></td><td><code>d9</code></td></tr><tr><td>sắc huyền hỏi ngã nặng</td><td><code>s f r x j</code></td><td><code>1 2 3 4 5</code></td></tr><tr><td>remove tone mark</td><td><code>z</code></td><td><code>0</code></td></tr></tbody></table><p>Choose your input method on the Home page (Telex/VNI) or on the <strong>Typing</strong> page (which adds Simple Telex and VIQR).</p>"
+    },
+    {
+      "slug": "dat-dau",
+      "title": "Flexible tone marks",
+      "body": "<ul><li>Tone marks can be typed mid-word or at the end: <code>tieengs</code>, <code>tieesng</code> → tiếng; <code>hoafng</code>, <code>hoangf</code> → hoàng.</li><li>Choose classic tone placement (hòa, thúy) or modern style (hoà, thuý) on the Typing page.</li><li>Press the mark key again to cancel it and get the original letters: <code>mixx</code> → mix, <code>gooogle</code> → google.</li><li>Backspace deletes exactly one visible character: <code>tiếng</code> → <code>tiến</code>.</li></ul>"
+    },
+    {
+      "slug": "tieng-anh",
+      "title": "Mixing in English",
+      "body": "<p>Én Key checks syllable structure. When what you type can't be Vietnamese, the keyboard restores exactly the keys you pressed:</p><ul><li>As you type: <code>dơnl</code> → downl.</li><li>When you press Space: office, power, coins, user, law… stay as typed.</li><li>Doubled tone keys mid-word (office, current, tariff) no longer drop letters.</li></ul><p>A small English dictionary keeps words like more and post intact. Common Vietnamese syllables are protected, so hair → hải, queen → quên and this → thí still come out as Vietnamese.</p><p>Inside an English sentence (after a word that is clearly English), short ambiguous words stay English, e.g. \"I love this game\". The context ends at a Vietnamese word, Enter, . ! ? or a navigation key.</p>"
+    },
+    {
+      "slug": "viet-tat-chu-hoa",
+      "title": "CAPITAL acronyms",
+      "body": "<p>Type a word in all caps: circumflexes, breves and đ are still applied, and the word is kept as-is when you press Space:</p><ul><li><code>HDDND</code> → HĐND</li><li><code>UBDD</code> → UBĐ</li><li><code>BCHTUW</code> → BCHTƯ</li><li><code>DDHQG</code> → ĐHQG</li></ul><p>Applies to words of 2–8 letters with no tone marks that aren't English words. Turn it on or off on the Typing page.</p>"
+    },
+    {
+      "slug": "tuy-chon-go",
+      "title": "Typing options",
+      "body": "<p>The <strong>Typing</strong> page offers these options (each can be turned on or off):</p><ul><li>Quick Telex: <code>cc</code> → ch, <code>nn</code> → ng, <code>tt</code> → th…</li><li>A standalone <code>w</code> → ư; the <kbd>[</kbd> <kbd>]</kbd> keys → ư ơ.</li><li>Allow a final k (Đắk Lắk).</li><li>Keep ALL-CAPS words like API unchanged.</li><li>Auto-capitalise the first letter of a sentence.</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "title": "Shortcuts",
+      "body": "<ol><li>Open the <strong>Shortcuts</strong> page and click <strong>Add</strong>.</li><li>Enter the abbreviation (e.g. <code>tphcm</code>) and the full text (thành phố hồ chí minh).</li><li>Choose the scope: global or a single app; choose the trigger keys (Space, Enter, Tab, punctuation).</li></ol><ul><li>Optional case-sensitive matching or automatic capitalisation (TPHCM → THÀNH PHỐ HỒ CHÍ MINH).</li><li><strong>Import</strong> from a JSON or TXT file (one <code>khóa=giá trị</code> per line), with preview and duplicate handling; <strong>Export</strong> to UTF-8 JSON.</li><li>Turn all shortcuts on or off from the Home page or the tray menu.</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "title": "Guide bar and typing practice",
+      "body": "<p>Turn on <strong>Typing guide</strong> on the Home page. As you type, a small bar appears next to the cursor showing the letters you can make and how to type them, e.g. <code>ơ = o + w</code>, <code>ô = o + o</code>. The bar never takes focus away from your app.</p><ul><li><strong>Practice</strong> page › Appearance: adjust colours, font size, font, bold, spacing, corner radius and opacity; choose one of 4 built-in styles; live preview; a warning when contrast is low.</li><li><strong>Practice</strong> page › Practice: 13 lessons, from vowels and tone marks to paragraphs and long 1/2/5-minute tests. Results include a score out of 100, WPM and accuracy; stats are saved.</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "title": "Per-app settings",
+      "body": "<p>Open the <strong>Apps</strong> page, or press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd> while in the app you want to configure.</p><ul><li>Apps are matched by EXE file name, full path or package family.</li><li>Per-app settings: exclude entirely, Vietnamese on/off, input method, typing guide, shortcuts, speech.</li><li>Input path: the default is Automatic (TSF). For input fields with poor compatibility, choose Floating composer. The compatibility hook mode is not available in this version.</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "title": "Speech",
+      "body": "<p>Turn on <strong>Read after Space</strong> to have Én Key read each word aloud. Only text confirmed with Space is read.</p><ul><li><strong>Windows SAPI</strong>: uses voices installed on your PC. Install a Vietnamese voice in Windows Settings › Time &amp; Language › Speech.</li><li><strong>HTTP gateway</strong>: a text-to-speech service over https. The API key is encrypted with DPAPI for your Windows account and never stored as plain text.</li><li>Adjust speed and volume, test playback and check the connection in <strong>Settings › Speech</strong>.</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "title": "Screenshots",
+      "body": "<p>Press <kbd>PrintScreen</kbd>, click the <strong>Screenshot</strong> button in Én Key or choose it from the tray menu. The screen \"freezes\" so you can select an area.</p><ul><li>Drag to select an area, or click to select a whole window. Drag the 8 handles to resize; a label shows the real pixel size.</li><li>Toolbar: pen, arrow, rectangle, ellipse, text, highlighter, mosaic (blur). Text is typed in Vietnamese directly inside a transparent dashed box.</li><li>Select, move, resize and delete annotations; <kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd> to undo/redo.</li><li>Adjust stroke colour, thickness, font size, highlighter strength and mosaic cell size.</li></ul><table><thead><tr><th>Key</th><th>Action</th></tr></thead><tbody><tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>Copy image</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>Save to file</td></tr><tr><td><kbd>F3</kbd></td><td>Pin image to the screen</td></tr><tr><td><kbd>Enter</kbd></td><td>Copy and close</td></tr><tr><td><kbd>Esc</kbd></td><td>Exit</td></tr><tr><td><kbd>Shift</kbd> + <kbd>PrintScreen</kbd></td><td>Select an area and save it straight to a folder</td></tr></tbody></table><p>Every key can be changed in <strong>Settings › Screenshot</strong>, along with the save folder, PNG/JPEG/BMP format, JPEG quality and file name pattern.</p><p>On Windows 11, if the PrintScreen key opens Snipping Tool, turn off \"Use the Print screen key to open screen capture\" in Windows Settings › Accessibility › Keyboard, or change Én Key's capture key.</p>"
+    },
+    {
+      "slug": "ma-mau",
+      "title": "Pixels, colours and pinned images",
+      "body": "<ul><li><strong>Pixel &amp; colour</strong> panel: 4×/8×/16× magnifier (scroll to change), X/Y coordinates, HEX/RGB/HSL/HSV colour codes and a copy button.</li><li>Pixel ruler for lines or rectangles; eyedropper.</li><li>A saved favourite colour palette: add, rename, reorder, delete and use as the stroke colour.</li><li><strong>Pick a colour code</strong> from the tray menu: click any point on screen to copy its colour code.</li><li>Pinned images float above all windows: drag to move, scroll to zoom, right-click to copy, save or close.</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "title": "Encoding converter and floating composer",
+      "body": "<ul><li><strong>Settings › Encoding converter</strong>: convert text between precomposed Unicode (NFC), decomposed Unicode (NFD) and VIQR. Your clipboard isn't touched until you click Copy result.</li><li><strong>Floating composer</strong> (tray menu): type in a separate window, click Copy Unicode, then paste into apps that don't accept the keyboard.</li></ul>"
+    },
+    {
+      "slug": "cai-dat",
+      "title": "Settings, language and backup",
+      "body": "<ul><li><strong>Settings › General</strong>: start with Windows, minimise to tray on close, notifications, the Vietnamese/English hotkey and the <strong>interface language</strong> (11 languages, switch instantly).</li><li><strong>Settings › Backup</strong>: back up and restore settings and the shortcut dictionary.</li><li><strong>Settings › Diagnostics</strong>: export technical information for bug reports (contains nothing you've typed).</li><li>Data is stored in <code>%LOCALAPPDATA%\\BoGoTiengViet\\data\\bogotiengviet.db</code>.</li></ul>"
+    },
+    {
+      "slug": "menu-khay",
+      "title": "System tray menu",
+      "body": "<p>The X button only minimises Én Key to the system tray. Right-click the tray icon to:</p><ul><li>Turn Vietnamese on; choose Telex/VNI; toggle the typing guide, shortcuts and speech.</li><li>Open the floating composer, take a screenshot, pick a colour code, close pinned images.</li><li>Open settings, the official website or the About window.</li><li>Restart or <strong>Exit completely</strong>.</li></ul>"
+    },
+    {
+      "slug": "rieng-tu",
+      "title": "Privacy and security",
+      "body": "<ul><li>Én Key never records your keystrokes and keeps no log of what you type.</li><li>The typing engine works offline; it sends no text, clipboard data or screenshots.</li><li>Only if you turn on the HTTP gateway for speech are confirmed words sent, and only to the address you set.</li><li>The API key is encrypted with DPAPI; the keyboard turns off in password fields.</li></ul>"
+    }
+  ],
+  "install": [
+    {
+      "slug": "yeu-cau",
+      "title": "System requirements",
+      "body": "<ul><li>Windows 10 or Windows 11, 64-bit (x64).</li><li>Administrator rights to register the keyboard with Windows.</li><li>About 10 MB of free disk space.</li></ul>"
+    },
+    {
+      "slug": "tai-ve",
+      "title": "1. Download the installer",
+      "body": "<p>Download <code>{file}</code> from the <a href=\"{download}\">download page</a>. Only download from bogotiengviet.com. You can compare the SHA-256 hash shown on the download page with the downloaded file.</p>"
+    },
+    {
+      "slug": "chay-bo-cai",
+      "title": "2. Run the installer",
+      "body": "<ol><li>Open the downloaded file and allow it to make changes (UAC).</li><li>If Windows SmartScreen shows a warning, select <strong>More info</strong> › <strong>Run anyway</strong>.</li><li>Keep the <strong>Add Én Key to my keyboard list</strong> option checked. The installer won't set Én Key as your default keyboard.</li><li>Click Install and wait for it to finish. The installer registers the keyboard for both 64-bit and 32-bit apps.</li></ol>"
+    },
+    {
+      "slug": "chon-bo-go",
+      "title": "3. Select the keyboard",
+      "body": "<ol><li>Press <kbd>Win</kbd> + <kbd>Space</kbd> and choose <strong>Bộ gõ tiếng Việt</strong> (Vietnamese keyboard).</li><li>The <strong>VI/EN</strong> icon appears on the taskbar. VI means you're typing Vietnamese.</li><li>Turn off UniKey, EVKey or any other Vietnamese keyboard if it's running.</li><li>Open Én Key, choose Telex or VNI on the Home page and try typing.</li></ol>"
+    },
+    {
+      "slug": "nang-cap",
+      "title": "Upgrading",
+      "body": "<p>Run the new version's installer over the old one. It closes Én Key automatically if it's running; your shortcut dictionary, app profiles and settings are kept.</p>"
+    },
+    {
+      "slug": "go-cai-dat",
+      "title": "Uninstalling",
+      "body": "<ol><li>Open Windows Settings › Apps and select <strong>Én Key - Bộ gõ tiếng Việt</strong> › Uninstall.</li><li>At the final prompt, choose to keep your data (default) or delete the data for the current account.</li></ol><p>The uninstaller fully removes the keyboard registration and leaves your other keyboards untouched.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can Én Key run alongside UniKey or EVKey?",
+      "a": "It's best not to run them at the same time. Two keyboards processing the same key cause errors like \"naày\" and \"tiêếng\". Turn the other keyboard off or switch it to E (English) mode."
+    },
+    {
+      "q": "Why does Windows show a SmartScreen warning during installation?",
+      "a": "SmartScreen often warns about newly released software that doesn't have many downloads yet. Make sure the file came from bogotiengviet.com, compare the SHA-256 hash on the download page, then select \"More info\" › \"Run anyway\"."
+    },
+    {
+      "q": "Why don't I see Én Key when I press Win + Space?",
+      "a": "The keyboard is listed as \"Bộ gõ tiếng Việt\" (Vietnamese keyboard). If it's missing, run the installer again and keep the \"Add Én Key to my keyboard list\" option checked, or add it manually in Windows Settings › Time & Language › Language."
+    },
+    {
+      "q": "Do I need to turn off the keyboard to type English?",
+      "a": "Usually not. Én Key restores exactly what you typed when it can't be Vietnamese, and keeps English inside English sentences. For ambiguous words, repeat the mark key (e.g. mixx → mix) or press Ctrl + Shift to switch to EN."
+    },
+    {
+      "q": "The PrintScreen key opens Snipping Tool instead of Én Key?",
+      "a": "On Windows 11, turn off \"Use the Print screen key to open screen capture\" in Windows Settings › Accessibility › Keyboard, or change the capture key in Én Key's Settings › Screenshot."
+    },
+    {
+      "q": "Does Én Key collect what I type?",
+      "a": "No. Én Key never records keystrokes, the typing engine runs offline, and it sends no text, clipboard data or screenshots. Only if you turn on the HTTP gateway for speech are confirmed words sent, and only to the address you set."
+    },
+    {
+      "q": "How do I move my shortcut dictionary to another PC?",
+      "a": "Use Settings › Backup to back up all settings and dictionaries, or click Export on the Shortcuts page to get a JSON file, then Import it on the new PC."
+    },
+    {
+      "q": "What if an app won't accept Vietnamese typing?",
+      "a": "Press Ctrl + Alt + U while in that app to check that it isn't excluded and that Vietnamese is on. For input fields with poor compatibility, set the Input path to Floating composer, or open the Floating composer from the tray menu, type, then paste the result."
+    },
+    {
+      "q": "Which interface languages does Én Key support?",
+      "a": "11 languages: Tiếng Việt, English, 中文 (简体), Español, Français, Deutsch, Português, Русский, 日本語, 한국어 and Bahasa Indonesia. Change it in Settings › General."
+    },
+    {
+      "q": "How do I fully quit Én Key?",
+      "a": "The X button only minimises Én Key to the system tray. Right-click the tray icon and choose \"Exit completely\"."
+    }
+  ]
+}

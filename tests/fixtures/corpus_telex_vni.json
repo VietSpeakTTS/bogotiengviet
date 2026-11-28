@@ -1,0 +1,26 @@
+{
+  "note": "Project-authored corpus of common Vietnamese words (traditional tone placement). telex/vni = key sequences.",
+  "words": [
+    ["việt", "vieetj", "vie6t5"], ["người", "nguwowif", "ngu7o7i2"], ["không", "khoong", "kho6ng"],
+    ["được", "dduwowcj", "d9u7o7c5"], ["những", "nhuwngx", "nhu7ng4"], ["trường", "truwowngf", "tru7o7ng2"],
+    ["nghiêng", "nghieeng", "nghie6ng"], ["khuyên", "khuyeen", "khuye6n"], ["thuyền", "thuyeenf", "thuye6n2"],
+    ["giường", "giuwowngf", "giu7o7ng2"], ["gìn", "gifn", "gi2n"], ["giữ", "giuwx", "giu74"],
+    ["quốc", "quoocs", "quo6c1"], ["quyết", "quyeets", "quye6t1"], ["khoảng", "khoarng", "khoa3ng"],
+    ["hoặc", "hoawcj", "hoa8c5"], ["tuổi", "tuooir", "tuo6i3"], ["cười", "cuwowif", "cu7o7i2"],
+    ["rượu", "ruwowuj", "ru7o7u5"], ["hươu", "huwowu", "hu7o7u"], ["khuỷu", "khuyur", "khuyu3"],
+    ["ngoài", "ngoaif", "ngoai2"], ["xoay", "xoay", "xoay"], ["ngoẹo", "ngoeoj", "ngoeo5"],
+    ["yêu", "yeeu", "ye6u"], ["kiểu", "kieeur", "kie6u3"], ["mười", "muwowif", "mu7o7i2"],
+    ["đẹp", "ddepj", "d9ep5"], ["học", "hocj", "hoc5"], ["sách", "sachs", "sach1"],
+    ["thích", "thichs", "thich1"], ["bánh", "banhs", "banh1"], ["mình", "minhf", "minh2"],
+    ["tiếng", "tieengs", "tie6ng1"], ["hòa", "hoaf", "hoa2"], ["thúy", "thuys", "thuy1"],
+    ["khỏe", "khoer", "khoe3"], ["chuyện", "chuyeenj", "chuye6n5"], ["luật", "luaatj", "lua6t5"],
+    ["mùa", "muaf", "mua2"], ["mía", "mias", "mia1"], ["cửa", "cuwar", "cu7a3"],
+    ["gửi", "guwir", "gu7i3"], ["ơi", "owi", "o7i"], ["ăn", "awn", "a8n"],
+    ["ấy", "aays", "a6y1"], ["đâu", "ddaau", "d9a6u"], ["Hà Nội", "Haf Nooij", "Ha2 No6i5"],
+    ["Đắk Lắk", "Ddawsk Lawsk", "D9a8k1 La8k1"], ["thế giới", "thees giowis", "the61 gio7i1"],
+    ["xin chào", "xin chaof", "xin chao2"], ["cảm ơn", "camr own", "cam3 o7n"],
+    ["bước", "buwowcs", "bu7o7c1"], ["nước", "nuwowcs", "nu7o7c1"], ["thuở", "", "thuo73"],
+    ["huơ", "", "huo7"], ["quả", "quar", "qua3"], ["già", "giaf", "gia2"],
+    ["oán", "oans", "oan1"], ["uống", "uoongs", "uo6ng1"], ["ước", "uwowcs", "u7o7c1"]
+  ]
+}

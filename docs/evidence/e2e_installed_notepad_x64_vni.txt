@@ -1,0 +1,23 @@
+ActivateProfile(for session) hr=0x00000000
+configured method: VNI
+FAIL vni tiếng (dấu cuối)   keys="tie6ng1" want="tiếng" got="tiẻngă"
+FAIL vni tiếng (dấu giữa)   keys="tie61ng" want="tiếng" got="tiẻăng"
+FAIL vni space commits once       keys="vie6t5 nam " want="việt nam " got="viẻt nam "
+FAIL vni escape a66               keys="a66" want="a6" got="ả"
+FAIL vni duong                    keys="d9u7o7ng2" want="đường" got="dũõngâ"
+FAIL vni backspace grapheme       keys="tie6ng1" want="tiến" got="tiẻng"
+FAIL vni backspace rebase         keys="tie6ng1g" want="tiếng" got="tiẻngg"
+PASS macro tphcm                  keys="tphcm " want="thành phố hồ chí minh " got="thành phố hồ chí minh "
+PASS macro ko                     keys="ko " want="không " got="không "
+FAIL vni uppercase                keys="Nguye6n4" want="Nguyễn" got="Nguyẻnô"
+FAIL vni punctuation              keys="xin, chao2." want="xin, chào." got="xin, chaoâ."
+FAIL vni enter forwarded          keys="vie6t5
+nam" want="việt
+
+nam" got="viẻt
+
+nam"
+FAIL vni no leading digit         keys="1a" want="1a" got="ăa"
+FAIL vni anti double              keys="na2y lo64i tie6ng1 vie6t5" want="này lỗi tiếng việt" got="naây lỏôi tiẻngă viẻt"
+
+E2E C:\Windows\System32\notepad.exe: 2 passed, 12 failed

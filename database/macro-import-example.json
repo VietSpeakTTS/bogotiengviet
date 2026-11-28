@@ -1,0 +1,9 @@
+{
+  "format": "bogotiengviet.macros",
+  "version": 1,
+  "entries": [
+    {"alias": "tphcm", "expansion": "thành phố hồ chí minh", "enabled": true, "case_sensitive": false, "case_policy": "preserve", "triggers": ["space"], "scope": "global"},
+    {"alias": "ko", "expansion": "không", "enabled": true, "case_sensitive": false, "case_policy": "preserve", "triggers": ["space"], "scope": "global"},
+    {"alias": "vn", "expansion": "Việt Nam", "enabled": true, "case_sensitive": false, "case_policy": "preserve", "triggers": ["space"], "scope": "global"}
+  ]
+}

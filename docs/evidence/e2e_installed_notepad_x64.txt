@@ -1,0 +1,23 @@
+ActivateProfile(for session) hr=0x00000000
+FAIL telex tiếng (dấu cuối) keys="tieengs" want="tiếng" got="tieengs"
+FAIL telex tiếng (dấu giữa) keys="tieesng" want="tiếng" got="tieesng"
+FAIL space commits once           keys="vieetj nam " want="việt nam " got="vieetj nam "
+FAIL escape dowwnload             keys="dowwnload" want="download" got="dowwnload"
+FAIL viet priority mix            keys="mix too" want="mĩ tô" got="mix too"
+FAIL backspace grapheme           keys="tieengs" want="tiến" got="tieeng"
+FAIL backspace rebase             keys="tieengsg" want="tiếng" got="tieengg"
+PASS macro tphcm                  keys="tphcm " want="thành phố hồ chí minh " got="thành phố hồ chí minh "
+PASS macro ko                     keys="ko " want="không " got="không "
+FAIL duowng uow                   keys="dduowngf" want="đường" got="dduowngf"
+FAIL uppercase                    keys="Nguyeenx" want="Nguyễn" got="Nguyeenx"
+FAIL punctuation commits          keys="xin, chaof." want="xin, chào." got="xin, chaof."
+FAIL enter forwarded              keys="vieetj
+nam" want="việt
+
+nam" got="vieetj
+
+nam"
+FAIL no reopen after space        keys="tieeng s" want="tiêng s" got="tieeng s"
+FAIL anti double naay             keys="nafy looix tieengs vieetj" want="này lỗi tiếng việt" got="nafy looix tieengs vieetj"
+
+E2E C:\Windows\System32\notepad.exe: 2 passed, 13 failed

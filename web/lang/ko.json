@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "code": "ko",
+    "native": "한국어",
+    "locale": "ko_KR"
+  },
+  "strings": {
+    "site_tagline": "베트남어 입력기",
+    "nav_features": "기능",
+    "nav_guide": "사용 가이드",
+    "nav_install": "설치",
+    "nav_faq": "자주 묻는 질문",
+    "nav_download": "다운로드",
+    "lang_label": "언어",
+    "menu": "메뉴",
+    "skip": "본문으로 건너뛰기",
+    "breadcrumb_home": "홈",
+    "hero_kicker": "Én Key — 베트남어 입력기",
+    "hero_title_1": "베트남어 입력.",
+    "hero_title_2": "작업은 더 깔끔하게.",
+    "hero_sub": "Telex, VNI 입력과 Windows 작업에 꼭 필요한 실용 도구를 한 번에.",
+    "cta_download": "Windows용 다운로드",
+    "cta_guide": "가이드 보기",
+    "cta_meta": "버전 {version} · Windows 10/11 64비트 · {size}",
+    "hero_caption": "한눈에 보이는 입력 가이드. 나만의 단축어. 앱별 설정.",
+    "home_feat_title": "베트남어 입력에 필요한 모든 것",
+    "home_feat_sub": "Windows 표준 방식으로 동작하는 입력기와 매일 쓰는 작은 도구들.",
+    "home_feat_more": "모든 기능 보기",
+    "shot_kicker": "화면 도구",
+    "shot_title_1": "캡처하고 메모하고.",
+    "shot_title_2": "화면 위에서 바로.",
+    "shot_desc": "영역 선택, 주석, 색상 추출, 이미지 고정까지 하나의 도구로.",
+    "shot_more": "스크린샷 도구 사용법",
+    "privacy_title": "기본부터 프라이버시 보호",
+    "privacy_text": "Én Key는 입력한 키를 기록하지 않습니다. 입력 엔진은 완전히 오프라인으로 동작하며 텍스트, 클립보드, 스크린샷을 어디에도 보내지 않습니다.",
+    "start_title": "Én Key 시작하기",
+    "start_sub": "설치 파일을 받고, 설치하고, Telex 또는 VNI를 선택하세요.",
+    "start_install": "설치 가이드",
+    "start_faq": "자주 묻는 질문",
+    "mock_vi_on": "베트남어 켜짐",
+    "mock_guide": "입력 가이드",
+    "mock_macro": "단축어",
+    "mock_try": "입력 테스트",
+    "mock_speech": "음성",
+    "mock_read_space": "Space 후 읽기",
+    "mock_voice": "음성:",
+    "mock_voice_val": "Windows SAPI",
+    "mock_per_app": "앱별",
+    "mock_manage": "관리",
+    "mock_per_app_hint": "앱 사용 중 Ctrl + Alt + U를 누르면 해당 앱 전용 설정이 열립니다.",
+    "mock_pixel": "픽셀 및 색",
+    "mock_pixel_color": "픽셀 색",
+    "mock_palette": "팔레트",
+    "mock_copy": "복사",
+    "mock_save": "저장",
+    "mock_shot_hint": "Ctrl+C: 이미지 복사 · Ctrl+S: 저장 · F3: 고정 · Esc: 종료",
+    "features_title": "Én Key 기능",
+    "features_sub": "Windows 정식 키보드처럼 동작하는 베트남어 입력기. 단축어, 타자 연습, 앱별 프로필, 음성, 스크린샷 도구까지 제공합니다.",
+    "guide_title": "사용 가이드",
+    "guide_sub": "Én Key의 모든 기능과 사용법을 한곳에 정리했습니다.",
+    "install_title": "Én Key 설치",
+    "install_sub": "약 1분이면 설치 완료. 설치 프로그램이 64비트와 32비트 앱 모두에 입력기를 Windows에 등록합니다.",
+    "faq_title": "자주 묻는 질문",
+    "faq_sub": "Én Key 설치와 베트남어 입력에 관해 자주 묻는 질문입니다.",
+    "download_title": "Windows용 Én Key 다운로드",
+    "download_sub": "bogotiengviet.com에서 직접 받는 공식 설치 파일입니다.",
+    "download_btn": "설치 파일 다운로드",
+    "download_file": "파일",
+    "download_version": "버전",
+    "download_size": "크기",
+    "download_req": "요구 사항",
+    "download_req_val": "Windows 10 또는 Windows 11, 64비트(x64). 설치 시 관리자 권한이 필요합니다.",
+    "download_sha": "SHA-256",
+    "download_note": "새 설치 파일을 실행하면 Windows SmartScreen 경고가 나타날 수 있습니다. bogotiengviet.com에서 받은 파일만 실행하고, 필요하면 SHA-256 값을 확인한 뒤 \"추가 정보\" › \"실행\"을 선택하세요.",
+    "download_unavailable": "설치 파일을 업데이트하는 중입니다. 잠시 후 다시 방문해 주세요.",
+    "download_next": "다운로드가 끝나면 설치 가이드를 따라 진행하세요.",
+    "toc": "이 페이지의 내용",
+    "back_top": "맨 위로",
+    "footer_privacy": "광고 없음. 추적 없음. 입력 데이터 전송 없음.",
+    "footer_product": "제품",
+    "footer_help": "도움말",
+    "notfound_title": "페이지를 찾을 수 없습니다",
+    "notfound_text": "찾으시는 페이지가 없거나 다른 곳으로 이동되었습니다.",
+    "notfound_home": "홈으로 돌아가기",
+    "seo_home_title": "Én Key - Windows용 베트남어 입력기 (Telex, VNI)",
+    "seo_home_desc": "Én Key는 Windows 10/11용 베트남어 키보드입니다. Telex, VNI, 영어 자동 복원, 단축어, 타자 연습, 앱별 설정, 스크린샷 도구 제공. 오프라인 동작.",
+    "seo_features_title": "기능 - Én Key, Windows용 베트남어 입력기",
+    "seo_features_desc": "Én Key 전체 기능: TSF 입력기, Telex/VNI, 음절 맞춤법 검사, SQLite 단축어, 타자 연습, 앱별 프로필, 음성, 스크린샷 및 색상 코드 추출.",
+    "seo_guide_title": "Én Key 사용 가이드 - 베트남어 입력 방법",
+    "seo_guide_desc": "Én Key로 Telex·VNI 입력, 성조 부호, 영어 혼용 입력, 대문자 약어, 단축어, 타자 연습, 앱별 설정, 음성, 스크린샷을 사용하는 방법을 자세히 안내합니다.",
+    "seo_install_title": "Windows 10/11에 Én Key 설치하기",
+    "seo_install_desc": "Én Key 다운로드와 설치, Windows 키보드 목록에 추가, Win + Space로 선택, 업그레이드 및 제거 방법을 단계별로 안내합니다.",
+    "seo_faq_title": "자주 묻는 질문 - Én Key 베트남어 입력기",
+    "seo_faq_desc": "부호 중복 입력 오류, UniKey/EVKey 동시 사용, SmartScreen 경고, PrintScreen 키, 영어 입력, 데이터 백업, Én Key의 개인정보 보호에 대한 답변.",
+    "seo_download_title": "Windows용 Én Key 1.0.0 다운로드 - 베트남어 입력기",
+    "seo_download_desc": "Windows 10/11 64비트용 Én Key 공식 설치 파일을 다운로드하세요. 파일 확인용 SHA-256 값도 제공합니다.",
+    "gallery_title": "앱 화면",
+    "gallery_sub": "Én Key 1.0.0의 실제 화면입니다(베트남어 화면, 앱은 11개 언어 지원).",
+    "shot_overview": "홈",
+    "shot_typing": "입력 방식",
+    "shot_learn": "타자 연습",
+    "shot_learn_style": "입력 가이드 모양",
+    "shot_macros": "단축어",
+    "shot_apps": "앱별 프로필",
+    "shot_settings": "일반 설정",
+    "shot_settings_capture": "스크린샷 설정",
+    "shot_settings_speech": "음성",
+    "shot_settings_convert": "인코딩 변환"
+  },
+  "features": [
+    {
+      "slug": "bo-go",
+      "icon": "keyboard",
+      "title": "Windows 표준 베트남어 입력기",
+      "summary": "Windows 정식 키보드(TSF)로 동작하며 64비트와 32비트 앱을 모두 지원합니다.",
+      "body": "<ul><li>다른 키보드처럼 <kbd>Win</kbd> + <kbd>Space</kbd>로 선택합니다. hook 방식으로 키를 가로채지 않습니다.</li><li>입력 방식: Telex, VNI, Simple Telex, VIQR.</li><li>전통식 성조 위치(hòa, thúy) 또는 신식(hoà, thuý) 선택.</li><li>유연한 부호 입력: 단어 중간이나 끝 어디에 입력해도 됩니다(<code>tieesng</code>, <code>tieengs</code> → tiếng).</li><li>Backspace는 화면에 보이는 글자 하나만 지우며 부호가 엉뚱하게 옮겨가지 않습니다.</li><li>비밀번호 입력란에서는 자동으로 꺼지고, Shift + 숫자, @ 등은 항상 올바른 문자로 입력됩니다.</li><li><kbd>Ctrl</kbd> + <kbd>Shift</kbd>, <kbd>Alt</kbd> + <kbd>Z</kbd> 또는 작업 표시줄의 VI/EN 버튼으로 베트남어/영어 전환.</li></ul>"
+    },
+    {
+      "slug": "chinh-ta",
+      "icon": "spell",
+      "title": "입력기를 끄지 않고 영어 섞어 쓰기",
+      "summary": "음절 구조를 검사해 베트남어가 아닌 단어는 입력한 그대로 자동 복원합니다.",
+      "body": "<ul><li>베트남어 음절이 될 수 있을 때만 부호를 붙입니다.</li><li>입력 도중(<code>dơnl</code> → downl)과 Space를 누를 때(office, power, coins, user, law…) 입력한 키 그대로 자동 복원합니다.</li><li>키를 반복하면 부호 취소: <code>mixx</code> → mix, <code>dowwnload</code> → download.</li><li>작은 영어 사전과 보호된 베트남어 음절 목록: more, post는 영어로 유지되고 hair → hải, queen → quên은 베트남어로 입력됩니다.</li><li>영어 문장 문맥: 확실한 영어 단어 뒤에 오는 애매한 짧은 단어는 영어로 유지됩니다(\"I love this game\").</li></ul>"
+    },
+    {
+      "slug": "viet-tat",
+      "icon": "caps",
+      "title": "대문자 약어",
+      "summary": "HĐND, UBĐ, ĐHQG 같은 약어를 원래 키로 되돌아가지 않고 빠르게 입력합니다.",
+      "body": "<ul><li><code>HDDND</code> → HĐND, <code>UBDD</code> → UBĐ, <code>BCHTUW</code> → BCHTƯ, <code>DDHQG</code> → ĐHQG.</li><li>성조 부호 없이 모두 대문자로 된 2–8자 단어에 적용됩니다.</li><li>입력 방식 페이지에서 켜고 끌 수 있습니다.</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "icon": "macro",
+      "title": "단축어",
+      "summary": "SQLite에 저장되는 단축어 사전. 전체 또는 앱별로 적용할 수 있습니다.",
+      "body": "<ul><li>항목별 추가, 수정, 삭제, 켜기/끄기. 적용 범위는 전체 또는 앱별.</li><li>실행 키: Space, Enter, Tab, 문장 부호. 대소문자 구분 또는 대문자 자동 맞춤.</li><li>검색 및 필터. 미리 보기와 중복 처리를 지원하는 JSON/TXT 가져오기, UTF-8 JSON 내보내기.</li><li>예: <code>tphcm</code> + Space → thành phố hồ chí minh.</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "icon": "learn",
+      "title": "타자 연습과 입력 가이드 막대",
+      "summary": "커서 바로 옆에 입력 방법을 보여 주는 가이드 막대와 채점되는 연습 13종.",
+      "body": "<ul><li>\"a\"를 입력하면 ă â à ả ã á ạ와 각각의 입력 방법이 모든 앱에서 표시되며, 포커스를 빼앗지 않습니다.</li><li>색상(팔레트, HEX, RGB), 글자 크기, 글꼴, 간격, 모서리 둥글기, 불투명도 설정. 기본 스타일 4종, 명암비 경고.</li><li>연습 13종: 모음, 성조 부호, 단어, 문장, 문단, 1/2/5분 장문.</li><li>글자 단위 비교, 100점 만점 채점, 타이머, WPM, 정확도 및 통계 저장.</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "icon": "apps",
+      "title": "앱별 프로필",
+      "summary": "앱마다 별도 설정을 둘 수 있으며 Ctrl + Alt + U로 바로 엽니다.",
+      "body": "<ul><li>앱마다 베트남어 켜기/끄기, 입력 방식, 입력 가이드, 단축어, 단어 읽기를 설정하거나 완전히 제외할 수 있습니다.</li><li>EXE 파일 이름, 전체 경로 또는 Store 앱 package로 앱을 식별합니다.</li><li><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd>로 현재 사용 중인 앱의 프로필을 바로 엽니다.</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "icon": "speech",
+      "title": "음성",
+      "summary": "Space를 누르면 방금 입력한 단어를 소리 내어 읽어 귀로 철자를 확인할 수 있습니다.",
+      "body": "<ul><li>Space로 확정된 단어만 읽습니다(단축어, 부호, 대문자 처리 후).</li><li>PC에 설치된 Windows SAPI 음성 또는 HTTP gateway 사용. API 키는 DPAPI로 암호화됩니다.</li><li>속도와 음량 조절, 음성 테스트, 연결 테스트. 끄면 아무것도 전송하지 않습니다.</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "icon": "camera",
+      "title": "스크린샷과 주석",
+      "summary": "영역 선택, 주석 그리기, 픽셀 측정, 색상 코드 추출, 화면에 이미지 고정.",
+      "body": "<ul><li><kbd>PrintScreen</kbd>으로 캡처, <kbd>Shift</kbd> + <kbd>PrintScreen</kbd>으로 영역을 선택해 바로 저장.</li><li>드래그로 영역 선택 또는 클릭으로 창 선택. 8개 핸들로 크기 조절, 실제 크기 라벨 표시.</li><li>펜, 화살표, 사각형, 타원, 텍스트(이미지 위에서 바로 베트남어 입력), 형광펜, 모자이크. 실행 취소/다시 실행.</li><li>\"픽셀 및 색\" 패널: 4×/8×/16× 돋보기, 좌표, HEX/RGB/HSL/HSV 색상 코드, 자, 스포이트, 즐겨찾는 팔레트.</li><li>이미지 복사, PNG/JPEG/BMP 저장, 화면에 이미지 고정.</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "icon": "tools",
+      "title": "기타 도구",
+      "summary": "인코딩 변환, 플로팅 입력창, 백업, 11개 인터페이스 언어, 완전한 트레이 메뉴.",
+      "body": "<ul><li>조합형 Unicode(NFC), 분해형 Unicode(NFD), VIQR 간 텍스트 변환.</li><li>플로팅 입력창: 별도 창에서 입력한 뒤 Unicode 복사로 호환이 어려운 앱에 붙여넣기.</li><li>설정과 사전 백업/복원, 진단 정보 내보내기.</li><li>11개 인터페이스 언어, 다시 시작 없이 즉시 변경.</li><li>Windows와 함께 시작, 시스템 트레이로 최소화, 베트남어/영어 전환 시 알림음.</li></ul>"
+    }
+  ],
+  "guide": [
+    {
+      "slug": "bat-dau",
+      "title": "빠른 시작",
+      "body": "<ol><li><a href=\"{install}\">설치 가이드</a>에 따라 Én Key를 설치합니다.</li><li><kbd>Win</kbd> + <kbd>Space</kbd>를 누르고 <strong>Bộ gõ tiếng Việt</strong>(베트남어 입력기)를 선택합니다.</li><li>작업 표시줄의 <strong>VI/EN</strong> 아이콘을 확인하세요. VI는 베트남어, EN은 영어 입력 상태입니다. 클릭하면 전환됩니다.</li><li>Én Key 홈 페이지의 <strong>입력 테스트</strong> 칸에서 입력해 보세요.</li></ol><p>UniKey, EVKey 등 다른 입력기가 실행 중이면 끄거나 E 모드로 바꿔 두 입력기가 같은 키를 동시에 처리하지 않게 하세요. \"naày\", \"tiêếng\" 같은 오류의 흔한 원인입니다.</p>"
+    },
+    {
+      "slug": "doi-viet-anh",
+      "title": "켜기, 끄기, 베트남어/영어 전환",
+      "body": "<ul><li><kbd>Ctrl</kbd> + <kbd>Shift</kbd>: 다른 키 없이 눌렀다 뗍니다. <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> 같은 조합은 모드를 바꾸지 않습니다.</li><li><strong>설정 › 일반</strong>에서 <kbd>Alt</kbd> + <kbd>Z</kbd>로 바꾸거나 단축키를 사용하지 않도록 설정할 수 있습니다.</li><li>홈 페이지의 <strong>베트남어 켜짐</strong> 스위치와 트레이 메뉴로도 켜고 끌 수 있습니다.</li><li>베트남어/영어 전환 시 알림음 재생 옵션.</li></ul>"
+    },
+    {
+      "slug": "telex-vni",
+      "title": "Telex와 VNI 입력",
+      "body": "<table><thead><tr><th>입력할 글자</th><th>Telex</th><th>VNI</th></tr></thead><tbody><tr><td>â ê ô</td><td><code>aa ee oo</code></td><td><code>a6 e6 o6</code></td></tr><tr><td>ă ơ ư</td><td><code>aw ow uw</code></td><td><code>a8 o7 u7</code></td></tr><tr><td>đ</td><td><code>dd</code></td><td><code>d9</code></td></tr><tr><td>sắc huyền hỏi ngã nặng(성조 5종)</td><td><code>s f r x j</code></td><td><code>1 2 3 4 5</code></td></tr><tr><td>성조 제거</td><td><code>z</code></td><td><code>0</code></td></tr></tbody></table><p>홈 페이지(Telex/VNI) 또는 <strong>입력 방식</strong> 페이지(Simple Telex, VIQR 추가)에서 입력 방식을 선택하세요.</p>"
+    },
+    {
+      "slug": "dat-dau",
+      "title": "유연한 부호 입력",
+      "body": "<ul><li>성조 부호는 단어 중간이나 끝에 입력할 수 있습니다: <code>tieengs</code>, <code>tieesng</code> → tiếng, <code>hoafng</code>, <code>hoangf</code> → hoàng.</li><li>입력 방식 페이지에서 전통식(hòa, thúy) 또는 신식(hoà, thuý) 성조 위치를 선택합니다.</li><li>부호 키를 다시 누르면 부호가 취소되고 원래 글자가 됩니다: <code>mixx</code> → mix, <code>gooogle</code> → google.</li><li>Backspace는 보이는 글자 하나만 지웁니다: <code>tiếng</code> → <code>tiến</code>.</li></ul>"
+    },
+    {
+      "slug": "tieng-anh",
+      "title": "영어 섞어 쓰기",
+      "body": "<p>Én Key는 음절 구조를 검사합니다. 입력한 단어가 베트남어일 수 없으면 입력한 키 그대로 자동 복원합니다.</p><ul><li>입력 도중: <code>dơnl</code> → downl.</li><li>Space를 누를 때: office, power, coins, user, law… 그대로 유지.</li><li>단어 중간에 성조 키가 겹쳐도(office, current, tariff) 글자가 사라지지 않습니다.</li></ul><p>작은 영어 사전이 more, post 같은 단어를 유지합니다. 자주 쓰는 베트남어 음절은 보호되므로 hair → hải, queen → quên, this → thí는 베트남어로 입력됩니다.</p><p>영어 문장 안에서는(확실한 영어 단어 뒤) 애매한 짧은 단어가 영어로 유지됩니다. 예: \"I love this game\". 베트남어 단어, Enter, . ! ? 또는 이동 키를 만나면 문맥이 끝납니다.</p>"
+    },
+    {
+      "slug": "viet-tat-chu-hoa",
+      "title": "대문자 약어",
+      "body": "<p>모두 대문자로 입력하면 모음 부호와 đ는 적용되고, Space를 눌러도 글자가 그대로 유지됩니다.</p><ul><li><code>HDDND</code> → HĐND</li><li><code>UBDD</code> → UBĐ</li><li><code>BCHTUW</code> → BCHTƯ</li><li><code>DDHQG</code> → ĐHQG</li></ul><p>성조 부호가 없고 영어 단어가 아닌 2–8자 단어에 적용됩니다. 입력 방식 페이지에서 켜고 끕니다.</p>"
+    },
+    {
+      "slug": "tuy-chon-go",
+      "title": "입력 방식 옵션",
+      "body": "<p><strong>입력 방식</strong> 페이지에는 다음 옵션이 있습니다(모두 켜고 끌 수 있음).</p><ul><li>Quick Telex: <code>cc</code> → ch, <code>nn</code> → ng, <code>tt</code> → th…</li><li>단독 <code>w</code> → ư, <kbd>[</kbd> <kbd>]</kbd> 키 → ư ơ.</li><li>끝소리 k 허용(Đắk Lắk).</li><li>API처럼 대문자로 쓴 단어 그대로 유지.</li><li>문장 첫 글자 자동 대문자.</li></ul>"
+    },
+    {
+      "slug": "go-tat",
+      "title": "단축어",
+      "body": "<ol><li><strong>단축어</strong> 페이지를 열고 <strong>항목 추가</strong>를 클릭합니다.</li><li>단축어(예: <code>tphcm</code>)와 전체 내용(thành phố hồ chí minh)을 입력합니다.</li><li>적용 범위(전체 또는 특정 앱)와 실행 키(Space, Enter, Tab, 문장 부호)를 선택합니다.</li></ol><ul><li>대소문자 구분 또는 대문자 자동 맞춤 옵션(TPHCM → THÀNH PHỐ HỒ CHÍ MINH).</li><li>JSON 또는 TXT 파일(한 줄에 <code>khóa=giá trị</code>)에서 <strong>가져오기</strong>, 미리 보기와 중복 처리 지원. UTF-8 JSON으로 <strong>내보내기</strong>.</li><li>홈 페이지나 트레이 메뉴에서 단축어 전체를 켜고 끕니다.</li></ul>"
+    },
+    {
+      "slug": "tap-go",
+      "title": "입력 가이드 막대와 타자 연습",
+      "body": "<p>홈 페이지에서 <strong>입력 가이드</strong>를 켜세요. 입력할 때 커서 바로 옆에 만들 수 있는 글자와 입력 방법이 작은 막대로 표시됩니다. 예: <code>ơ = o + w</code>, <code>ô = o + o</code>. 이 막대는 앱의 포커스를 빼앗지 않습니다.</p><ul><li><strong>연습</strong> 페이지 › 가이드 막대 모양: 색상, 글자 크기, 글꼴, 굵게, 간격, 모서리 둥글기, 불투명도 설정. 기본 스타일 4종 중 선택, 실시간 미리 보기, 명암비가 낮으면 경고.</li><li><strong>연습</strong> 페이지 › 타자 연습: 모음, 성조 부호부터 문단, 1/2/5분 장문까지 13종. 결과는 100점 만점 점수, WPM, 정확도로 표시되며 통계가 저장됩니다.</li></ul>"
+    },
+    {
+      "slug": "theo-ung-dung",
+      "title": "앱별 설정",
+      "body": "<p><strong>앱</strong> 페이지를 열거나, 설정할 앱을 사용하는 중에 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd>를 누르세요.</p><ul><li>EXE 파일 이름, 전체 경로 또는 package family로 앱을 식별합니다.</li><li>개별 설정: 완전히 제외, 베트남어 켜기/끄기, 입력 방식, 입력 가이드, 단축어, 단어 읽기.</li><li>입력 경로: 기본값은 자동(TSF)입니다. 호환이 어려운 입력란에는 플로팅 입력창을 선택하세요. 호환성 hook 모드는 이 버전에서 아직 제공되지 않습니다.</li></ul>"
+    },
+    {
+      "slug": "giong-noi",
+      "title": "음성",
+      "body": "<p><strong>Space 후 읽기</strong>를 켜면 Én Key가 방금 입력한 단어를 소리 내어 읽습니다. Space로 확정된 단어만 읽습니다.</p><ul><li><strong>Windows SAPI</strong>: PC에 설치된 음성을 사용합니다. Windows 설정 › 시간 및 언어 › 음성에서 Vietnamese 음성을 설치해야 합니다.</li><li><strong>HTTP gateway</strong>: https를 통한 음성 서비스. API 키는 Windows 계정 기준 DPAPI로 암호화되며 일반 텍스트로 저장되지 않습니다.</li><li><strong>설정 › 음성</strong>에서 속도, 음량, 음성 테스트, 연결 테스트를 할 수 있습니다.</li></ul>"
+    },
+    {
+      "slug": "chup-man-hinh",
+      "title": "스크린샷",
+      "body": "<p><kbd>PrintScreen</kbd>을 누르거나 Én Key의 <strong>스크린샷</strong> 버튼 또는 트레이 메뉴를 사용하세요. 화면이 \"정지\"되어 영역을 선택할 수 있습니다.</p><ul><li>드래그로 영역을 선택하거나 클릭으로 창 전체를 선택합니다. 8개 핸들로 크기를 조절하고, 라벨에 실제 픽셀 크기가 표시됩니다.</li><li>도구 모음: 펜, 화살표, 사각형, 타원, 텍스트, 형광펜, 모자이크(흐리게). 투명한 점선 상자 안에서 베트남어를 바로 입력할 수 있습니다.</li><li>주석 선택, 이동, 크기 변경, 삭제. <kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd>로 실행 취소/다시 실행.</li><li>선 색상, 두께, 글자 크기, 형광펜 진하기, 모자이크 칸 크기 조절.</li></ul><table><thead><tr><th>키</th><th>기능</th></tr></thead><tbody><tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>이미지 복사</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>파일로 저장</td></tr><tr><td><kbd>F3</kbd></td><td>화면에 이미지 고정</td></tr><tr><td><kbd>Enter</kbd></td><td>복사 후 닫기</td></tr><tr><td><kbd>Esc</kbd></td><td>종료</td></tr><tr><td><kbd>Shift</kbd> + <kbd>PrintScreen</kbd></td><td>영역 선택 후 폴더에 바로 저장</td></tr></tbody></table><p>모든 키는 <strong>설정 › 스크린샷</strong>에서 변경할 수 있으며, 저장 폴더, PNG/JPEG/BMP 형식, JPEG 품질, 파일 이름 형식도 설정할 수 있습니다.</p><p>Windows 11에서 PrintScreen 키가 캡처 도구를 연다면 Windows 설정 › 접근성 › 키보드에서 \"Print Screen 키를 사용하여 화면 캡처 열기\"를 끄거나 Én Key의 캡처 키를 바꾸세요.</p>"
+    },
+    {
+      "slug": "ma-mau",
+      "title": "픽셀, 색상, 고정 이미지",
+      "body": "<ul><li><strong>픽셀 및 색</strong> 패널: 4×/8×/16× 돋보기(마우스 휠로 변경), X/Y 좌표, HEX/RGB/HSL/HSV 색상 코드와 복사 버튼.</li><li>직선 또는 사각형 픽셀 자, 스포이트.</li><li>즐겨찾는 팔레트 저장: 추가, 이름 변경, 정렬, 삭제, 선 색상으로 사용.</li><li>트레이 메뉴의 <strong>색상 코드 추출</strong>: 화면의 아무 지점이나 클릭하면 색상 코드가 복사됩니다.</li><li>고정 이미지는 모든 창 위에 떠 있습니다. 드래그로 이동, 마우스 휠로 확대/축소, 오른쪽 클릭으로 복사, 저장, 닫기.</li></ul>"
+    },
+    {
+      "slug": "tien-ich",
+      "title": "인코딩 변환과 플로팅 입력창",
+      "body": "<ul><li><strong>설정 › 인코딩 변환</strong>: 조합형 Unicode(NFC), 분해형 Unicode(NFD), VIQR 간 텍스트를 변환합니다. 결과 복사를 누르기 전까지 클립보드는 바뀌지 않습니다.</li><li><strong>플로팅 입력창</strong>(트레이 메뉴): 별도 창에서 입력하고 Unicode 복사를 누른 뒤, 입력기를 인식하지 못하는 앱에 붙여넣습니다.</li></ul>"
+    },
+    {
+      "slug": "cai-dat",
+      "title": "설정, 언어, 백업",
+      "body": "<ul><li><strong>설정 › 일반</strong>: Windows와 함께 시작, 닫을 때 트레이로 최소화, 알림, 베트남어/영어 전환 키, <strong>인터페이스 언어</strong>(11개 언어, 즉시 변경).</li><li><strong>설정 › 백업</strong>: 설정과 단축어 사전 백업 및 복원.</li><li><strong>설정 › 진단</strong>: 오류 보고용 기술 정보 내보내기(입력한 내용은 포함되지 않음).</li><li>데이터 위치: <code>%LOCALAPPDATA%\\BoGoTiengViet\\data\\bogotiengviet.db</code>.</li></ul>"
+    },
+    {
+      "slug": "menu-khay",
+      "title": "시스템 트레이 메뉴",
+      "body": "<p>X 버튼은 Én Key를 시스템 트레이로 최소화할 뿐입니다. 트레이 아이콘을 오른쪽 클릭하면 다음을 할 수 있습니다.</p><ul><li>베트남어 켜기, Telex/VNI 선택, 입력 가이드·단축어·음성 켜기.</li><li>플로팅 입력창, 스크린샷, 색상 코드 추출 열기, 고정 이미지 닫기.</li><li>설정, 공식 웹사이트, 정보 창 열기.</li><li>다시 시작 또는 <strong>완전히 종료</strong>.</li></ul>"
+    },
+    {
+      "slug": "rieng-tu",
+      "title": "개인정보 보호와 보안",
+      "body": "<ul><li>Én Key는 입력한 키를 기록하지 않으며 입력 내용 로그도 남기지 않습니다.</li><li>입력 엔진은 오프라인으로 동작하며 텍스트, 클립보드, 스크린샷을 전송하지 않습니다.</li><li>음성용 HTTP gateway를 직접 켠 경우에만 확정된 단어가 설정한 주소로 전송됩니다.</li><li>API 키는 DPAPI로 암호화되며, 비밀번호 입력란에서는 자동으로 꺼집니다.</li></ul>"
+    }
+  ],
+  "install": [
+    {
+      "slug": "yeu-cau",
+      "title": "시스템 요구 사항",
+      "body": "<ul><li>Windows 10 또는 Windows 11, 64비트(x64).</li><li>Windows에 입력기를 등록하기 위한 관리자 권한.</li><li>약 10 MB의 여유 공간.</li></ul>"
+    },
+    {
+      "slug": "tai-ve",
+      "title": "1. 설치 파일 다운로드",
+      "body": "<p><a href=\"{download}\">다운로드 페이지</a>에서 <code>{file}</code>을 받으세요. bogotiengviet.com에서만 다운로드하세요. 다운로드 페이지에 표시된 SHA-256 값과 받은 파일을 비교할 수 있습니다.</p>"
+    },
+    {
+      "slug": "chay-bo-cai",
+      "title": "2. 설치 프로그램 실행",
+      "body": "<ol><li>받은 파일을 열고 변경 허용(UAC)에 동의합니다.</li><li>Windows SmartScreen 경고가 나오면 <strong>추가 정보</strong> › <strong>실행</strong>을 선택합니다.</li><li><strong>내 키보드 목록에 Én Key 추가</strong> 옵션을 그대로 두세요. 설치 프로그램은 Én Key를 기본 키보드로 자동 설정하지 않습니다.</li><li>설치를 클릭하고 완료될 때까지 기다립니다. 64비트와 32비트 앱 모두에 입력기가 등록됩니다.</li></ol>"
+    },
+    {
+      "slug": "chon-bo-go",
+      "title": "3. 입력기 선택",
+      "body": "<ol><li><kbd>Win</kbd> + <kbd>Space</kbd>를 누르고 <strong>Bộ gõ tiếng Việt</strong>(베트남어 입력기)를 선택합니다.</li><li>작업 표시줄에 <strong>VI/EN</strong> 아이콘이 나타납니다. VI는 베트남어 입력 상태입니다.</li><li>UniKey, EVKey 등 다른 입력기가 실행 중이면 끕니다.</li><li>Én Key를 열고 홈 페이지에서 Telex 또는 VNI를 선택한 뒤 입력해 봅니다.</li></ol>"
+    },
+    {
+      "slug": "nang-cap",
+      "title": "업그레이드",
+      "body": "<p>새 버전 설치 프로그램을 기존 버전 위에 실행하세요. 실행 중인 Én Key는 자동으로 종료되며 단축어 사전, 앱 프로필, 설정은 그대로 유지됩니다.</p>"
+    },
+    {
+      "slug": "go-cai-dat",
+      "title": "제거",
+      "body": "<ol><li>Windows 설정 › 앱을 열고 <strong>Én Key - Bộ gõ tiếng Việt</strong> › 제거를 선택합니다.</li><li>마지막 질문에서 데이터 유지(기본값) 또는 현재 계정의 데이터 삭제를 선택합니다.</li></ol><p>제거 프로그램은 입력기 등록 정보를 깨끗이 지우며 다른 키보드는 건드리지 않습니다.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Én Key를 UniKey나 EVKey와 함께 사용할 수 있나요?",
+      "a": "동시에 실행하지 않는 것이 좋습니다. 두 입력기가 같은 키를 처리하면 \"naày\", \"tiêếng\" 같은 오류가 생깁니다. 다른 입력기를 끄거나 E(영어) 모드로 바꾸세요."
+    },
+    {
+      "q": "설치할 때 Windows SmartScreen 경고가 나오는 이유는?",
+      "a": "SmartScreen은 다운로드 수가 아직 적은 새 소프트웨어에 경고를 표시하는 경우가 많습니다. bogotiengviet.com에서 받은 파일인지 확인하고 다운로드 페이지의 SHA-256 값을 비교한 뒤 \"추가 정보\" › \"실행\"을 선택하세요."
+    },
+    {
+      "q": "Win + Space를 눌러도 Én Key가 보이지 않아요.",
+      "a": "입력기는 \"Bộ gõ tiếng Việt\"(베트남어 입력기)라는 이름으로 표시됩니다. 없다면 설치 프로그램을 다시 실행해 \"내 키보드 목록에 Én Key 추가\" 옵션을 그대로 두거나, Windows 설정 › 시간 및 언어 › 언어에서 직접 추가하세요."
+    },
+    {
+      "q": "영어를 입력하려면 입력기를 꺼야 하나요?",
+      "a": "대부분 그럴 필요가 없습니다. Én Key는 베트남어일 수 없는 단어를 입력한 그대로 자동 복원하고, 영어 문장 문맥에서는 영어를 유지합니다. 애매한 단어는 부호 키를 반복하거나(예: mixx → mix) Ctrl + Shift를 눌러 EN으로 전환하세요."
+    },
+    {
+      "q": "PrintScreen 키를 누르면 Én Key 대신 캡처 도구가 열려요.",
+      "a": "Windows 11에서 Windows 설정 › 접근성 › 키보드의 \"Print Screen 키를 사용하여 화면 캡처 열기\"를 끄거나, Én Key의 설정 › 스크린샷에서 캡처 키를 바꾸세요."
+    },
+    {
+      "q": "Én Key가 제 입력 데이터를 수집하나요?",
+      "a": "아니요. Én Key는 키 입력을 기록하지 않으며, 입력 엔진은 오프라인으로 동작하고 텍스트, 클립보드, 스크린샷을 전송하지 않습니다. 음성용 HTTP gateway를 직접 켠 경우에만 확정된 단어가 설정한 주소로 전송됩니다."
+    },
+    {
+      "q": "단축어 사전을 다른 PC로 옮기려면?",
+      "a": "설정 › 백업으로 전체 설정과 사전을 백업하거나, 단축어 페이지의 내보내기 버튼으로 JSON 파일을 만든 뒤 새 PC에서 가져오기 하세요."
+    },
+    {
+      "q": "특정 앱에서 베트남어가 입력되지 않으면 어떻게 하나요?",
+      "a": "해당 앱 사용 중에 Ctrl + Alt + U를 눌러 앱이 제외되어 있지 않은지, 베트남어가 켜져 있는지 확인하세요. 호환이 어려운 입력란에는 입력 경로를 플로팅 입력창으로 선택하거나, 트레이 메뉴에서 플로팅 입력창을 열어 입력한 뒤 결과를 붙여넣으세요."
+    },
+    {
+      "q": "Én Key는 어떤 인터페이스 언어를 지원하나요?",
+      "a": "11개 언어: Tiếng Việt, English, 中文 (简体), Español, Français, Deutsch, Português, Русский, 日本語, 한국어, Bahasa Indonesia. 설정 › 일반에서 변경할 수 있습니다."
+    },
+    {
+      "q": "Én Key를 완전히 종료하려면?",
+      "a": "X 버튼은 Én Key를 시스템 트레이로 최소화할 뿐입니다. 트레이 아이콘을 오른쪽 클릭하고 \"완전히 종료\"를 선택하세요."
+    }
+  ]
+}

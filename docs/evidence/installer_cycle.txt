@@ -1,0 +1,13 @@
+OS build: 19042  Setup SHA256: 8c1278bed238f1a25c39a068ccf90bf88699b49fcf85f839ae209265d272fbdf
+other TIPs before: 21
+install #1 exit=0
+[after install #1] COM x64=True COM x86=True CTF x64=True CTF x86=True PF=True PF86=True
+  x64 InprocServer32 = C:\Program Files\BoGoTiengViet\tip\1.0.0.2611280235\x64\bgtv_tsf.dll
+  x86 InprocServer32 = C:\Program Files (x86)\BoGoTiengViet\tip\1.0.0.2611280235\x86\bgtv_tsf.dll
+uninstall exit=0
+[after uninstall] COM x64=False COM x86=False CTF x64=False CTF x86=False PF=False PF86=False
+  user DB kept after uninstall: True
+  other TIPs after uninstall: 20 (ours removed => before-1 expected)
+install #2 exit=0
+[after install #2] COM x64=True COM x86=True CTF x64=True CTF x86=True PF=True PF86=True
+  user DB still present: True
