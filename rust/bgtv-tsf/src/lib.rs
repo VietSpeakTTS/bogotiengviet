@@ -2,6 +2,8 @@
 //! src/platform/windows/tsf (+ common/bgtv_win, common/teacher_painter). COM entry points only;
 //! registration never runs from DllMain.
 
+#[macro_use]
+pub mod debug;
 pub mod edit_session;
 pub mod ipc;
 pub mod keys;
@@ -55,16 +57,27 @@ pub fn module_handle() -> HMODULE {
 
 /// No panic may cross the FFI boundary: run `f`, mapping a panic to E_UNEXPECTED.
 pub(crate) fn guard_hr(f: impl FnOnce() -> HRESULT) -> HRESULT {
-    catch_unwind(AssertUnwindSafe(f)).unwrap_or(E_UNEXPECTED)
+    catch_unwind(AssertUnwindSafe(f)).unwrap_or_else(|_| {
+        dlog!("guard_hr: panic caught -> E_UNEXPECTED");
+        E_UNEXPECTED
+    })
 }
 pub(crate) fn guard<T>(default: T, f: impl FnOnce() -> T) -> T {
-    catch_unwind(AssertUnwindSafe(f)).unwrap_or(default)
+    catch_unwind(AssertUnwindSafe(f)).unwrap_or_else(|_| {
+        dlog!("guard: panic caught -> default");
+        default
+    })
 }
 pub(crate) fn guard_unit(f: impl FnOnce()) {
-    let _ = catch_unwind(AssertUnwindSafe(f));
+    if catch_unwind(AssertUnwindSafe(f)).is_err() {
+        dlog!("guard_unit: panic caught");
+    }
 }
 pub(crate) fn guard_result<T>(f: impl FnOnce() -> Result<T>) -> Result<T> {
-    catch_unwind(AssertUnwindSafe(f)).unwrap_or_else(|_| Err(E_UNEXPECTED.into()))
+    catch_unwind(AssertUnwindSafe(f)).unwrap_or_else(|_| {
+        dlog!("guard_result: panic caught -> E_UNEXPECTED");
+        Err(E_UNEXPECTED.into())
+    })
 }
 
 // Agile = false: apartment-threaded like the C++ object (no IAgileObject / free-threaded IMarshal).

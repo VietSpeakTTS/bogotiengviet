@@ -19,7 +19,6 @@ use bgtv_core::{
 use windows::core::{implement, w, IUnknownImpl, Interface, Ref, Result, BOOL, GUID, HRESULT};
 use windows::Win32::Foundation::{E_FAIL, E_INVALIDARG, E_NOINTERFACE, HWND, LPARAM, LRESULT, POINT, RECT, S_OK, WPARAM};
 use windows::Win32::System::Com::CoTaskMemFree;
-use windows::Win32::System::Environment::GetEnvironmentVariableW;
 use windows::Win32::System::LibraryLoader::{GetModuleFileNameW, GetModuleHandleW, GetProcAddress};
 use windows::Win32::System::Threading::{GetCurrentThreadId, OpenMutexW, SYNCHRONIZATION_SYNCHRONIZE};
 use windows::Win32::System::Variant::{VariantClear, VARIANT, VT_I4, VT_UNKNOWN};
@@ -141,17 +140,7 @@ fn set_selection_end(ec: u32, pic: &ITfContext, range: &ITfRange) {
 }
 
 fn debug_log_release(hr: HRESULT, hrs: HRESULT) {
-    if unsafe { GetEnvironmentVariableW(w!("BGTV_DEBUG"), None) } == 0 {
-        return;
-    }
-    let mut tp = [0u16; 260];
-    let n = unsafe { windows::Win32::Storage::FileSystem::GetTempPathW(Some(&mut tp)) } as usize;
-    let mut path = String::from_utf16_lossy(&tp[..n.min(tp.len())]);
-    path.push_str("bgtv_tip_debug.txt");
-    if let Ok(mut f) = std::fs::OpenOptions::new().append(true).create(true).open(path) {
-        use std::io::Write;
-        let _ = write!(f, "release_token hr=0x{:08X} hrs=0x{:08X}\r\n", hr.0 as u32, hrs.0 as u32);
-    }
+    dlog!("release_token hr=0x{:08X} hrs=0x{:08X}", hr.0 as u32, hrs.0 as u32);
 }
 
 // ---- mouse: commit the open word before the app moves the caret --------------------------------
@@ -369,6 +358,7 @@ impl TextService_Impl {
                 }
             }
         }
+        dlog!("activate tid={} app={}", tid, app.exe_name);
         *self.app.borrow_mut() = app;
 
         unsafe {
@@ -695,6 +685,16 @@ impl TextService_Impl {
         if self.options_dirty.get() {
             self.apply_effective_options();
         }
+        dlog!(
+            "set_focus ctx={} sensitive={} snap={} broker={} excluded={} vn={} active={}",
+            ctx.is_some(),
+            self.sensitive.get(),
+            self.has_snap(),
+            self.broker_running_bit.get(),
+            self.excluded.get(),
+            self.vn_enabled.get(),
+            self.active()
+        );
     }
 
     // ---- keys ----
@@ -781,7 +781,9 @@ impl TextService_Impl {
             self.engine.borrow_mut().end_english_context();
             self.commit_echo.set(false);
         }
-        self.decide(&ki)
+        let d = self.decide(&ki);
+        dlog!("test_key_down cls={:?} active={} comp={} eat={}", ki.cls, self.active(), self.has_comp(), d);
+        d
     }
 
     fn on_key_down(&self, pic: Option<&ITfContext>, vk: usize, lp: isize) -> bool {
@@ -795,6 +797,7 @@ impl TextService_Impl {
         }
         let k = keys::classify(vk, lp);
         if !self.decide(&k) {
+            dlog!("key_down cls={:?} not eaten", k.cls);
             return false;
         }
         let active = self.active();
@@ -819,6 +822,7 @@ impl TextService_Impl {
             let mut e = self.engine.borrow_mut();
             e.prepare(&ev, &view)
         };
+        dlog!("key_down cls={:?} disp={:?} edit={:?}", k.cls, plan.disposition, plan.edit);
         if k.cls == KeyClass::Enter || k.cls == KeyClass::Tab {
             if plan.disposition == Disposition::Consume {
                 let _ = self.run_plan(pic, plan, true);
@@ -924,7 +928,7 @@ impl TextService_Impl {
         if let Some(pic) = pic {
             let t = u32_to_u16(&[ch]);
             self.in_own_session.set(true);
-            let _ = edit_session::request(pic, self.client_id.get(), TF_ES_SYNC | TF_ES_READWRITE, E_FAIL, |ec| {
+            let (hr, hrs) = edit_session::request(pic, self.client_id.get(), TF_ES_SYNC | TF_ES_READWRITE, E_FAIL, |ec| {
                 let Ok(ins) = pic.cast::<ITfInsertAtSelection>() else { return E_NOINTERFACE };
                 match unsafe { ins.InsertTextAtSelection(ec, INSERT_TEXT_AT_SELECTION_FLAGS(0), &t) } {
                     Ok(r) => {
@@ -935,6 +939,7 @@ impl TextService_Impl {
                 }
             });
             self.in_own_session.set(false);
+            dlog!("insert_char hr=0x{:08X} hrs=0x{:08X}", hr.0 as u32, hrs.0 as u32);
         }
         self.bump_revision();
     }
@@ -1047,6 +1052,7 @@ impl TextService_Impl {
             None => (E_INVALIDARG, E_FAIL),
         };
         let ok = hr.is_ok() && hrs.is_ok();
+        dlog!("run_plan edit={:?} hr=0x{:08X} hrs=0x{:08X}", plan.edit, hr.0 as u32, hrs.0 as u32);
         if ok {
             self.bump_revision();
         }
@@ -1107,6 +1113,7 @@ impl TextService_Impl {
     fn on_composition_terminated(&self, comp: Option<&ITfComposition>) {
         let ours = self.composition.borrow().as_ref().map(|c| c.as_raw());
         let theirs = comp.map(|c| c.as_raw());
+        dlog!("composition_terminated ours={} match={}", ours.is_some(), theirs.is_none() || theirs == ours);
         if theirs.is_none() || theirs == ours {
             self.release_comp();
             let ev = InputEvent { kind: EventKind::CompositionLost, context: self.stamp(), ..Default::default() };
@@ -1132,6 +1139,7 @@ impl TextService_Impl {
         if !sel_changed && !text_changed {
             return;
         }
+        dlog!("end_edit (external) sel={} text={} comp={}", sel_changed, text_changed, self.has_comp());
         if let Some(c) = self.comp() {
             // Still consistent if the caret sits at the end of our composition (e.g. app re-layout).
             let range = unsafe { c.GetRange() }.ok();

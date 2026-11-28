@@ -1,7 +1,7 @@
 # Release packaging: build x64 + x86, run tests, stage verified artifacts, compile Inno Setup,
 # write SHA256SUMS. Fails on any build/test/bitness error. Usage: pwsh scripts\package.ps1 [-Tip rust|cpp]
-# -Tip rust (default): the TSF TIP + registration helper come from the Rust workspace (rust\).
-param([ValidateSet('rust','cpp')] [string]$Tip = 'rust')
+# -Tip cpp (default): C++ TSF TIP. -Tip rust: TIP from the Rust workspace (rust\) - broken in cmd.exe, do not ship.
+param([ValidateSet('rust','cpp')] [string]$Tip = 'cpp')
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 if ($Tip -eq 'rust') {
@@ -59,13 +59,14 @@ if (-not ($bytes.Length -ge 3 -and $bytes[0] -eq 0xEF -and $bytes[1] -eq 0xBB -a
 $iscc = @("$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe", "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
 if (-not $iscc) { throw 'Inno Setup 6 (ISCC.exe) not found' }
 $build = Get-Date -Format "yyMMddHHmm"
+$setupBase = "$($info['APPINFO_SETUP_BASENAME'])-" + $(if ($Tip -eq 'cpp') { 'CPP' } else { 'Rust' })
 $defs = @("/DBuild=$build", "/DAppName=$($info['APPINFO_PRODUCT_NAME'])", "/DBrandName=$($info['APPINFO_BRAND_NAME'])",
           "/DPublisher=$($info['APPINFO_TECH_PROVIDER'])", "/DAppVer=$($info['APPINFO_VERSION'])", "/DDescription=$($info['APPINFO_DESCRIPTION'])",
-          "/DCopyright=$($info['APPINFO_COPYRIGHT_FULL'])", "/DExeName=$exe", "/DWebsite=$($info['APPINFO_WEBSITE_URL'])", "/DSetupBase=$($info['APPINFO_SETUP_BASENAME'])")
+          "/DCopyright=$($info['APPINFO_COPYRIGHT_FULL'])", "/DExeName=$exe", "/DWebsite=$($info['APPINFO_WEBSITE_URL'])", "/DSetupBase=$setupBase")
 & $iscc /Q @defs $iss
 if ($LASTEXITCODE) { throw "ISCC failed ($LASTEXITCODE)" }
 $dist = Join-Path $root 'dist'
-$files = @(Get-ChildItem $dist -Filter "$($info['APPINFO_SETUP_BASENAME'])-*.exe") + @(Get-ChildItem $stage -Recurse -File -Include *.exe, *.dll)
+$files = @(Get-ChildItem $dist -Filter "$setupBase-*.exe") + @(Get-ChildItem $stage -Recurse -File -Include *.exe, *.dll)
 $lines = foreach ($f in $files) { "{0}  {1}" -f (Get-FileHash $f.FullName -Algorithm SHA256).Hash.ToLower(), $f.FullName.Substring($root.Length + 1) }
 Set-Content -Path (Join-Path $dist 'SHA256SUMS.txt') -Value $lines -Encoding utf8
 Get-ChildItem $dist | Select-Object Name, Length

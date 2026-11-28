@@ -10,7 +10,7 @@ if (-not $Elevated) {
     return
 }
 $clsid = '{4581DF4B-F78B-4BCB-A4FB-259C615E3E1C}'
-$setup = Join-Path $root 'dist\EnKey-Setup-1.0.0-x64.exe'
+$setup = Join-Path $root 'dist\EnKey-Setup-CPP-1.0.0-x64.exe'
 $db = Join-Path $env:LOCALAPPDATA 'BoGoTiengViet\data\bogotiengviet.db'
 function Write-CycleLog([string]$m) { Add-Content -Path $out -Value $m }
 function State([string]$tag) {
