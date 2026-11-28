@@ -1,0 +1,24 @@
+---
+type: changelog
+tags: [enkey, memory, changelog]
+aliases: [Nhật ký thay đổi]
+updated: 2026-11-29
+---
+# CHANGELOG
+
+Theo Keep a Changelog. Chỉ ghi thay đổi mà người dùng/nhà phát triển thấy được. Nhật ký làm việc chi tiết: [[PROGRESS]].
+
+## Unreleased
+### Thêm
+- Bộ nhớ dự án `memory/` (tương thích Obsidian) và quy tắc trong `CLAUDE.md`.
+- TIP Rust: log chẩn đoán opt-in (`BGTV_DEBUG`).
+- Website: link mã nguồn GitHub (11 ngôn ngữ).
+- Benchmark độ trễ phím lõi Rust.
+
+### Thay đổi
+- `package.ps1` mặc định đóng gói TIP C++; bộ cài đổi tên thành `EnKey-Setup-CPP-1.0.0-x64.exe` / `EnKey-Setup-Rust-1.0.0-x64.exe`.
+
+## 1.0.0 - 2026-11-28
+### Thêm
+- Én Key - Bộ gõ tiếng Việt: TSF x64/x86 (Telex, VNI, Simple Telex, VIQR), gõ tắt SQLite, đọc giọng nói, chụp màn hình, 11 ngôn ngữ giao diện, bộ cài Inno Setup.
+- Bản port Rust của lõi, TSF và helper đăng ký (chưa ship).

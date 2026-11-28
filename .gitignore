@@ -20,3 +20,6 @@ desktop.ini
 
 # Rust
 /rust/target/
+
+# Obsidian vault settings (memory/ can be opened as a vault)
+.obsidian/
