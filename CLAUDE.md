@@ -14,3 +14,8 @@ Key invariants:
 - Never log global raw typing or persist plaintext API keys.
 - Report actual build/test results and untested limitations honestly; fixtures are not passing tests.
 - Implement in phases G0–G8 without stopping at a mock UI or skeleton.
+
+## Project memory (`memory/`)
+Read `memory/` at session start. After every change, update the relevant files:
+PROGRESS (what was done, commit hash), TASKS (open/done), DECISIONS (new choices, also in root DECISIONS.md),
+BUGS (found/fixed), LESSONS (what to do differently), ARCHITECTURE / REQUIREMENTS when they change.
