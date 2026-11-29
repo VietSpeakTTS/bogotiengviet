@@ -11,7 +11,7 @@ Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 ## Đang mở
 - [ ] PropertyGrid: gõ thẳng phím để bắt đầu sửa ô → `192…` thành `992…` (xem [[BUGS#BUG-9]]).
 - [ ] WinForms: nhấn thẳng lên chữ đang soạn (phần còn lại của BUG-8).
-- [ ] Đưa bộ cài lên nơi tải (website / GitHub Release).
+- [ ] Đưa bộ cài lên website (GitHub Release đã có).
 - [ ] Gỡ cài: hẹn xóa DLL TIP cũ đang bị khóa khi khởi động lại (`RestartReplace`), để không sót thư mục trong Program Files.
 - [ ] Nâng cấp im lặng (/VERYSILENT): mở lại `enkey.exe` nếu trước đó đang chạy (hiện bộ gõ tắt tới khi người dùng tự mở app).
 - [ ] E2E bản port Rust của BUG-2/5/6/8/9 (`dev_register.ps1 -Source rust`, rồi `--select`, WinForms `--select`, `--grid`).
@@ -28,6 +28,7 @@ Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 - [ ] Chủ dự án quyết định repo GitHub public hay private (hiện đang public).
 
 ## Xong
+- [x] 2026-11-30 GitHub Release `v1.0.0` kèm `EnKey-Setup-CPP-1.0.0-x64.exe` (SHA-256 `a6b68dbf…`).
 - [x] 2026-11-30 Port bản sửa BUG-2/5/6/8/9 sang TIP Rust (build x64/x86 OK, unit 29/29; chưa E2E).
 - [x] 2026-11-29 Sửa WinForms/PropertyGrid (mRemoteNG) — người dùng xác nhận; đóng gói lại bộ cài; push.
 - [x] 2026-11-29 Đóng gói bộ cài C++ có bản sửa BUG-2/5/6; push.
