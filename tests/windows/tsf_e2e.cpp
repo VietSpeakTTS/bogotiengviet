@@ -254,6 +254,22 @@ static void expect_drag(const char* name, const char* before, const wchar_t* kep
                 wide_to_utf8(mid).c_str(), wide_to_utf8(expect_full).c_str(), wide_to_utf8(got).c_str());
 }
 
+// Type, then a plain click (press + release) at a character position (-1: far right): nothing may move.
+static void expect_click_at(const char* name, const char* before, int idx, const wchar_t* want) {
+    SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+    Sleep(100);
+    type(before);
+    drag_select(idx, idx);
+    const std::wstring after_click = text();
+    key(VK_END);  // the user goes on: anything still composing is committed now
+    Sleep(300);
+    const std::wstring got = text();
+    const bool ok = got == want;
+    ok ? ++g_pass : ++g_fail;
+    std::printf("%s %-26s after_click=\"%s\" want=\"%s\" got=\"%s\"\n", ok ? "PASS" : "FAIL", name,
+                wide_to_utf8(after_click).c_str(), wide_to_utf8(want).c_str(), wide_to_utf8(got).c_str());
+}
+
 static void clear() {
     SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
     Sleep(100);
@@ -374,6 +390,9 @@ int wmain(int argc, wchar_t** argv) {
         const std::wstring dir = argv[3];
         expect("ip address", "192.168.1.10", L"192.168.1.10");
         expect("hostname", "server01.local", L"server01.local");
+        expect_click_at("ip click start", "190.168.1.1", 0, L"190.168.1.1");
+        expect_click_at("ip click middle", "190.168.1.1", 4, L"190.168.1.1");
+        expect_click_at("ip click far right", "190.168.1.1", -1, L"190.168.1.1");
         expect_select_type("select committed, type", "xin chaof ", "tieengs", L"tiếng", (dir + L"\\a").c_str());
         expect_select_type("select composing, type", "25251325", "tieengs", L"tiếng", (dir + L"\\b").c_str());
         expect_drag("drag all after space", "xin chaof ", L"xin chào ", 0, -1, "tieengs", L"tiếng", dir + L"\\m1");

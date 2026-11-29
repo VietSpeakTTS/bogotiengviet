@@ -62,6 +62,7 @@ Tìm nhanh: `grep -n "^## \|Trạng thái" memory/BUGS.md`. Liên quan: [[TASKS]
 - **Nguyên nhân:** bản sửa BUG-5/6 chỉ nhận class `Edit`; TextBox WinForms là `WindowsForms10.EDIT.app…` và `RealGetWindowClassW` **không** trả về `Edit` cho nó.
 - **Khắc phục:** `is_legacy_edit()` — RealGetWindowClass == `Edit` hoặc tên lớp `Edit` / chứa `.EDIT.`.
 - **Kiểm chứng:** form `tests/windows/winforms_textbox.ps1` + `bgtv_tsf_e2e.exe <ps1> --select`: 7/8; Notepad `--select` 8/8. Gõ IP `192.168.1.10`, `server01.local` đúng.
+- **Người dùng báo thêm:** gõ `190.168.1.1` rồi bấm-nhả chuột → `1190.168.1.` (số cuối đang soạn nhảy lên đầu). Với DLL đã sửa (`stage\cpp-winforms`): ca `ip click start/middle/far right` PASS 3/3. Lúc báo, mRemoteNG có thể còn nạp DLL cũ (mở trước khi đăng ký).
 - **Còn lại:** WinForms, đang soạn rồi nhấn **thẳng lên chữ đang soạn**: cú nhấn không qua hook WH_MOUSE của thread (log xác nhận) → chưa chốt được. Cần hook toàn hệ thống — chưa làm.
 
 ## Đã sửa trước 2026-11-29
