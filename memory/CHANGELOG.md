@@ -19,6 +19,7 @@ Theo Keep a Changelog. Chỉ ghi thay đổi mà người dùng/nhà phát tri�
 - Notepad: bôi đen rồi gõ, chữ cũ không còn hiện phía trước chữ đang gõ (TIP C++).
 - Notepad: click hoặc kéo chuột khi đang gõ dở một từ không còn làm mất dấu / nhảy chữ (TIP C++).
 - Các ô nhập WinForms (vd. mRemoteNG): áp dụng cùng bản sửa bôi đen / chuột.
+- mRemoteNG / PropertyGrid: gõ IP không nhấn Space rồi bấm ra ngoài không còn bị nhảy chữ.
 
 ### Thay đổi
 - `package.ps1` mặc định đóng gói TIP C++; bộ cài đổi tên thành `EnKey-Setup-CPP-1.0.0-x64.exe` / `EnKey-Setup-Rust-1.0.0-x64.exe`.

@@ -9,7 +9,6 @@ updated: 2026-11-29
 Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 
 ## Đang mở
-- [ ] Đóng gói lại bộ cài có bản sửa [[BUGS#BUG-8]], [[BUGS#BUG-9]] (WinForms / PropertyGrid).
 - [ ] PropertyGrid: gõ thẳng phím để bắt đầu sửa ô → `192…` thành `992…` (xem [[BUGS#BUG-9]]).
 - [ ] WinForms: nhấn thẳng lên chữ đang soạn (phần còn lại của BUG-8).
 - [ ] Đưa bộ cài lên nơi tải (website / GitHub Release).
@@ -29,6 +28,7 @@ Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 - [ ] Chủ dự án quyết định repo GitHub public hay private (hiện đang public).
 
 ## Xong
+- [x] 2026-11-29 Sửa WinForms/PropertyGrid (mRemoteNG) — người dùng xác nhận; đóng gói lại bộ cài; push.
 - [x] 2026-11-29 Đóng gói bộ cài C++ có bản sửa BUG-2/5/6; push.
 - [x] 2026-11-29 Bộ nhớ dài hạn `memory/` + quy tắc `CLAUDE.md`.
 - [x] 2026-11-28 Đóng gói mặc định C++ + hậu tố tên bộ cài; push GitHub.
