@@ -159,7 +159,7 @@
       "icon": "speech",
       "title": "Suara",
       "summary": "Membacakan kata yang baru diketik setelah Space, membantu memeriksa ejaan lewat pendengaran.",
-      "body": "<ul><li>Hanya membaca kata yang sudah final setelah Space (setelah singkatan, tanda, huruf kapital).</li><li>Memakai suara Windows SAPI yang ada di komputer atau HTTP gateway; kunci API dienkripsi dengan DPAPI.</li><li>Atur kecepatan, volume; uji suara; periksa koneksi. Saat dimatikan, tidak ada yang dikirim.</li></ul>"
+      "body": "<ul><li>Hanya membaca kata yang sudah final setelah Space (setelah singkatan, tanda, huruf kapital).</li><li>Memakai suara Windows SAPI yang ada di komputer, sepenuhnya offline; tidak ada yang dikirim lewat jaringan.</li><li>Atur kecepatan, volume; uji suara dan hentikan.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -230,7 +230,7 @@
     {
       "slug": "giong-noi",
       "title": "Suara",
-      "body": "<p>Aktifkan <strong>Baca setelah Space</strong> agar Én Key membacakan kata yang baru diketik. Hanya kata yang sudah final setelah Space yang dibacakan.</p><ul><li><strong>Windows SAPI</strong>: memakai suara yang ada di komputer. Perlu menginstal suara Vietnamese di Pengaturan Windows › Waktu &amp; bahasa › Ucapan.</li><li><strong>HTTP gateway</strong>: layanan pembaca melalui https. Kunci API dienkripsi dengan DPAPI per akun Windows, tidak disimpan sebagai teks biasa.</li><li>Atur kecepatan, volume, uji suara, dan periksa koneksi di <strong>Pengaturan › Suara</strong>.</li></ul>"
+      "body": "<p>Aktifkan <strong>Baca setelah Space</strong> agar Én Key membacakan kata yang baru diketik. Hanya kata yang sudah final setelah Space yang dibacakan.</p><ul><li><strong>Windows SAPI</strong>: memakai suara yang ada di komputer dan membaca sepenuhnya offline. Perlu menginstal suara Vietnamese di Pengaturan Windows › Waktu &amp; bahasa › Ucapan.</li><li>Tidak ada kata yang dikirim lewat jaringan; semuanya diproses langsung di komputer Anda.</li><li>Atur kecepatan, volume, uji suara, dan hentikan di <strong>Pengaturan › Suara</strong>.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -260,7 +260,7 @@
     {
       "slug": "rieng-tu",
       "title": "Privasi dan keamanan",
-      "body": "<ul><li>Én Key tidak merekam tombol yang Anda ketik dan tidak menyimpan log isi ketikan.</li><li>Inti pengetikan bekerja offline; tidak mengirim teks, clipboard, atau tangkapan layar.</li><li>Hanya jika Anda mengaktifkan HTTP gateway untuk suara, kata yang sudah final dikirim ke alamat yang Anda atur.</li><li>Kunci API dienkripsi dengan DPAPI; otomatis mati di kolom kata sandi.</li></ul>"
+      "body": "<ul><li>Én Key tidak merekam tombol yang Anda ketik dan tidak menyimpan log isi ketikan.</li><li>Én Key tidak mengirim apa pun lewat jaringan: tidak ada teks, clipboard, atau tangkapan layar.</li><li>Suara memakai suara Windows SAPI bawaan dan berjalan offline di komputer.</li><li>Otomatis mati di kolom kata sandi.</li></ul>"
     }
   ],
   "install": [
@@ -318,7 +318,7 @@
     },
     {
       "q": "Apakah Én Key mengumpulkan data ketikan saya?",
-      "a": "Tidak. Én Key tidak merekam tombol yang diketik, inti pengetikan berjalan offline, dan tidak mengirim teks, clipboard, atau tangkapan layar. Hanya jika Anda sendiri mengaktifkan HTTP gateway untuk suara, kata yang sudah final dikirim ke alamat yang Anda atur."
+      "a": "Tidak. Én Key tidak merekam tombol yang diketik dan tidak mengirim apa pun lewat jaringan: tidak ada teks, clipboard, atau tangkapan layar. Suara juga memakai suara Windows SAPI bawaan di komputer dan berjalan sepenuhnya offline."
     },
     {
       "q": "Bagaimana memindahkan kamus singkatan ke komputer lain?",

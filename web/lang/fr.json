@@ -159,7 +159,7 @@
       "icon": "speech",
       "title": "Voix",
       "summary": "Lit à voix haute le mot tapé après Space, pour vérifier l'orthographe à l'oreille.",
-      "body": "<ul><li>Seul le mot validé après Space est lu (après raccourcis, accents, majuscules).</li><li>Utilise les voix Windows SAPI installées ou une passerelle HTTP ; la clé API est chiffrée avec DPAPI.</li><li>Réglez la vitesse et le volume ; test de lecture ; test de connexion. Désactivée, rien n'est envoyé.</li></ul>"
+      "body": "<ul><li>Seul le mot validé après Space est lu (après raccourcis, accents, majuscules).</li><li>Utilise les voix Windows SAPI intégrées au PC, entièrement hors ligne ; rien n'est envoyé sur le réseau.</li><li>Réglez la vitesse et le volume ; test de lecture et arrêt.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -230,7 +230,7 @@
     {
       "slug": "giong-noi",
       "title": "Voix",
-      "body": "<p>Activez <strong>Lire après Space</strong> pour qu'Én Key lise à voix haute le mot tapé. Seul le mot validé après Space est lu.</p><ul><li><strong>Windows SAPI</strong> : utilise les voix installées. Installez une voix vietnamienne dans Paramètres Windows › Heure et langue › Voix.</li><li><strong>Passerelle HTTP</strong> : service de synthèse via https. La clé API est chiffrée avec DPAPI pour votre compte Windows, jamais stockée en clair.</li><li>Réglez la vitesse, le volume, testez la lecture et la connexion dans <strong>Paramètres › Voix</strong>.</li></ul>"
+      "body": "<p>Activez <strong>Lire après Space</strong> pour qu'Én Key lise à voix haute le mot tapé. Seul le mot validé après Space est lu.</p><ul><li><strong>Windows SAPI</strong> : utilise les voix installées et lit entièrement hors ligne. Installez une voix vietnamienne dans Paramètres Windows › Heure et langue › Voix.</li><li>Aucun mot n'est envoyé sur le réseau ; tout est traité sur votre PC.</li><li>Réglez la vitesse, le volume, testez et arrêtez la lecture dans <strong>Paramètres › Voix</strong>.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -260,7 +260,7 @@
     {
       "slug": "rieng-tu",
       "title": "Confidentialité et sécurité",
-      "body": "<ul><li>Én Key n'enregistre pas vos frappes et ne conserve aucun journal de ce que vous tapez.</li><li>Le moteur de saisie fonctionne hors ligne ; il n'envoie ni texte, ni Presse-papiers, ni capture.</li><li>Uniquement si vous activez la passerelle HTTP pour la voix, les mots validés sont envoyés à l'adresse que vous avez configurée.</li><li>La clé API est chiffrée avec DPAPI ; désactivation automatique dans les champs de mot de passe.</li></ul>"
+      "body": "<ul><li>Én Key n'enregistre pas vos frappes et ne conserve aucun journal de ce que vous tapez.</li><li>Én Key n'envoie rien sur le réseau : ni texte, ni Presse-papiers, ni capture.</li><li>La voix utilise les voix Windows SAPI intégrées et fonctionne hors ligne sur votre PC.</li><li>Désactivation automatique dans les champs de mot de passe.</li></ul>"
     }
   ],
   "install": [
@@ -318,7 +318,7 @@
     },
     {
       "q": "Én Key collecte-t-il ce que je tape ?",
-      "a": "Non. Én Key n'enregistre pas vos frappes, le moteur fonctionne hors ligne et n'envoie ni texte, ni Presse-papiers, ni capture. Uniquement si vous activez vous-même la passerelle HTTP pour la voix, les mots validés sont envoyés à l'adresse que vous avez configurée."
+      "a": "Non. Én Key n'enregistre pas vos frappes et n'envoie rien sur le réseau : ni texte, ni Presse-papiers, ni capture. La voix utilise elle aussi les voix Windows SAPI intégrées au PC et fonctionne entièrement hors ligne."
     },
     {
       "q": "Comment transférer mon dictionnaire de raccourcis sur un autre PC ?",

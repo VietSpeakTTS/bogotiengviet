@@ -33,7 +33,7 @@ Thanh gợi ý hiện công thức ngay trên con trỏ (ví dụ `ơ = o + w`, 
 Trang **Ứng dụng** hoặc **Ctrl + Alt + U** khi đang ở ứng dụng đó: loại trừ hoàn toàn, bật/tắt tiếng Việt, kiểu gõ, gợi ý, gõ tắt, giọng nói riêng.
 
 ## Giọng nói (đọc từ sau phím Space)
-Cài đặt › Giọng nói: Windows SAPI (cần giọng vi-VN trên máy) hoặc HTTP gateway v1 (https). Khóa API được mã hóa bằng DPAPI theo tài khoản. Chỉ đọc chữ đã chốt sau Space; tắt là không gửi gì.
+Cài đặt › Giọng nói: chỉ dùng giọng Windows SAPI có sẵn trên máy (cần giọng vi-VN), chạy offline, không gửi gì qua mạng. Chỉ đọc chữ đã chốt sau Space.
 
 ## Ô nhập khó tương thích
 Menu khay › **Soạn nổi**: gõ trong cửa sổ riêng, bấm **Sao chép Unicode** rồi dán vào ứng dụng đích.

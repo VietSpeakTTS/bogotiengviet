@@ -159,7 +159,7 @@
       "icon": "speech",
       "title": "Speech",
       "summary": "Reads each word aloud after you press Space, so you can check spelling by ear.",
-      "body": "<ul><li>Only reads text confirmed with Space (after shortcuts, tone marks and capitalisation).</li><li>Uses the Windows SAPI voices on your PC or an HTTP gateway; the API key is encrypted with DPAPI.</li><li>Adjust speed and volume; test playback; check the connection. When it's off, nothing is sent.</li></ul>"
+      "body": "<ul><li>Only reads text confirmed with Space (after shortcuts, tone marks and capitalisation).</li><li>Uses the Windows SAPI voices built into your PC, fully offline; nothing is sent over the network.</li><li>Adjust speed and volume; test playback and stop it.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -230,7 +230,7 @@
     {
       "slug": "giong-noi",
       "title": "Speech",
-      "body": "<p>Turn on <strong>Read after Space</strong> to have Én Key read each word aloud. Only text confirmed with Space is read.</p><ul><li><strong>Windows SAPI</strong>: uses voices installed on your PC. Install a Vietnamese voice in Windows Settings › Time &amp; Language › Speech.</li><li><strong>HTTP gateway</strong>: a text-to-speech service over https. The API key is encrypted with DPAPI for your Windows account and never stored as plain text.</li><li>Adjust speed and volume, test playback and check the connection in <strong>Settings › Speech</strong>.</li></ul>"
+      "body": "<p>Turn on <strong>Read after Space</strong> to have Én Key read each word aloud. Only text confirmed with Space is read.</p><ul><li><strong>Windows SAPI</strong>: uses voices installed on your PC and reads fully offline. Install a Vietnamese voice in Windows Settings › Time &amp; Language › Speech.</li><li>No words are sent over the network; everything is processed on your PC.</li><li>Adjust speed and volume, test playback and stop it in <strong>Settings › Speech</strong>.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -260,7 +260,7 @@
     {
       "slug": "rieng-tu",
       "title": "Privacy and security",
-      "body": "<ul><li>Én Key never records your keystrokes and keeps no log of what you type.</li><li>The typing engine works offline; it sends no text, clipboard data or screenshots.</li><li>Only if you turn on the HTTP gateway for speech are confirmed words sent, and only to the address you set.</li><li>The API key is encrypted with DPAPI; the keyboard turns off in password fields.</li></ul>"
+      "body": "<ul><li>Én Key never records your keystrokes and keeps no log of what you type.</li><li>Én Key sends nothing over the network: no text, clipboard data or screenshots.</li><li>Speech uses the built-in Windows SAPI voices and runs offline on your PC.</li><li>The keyboard turns off in password fields.</li></ul>"
     }
   ],
   "install": [
@@ -318,7 +318,7 @@
     },
     {
       "q": "Does Én Key collect what I type?",
-      "a": "No. Én Key never records keystrokes, the typing engine runs offline, and it sends no text, clipboard data or screenshots. Only if you turn on the HTTP gateway for speech are confirmed words sent, and only to the address you set."
+      "a": "No. Én Key never records keystrokes and sends nothing over the network: no text, clipboard data or screenshots. Speech also uses the Windows SAPI voices built into your PC and runs fully offline."
     },
     {
       "q": "How do I move my shortcut dictionary to another PC?",

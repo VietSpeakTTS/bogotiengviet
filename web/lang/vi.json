@@ -159,7 +159,7 @@
       "icon": "speech",
       "title": "Giọng nói",
       "summary": "Đọc to từ vừa gõ sau phím Space, giúp kiểm tra chính tả bằng tai.",
-      "body": "<ul><li>Chỉ đọc chữ đã chốt sau Space (sau gõ tắt, dấu, chữ hoa).</li><li>Dùng giọng Windows SAPI có sẵn trên máy hoặc HTTP gateway; khóa API được mã hóa bằng DPAPI.</li><li>Chỉnh tốc độ, âm lượng; đọc thử; kiểm tra kết nối. Tắt là không gửi gì.</li></ul>"
+      "body": "<ul><li>Chỉ đọc chữ đã chốt sau Space (sau gõ tắt, dấu, chữ hoa).</li><li>Dùng giọng Windows SAPI có sẵn trên máy, chạy hoàn toàn offline; không gửi gì qua mạng.</li><li>Chỉnh tốc độ, âm lượng; đọc thử và dừng.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -230,7 +230,7 @@
     {
       "slug": "giong-noi",
       "title": "Giọng nói",
-      "body": "<p>Bật <strong>Đọc sau phím Space</strong> để Én Key đọc to từ vừa gõ. Chỉ chữ đã chốt sau Space mới được đọc.</p><ul><li><strong>Windows SAPI</strong>: dùng giọng có sẵn trên máy. Cần cài giọng Vietnamese trong Windows Settings › Time &amp; Language › Speech.</li><li><strong>HTTP gateway</strong>: dịch vụ đọc qua https. Khóa API được mã hóa bằng DPAPI theo tài khoản Windows, không lưu dạng văn bản thường.</li><li>Chỉnh tốc độ, âm lượng, đọc thử và kiểm tra kết nối trong <strong>Cài đặt › Giọng nói</strong>.</li></ul>"
+      "body": "<p>Bật <strong>Đọc sau phím Space</strong> để Én Key đọc to từ vừa gõ. Chỉ chữ đã chốt sau Space mới được đọc.</p><ul><li><strong>Windows SAPI</strong>: dùng giọng có sẵn trên máy, đọc hoàn toàn offline. Cần cài giọng Vietnamese trong Windows Settings › Time &amp; Language › Speech.</li><li>Không gửi chữ nào qua mạng; mọi thứ được xử lý ngay trên máy bạn.</li><li>Chỉnh tốc độ, âm lượng, đọc thử và dừng trong <strong>Cài đặt › Giọng nói</strong>.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -260,7 +260,7 @@
     {
       "slug": "rieng-tu",
       "title": "Riêng tư và bảo mật",
-      "body": "<ul><li>Én Key không ghi lại phím bạn gõ và không lưu nhật ký nội dung gõ.</li><li>Lõi gõ hoạt động offline; không gửi văn bản, clipboard hay ảnh chụp.</li><li>Chỉ khi bạn bật HTTP gateway cho giọng nói, từ đã chốt mới được gửi tới địa chỉ bạn cấu hình.</li><li>Khóa API được mã hóa bằng DPAPI; tự tắt trong ô mật khẩu.</li></ul>"
+      "body": "<ul><li>Én Key không ghi lại phím bạn gõ và không lưu nhật ký nội dung gõ.</li><li>Én Key không gửi gì qua mạng: không văn bản, clipboard hay ảnh chụp.</li><li>Giọng nói dùng giọng Windows SAPI có sẵn, chạy offline trên máy.</li><li>Tự tắt trong ô mật khẩu.</li></ul>"
     }
   ],
   "install": [
@@ -318,7 +318,7 @@
     },
     {
       "q": "Én Key có thu thập dữ liệu tôi gõ không?",
-      "a": "Không. Én Key không ghi lại phím gõ, lõi gõ chạy offline và không gửi văn bản, clipboard hay ảnh chụp. Chỉ khi bạn tự bật HTTP gateway cho giọng nói thì từ đã chốt mới được gửi tới địa chỉ bạn cấu hình."
+      "a": "Không. Én Key không ghi lại phím gõ và không gửi gì qua mạng: không văn bản, clipboard hay ảnh chụp. Giọng nói cũng dùng giọng Windows SAPI có sẵn trên máy, chạy hoàn toàn offline."
     },
     {
       "q": "Làm sao chuyển từ điển gõ tắt sang máy khác?",

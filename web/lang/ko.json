@@ -159,7 +159,7 @@
       "icon": "speech",
       "title": "음성",
       "summary": "Space를 누르면 방금 입력한 단어를 소리 내어 읽어 귀로 철자를 확인할 수 있습니다.",
-      "body": "<ul><li>Space로 확정된 단어만 읽습니다(단축어, 부호, 대문자 처리 후).</li><li>PC에 설치된 Windows SAPI 음성 또는 HTTP gateway 사용. API 키는 DPAPI로 암호화됩니다.</li><li>속도와 음량 조절, 음성 테스트, 연결 테스트. 끄면 아무것도 전송하지 않습니다.</li></ul>"
+      "body": "<ul><li>Space로 확정된 단어만 읽습니다(단축어, 부호, 대문자 처리 후).</li><li>PC에 내장된 Windows SAPI 음성을 사용하며 완전히 오프라인으로 동작합니다. 네트워크로 아무것도 전송하지 않습니다.</li><li>속도와 음량 조절, 음성 테스트 및 정지.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -230,7 +230,7 @@
     {
       "slug": "giong-noi",
       "title": "음성",
-      "body": "<p><strong>Space 후 읽기</strong>를 켜면 Én Key가 방금 입력한 단어를 소리 내어 읽습니다. Space로 확정된 단어만 읽습니다.</p><ul><li><strong>Windows SAPI</strong>: PC에 설치된 음성을 사용합니다. Windows 설정 › 시간 및 언어 › 음성에서 Vietnamese 음성을 설치해야 합니다.</li><li><strong>HTTP gateway</strong>: https를 통한 음성 서비스. API 키는 Windows 계정 기준 DPAPI로 암호화되며 일반 텍스트로 저장되지 않습니다.</li><li><strong>설정 › 음성</strong>에서 속도, 음량, 음성 테스트, 연결 테스트를 할 수 있습니다.</li></ul>"
+      "body": "<p><strong>Space 후 읽기</strong>를 켜면 Én Key가 방금 입력한 단어를 소리 내어 읽습니다. Space로 확정된 단어만 읽습니다.</p><ul><li><strong>Windows SAPI</strong>: PC에 설치된 음성을 사용하며 완전히 오프라인으로 읽습니다. Windows 설정 › 시간 및 언어 › 음성에서 Vietnamese 음성을 설치해야 합니다.</li><li>단어는 네트워크로 전송되지 않으며 모든 처리는 PC에서 이루어집니다.</li><li><strong>설정 › 음성</strong>에서 속도, 음량, 음성 테스트 및 정지를 할 수 있습니다.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -260,7 +260,7 @@
     {
       "slug": "rieng-tu",
       "title": "개인정보 보호와 보안",
-      "body": "<ul><li>Én Key는 입력한 키를 기록하지 않으며 입력 내용 로그도 남기지 않습니다.</li><li>입력 엔진은 오프라인으로 동작하며 텍스트, 클립보드, 스크린샷을 전송하지 않습니다.</li><li>음성용 HTTP gateway를 직접 켠 경우에만 확정된 단어가 설정한 주소로 전송됩니다.</li><li>API 키는 DPAPI로 암호화되며, 비밀번호 입력란에서는 자동으로 꺼집니다.</li></ul>"
+      "body": "<ul><li>Én Key는 입력한 키를 기록하지 않으며 입력 내용 로그도 남기지 않습니다.</li><li>Én Key는 네트워크로 아무것도 전송하지 않습니다. 텍스트, 클립보드, 스크린샷도 마찬가지입니다.</li><li>음성은 내장된 Windows SAPI 음성을 사용하며 PC에서 오프라인으로 동작합니다.</li><li>비밀번호 입력란에서는 자동으로 꺼집니다.</li></ul>"
     }
   ],
   "install": [
@@ -318,7 +318,7 @@
     },
     {
       "q": "Én Key가 제 입력 데이터를 수집하나요?",
-      "a": "아니요. Én Key는 키 입력을 기록하지 않으며, 입력 엔진은 오프라인으로 동작하고 텍스트, 클립보드, 스크린샷을 전송하지 않습니다. 음성용 HTTP gateway를 직접 켠 경우에만 확정된 단어가 설정한 주소로 전송됩니다."
+      "a": "아니요. Én Key는 키 입력을 기록하지 않으며 네트워크로 아무것도 전송하지 않습니다. 텍스트, 클립보드, 스크린샷도 마찬가지입니다. 음성도 PC에 내장된 Windows SAPI 음성을 사용하며 완전히 오프라인으로 동작합니다."
     },
     {
       "q": "단축어 사전을 다른 PC로 옮기려면?",

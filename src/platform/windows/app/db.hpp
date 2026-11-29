@@ -32,13 +32,9 @@ struct ProfileRow {
 
 struct SpeechProviderRow {
     std::string id = "default";
-    std::string kind = "sapi";  // sapi | http_gateway_v1
-    std::wstring endpoint;
-    std::wstring voice_id;
+    std::wstring voice_id;  // Windows SAPI voice token id (offline voices only)
     double speed = 1.0;
     int volume = 100;
-    std::wstring credential_ref;  // file name of DPAPI blob, never the key itself
-    bool allow_local_http = false;
 };
 
 struct LessonStat {

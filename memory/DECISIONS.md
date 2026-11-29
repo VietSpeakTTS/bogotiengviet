@@ -2,7 +2,7 @@
 type: decisions
 tags: [enkey, memory, decisions]
 aliases: [Quyết định, ADR]
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 # DECISIONS
 
@@ -32,5 +32,6 @@ Không đổi mặc định về Rust trước khi sửa + kiểm lại lỗi cm
 ## D-USR-15
 2026-11-28 · TIP Rust có log chẩn đoán opt-in (`BGTV_DEBUG` hoặc `%TEMP%\bgtv_tip_debug.on` → `%TEMP%\bgtv_tip_debug.txt`); chỉ log luồng điều khiển/HRESULT/panic, không log ký tự gõ. Commit `20d652d`.
 
-## D-MEM-1
-2026-11-29 · Bộ nhớ dài hạn trong `memory/`: Markdown + Git, tương thích Obsidian (frontmatter YAML, `[[wikilink]]`, mỗi mục là một heading có ID để link `[[FILE#ID]]` và grep). Quy tắc trong `CLAUDE.md`. Đọc có chọn lọc, không đọc hết.
+
+## D-USR-16
+2026-11-30 · **Gỡ đọc giọng nói qua mạng** (HTTP gateway v1 + khóa API DPAPI + nút Kiểm tra kết nối). Chỉ dùng giọng Windows SAPI có sẵn, offline. Lý do: giảm hành vi dễ bị phần mềm diệt virus nghi ngờ (chữ gõ → mạng) và đơn giản hóa quyền riêng tư. `enkey.exe` không còn link WinHTTP/Crypt32/Winsock. App xóa file khóa cũ `secrets\speech-default.bin` khi khởi động; cột `endpoint`/`credential_ref` trong DB giữ nguyên (ghi rỗng) để không cần migration. Thay D-APP-4 (`docs/DECISIONS.md`).

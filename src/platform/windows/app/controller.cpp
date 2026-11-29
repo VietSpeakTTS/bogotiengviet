@@ -78,7 +78,7 @@ bool Controller::init(HINSTANCE hinst, HWND broker_hwnd) {
     broker = broker_hwnd;
     app_icon = static_cast<HICON>(LoadImageW(inst, MAKEINTRESOURCEW(IDI_APP), IMAGE_ICON, 0, 0, LR_DEFAULTSIZE | LR_SHARED));
     CreateDirectoryW(user_data_dir().c_str(), nullptr);
-    for (const wchar_t* sub : {L"data", L"backups", L"logs", L"runtime", L"secrets"}) CreateDirectoryW(user_data_dir(sub).c_str(), nullptr);
+    for (const wchar_t* sub : {L"data", L"backups", L"logs", L"runtime"}) CreateDirectoryW(user_data_dir(sub).c_str(), nullptr);
     st.db_path = user_data_dir(L"data") + L"\\bogotiengviet.db";
     db.start(broker);
     db.run_sync([this](Database& d) {
@@ -107,15 +107,13 @@ bool Controller::init(HINSTANCE hinst, HWND broker_hwnd) {
             if (on_changed) on_changed();
         });
     });
-    std::wstring key;
-    load_secret(st.speech.credential_ref, key);
-    speech.configure({st.speech.kind, st.speech.endpoint, st.speech.voice_id, st.speech.speed, st.speech.volume, st.speech.allow_local_http}, key);
-    SecureZeroMemory(key.data(), key.size() * sizeof(wchar_t));
-    st.speech_state = SpeechState::Ready;
-    st.speech_status = st.speech.kind == "sapi" ? (list_vietnamese_sapi_voices().empty() ? TR(L"SAPI: chưa có giọng tiếng Việt") : TR(L"SAPI: sẵn sàng"))
-                                               : (st.speech.endpoint.empty() ? TR(L"Chưa cấu hình") : TR(L"Gateway đã cấu hình"));
-    if (st.speech.kind == "sapi" && list_vietnamese_sapi_voices().empty()) st.speech_state = SpeechState::NotConfigured;
-    if (st.speech.kind != "sapi" && st.speech.endpoint.empty()) st.speech_state = SpeechState::NotConfigured;
+    // Online speech (HTTP gateway + API key) was removed: drop a key file an older version may have left.
+    DeleteFileW((user_data_dir(L"secrets") + L"\\speech-default.bin").c_str());
+    RemoveDirectoryW(user_data_dir(L"secrets").c_str());  // only if empty
+    speech.configure({st.speech.voice_id, st.speech.speed, st.speech.volume});
+    const bool has_voice = !list_vietnamese_sapi_voices().empty();
+    st.speech_state = has_voice ? SpeechState::Ready : SpeechState::NotConfigured;
+    st.speech_status = has_voice ? TR(L"SAPI: sẵn sàng") : TR(L"SAPI: chưa có giọng tiếng Việt");
     refresh_tip_status();
     tray_add();
     RegisterHotKey(broker, 1, MOD_CONTROL | MOD_ALT | MOD_NOREPEAT, 'U');
@@ -249,29 +247,13 @@ void Controller::delete_profile(const std::string& id) {
     });
 }
 
-void Controller::save_speech(const SpeechProviderRow& row, const std::wstring* new_key, std::function<void(DbResult)> done) {
+void Controller::save_speech(const SpeechProviderRow& row, std::function<void(DbResult)> done) {
     SpeechProviderRow r = row;
-    if (new_key) {
-        if (new_key->empty()) {
-            delete_secret(r.credential_ref);
-            r.credential_ref.clear();
-        } else {
-            r.credential_ref = L"speech-default.bin";
-            if (!save_secret(r.credential_ref, *new_key)) {
-                if (done) done({DbError::Io, TR(L"Không lưu được khóa bằng DPAPI.")});
-                return;
-            }
-        }
-    }
     st.speech = r;
-    std::wstring key;
-    load_secret(r.credential_ref, key);
-    speech.configure({r.kind, r.endpoint, r.voice_id, r.speed, r.volume, r.allow_local_http}, key);
-    SecureZeroMemory(key.data(), key.size() * sizeof(wchar_t));
-    const bool ok_cfg = r.kind == "sapi" ? !list_vietnamese_sapi_voices().empty() : !r.endpoint.empty();
+    speech.configure({r.voice_id, r.speed, r.volume});
+    const bool ok_cfg = !list_vietnamese_sapi_voices().empty();
     st.speech_state = ok_cfg ? SpeechState::Ready : SpeechState::NotConfigured;
-    st.speech_status = r.kind == "sapi" ? (ok_cfg ? TR(L"SAPI: sẵn sàng") : TR(L"SAPI: chưa có giọng tiếng Việt"))
-                                        : (ok_cfg ? TR(L"Gateway đã cấu hình") : TR(L"Chưa cấu hình"));
+    st.speech_status = ok_cfg ? TR(L"SAPI: sẵn sàng") : TR(L"SAPI: chưa có giọng tiếng Việt");
     db.post([this, r, done](Database& d) {
         auto res = d.save_speech(r);
         db.ui([this, res, done] {

@@ -159,7 +159,7 @@
       "icon": "speech",
       "title": "语音",
       "summary": "按 Space 后朗读刚输入的单词，用耳朵检查拼写。",
-      "body": "<ul><li>只朗读按 Space 确认后的单词（在缩写、声调和大写处理之后）。</li><li>使用本机自带的 Windows SAPI 语音或 HTTP 网关；API 密钥通过 DPAPI 加密。</li><li>可调节语速、音量；试听；测试连接。关闭后不会发送任何内容。</li></ul>"
+      "body": "<ul><li>只朗读按 Space 确认后的单词（在缩写、声调和大写处理之后）。</li><li>使用本机自带的 Windows SAPI 语音，完全离线运行；不会通过网络发送任何内容。</li><li>可调节语速、音量；试听和停止。</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -230,7 +230,7 @@
     {
       "slug": "giong-noi",
       "title": "语音",
-      "body": "<p>开启 <strong>按 Space 后朗读</strong>，Én Key 会朗读刚输入的单词。只有按 Space 确认的单词才会被朗读。</p><ul><li><strong>Windows SAPI</strong>：使用本机已安装的语音。需要在 Windows 设置 › 时间和语言 › 语音 中安装 Vietnamese（越南语）语音。</li><li><strong>HTTP 网关</strong>：通过 https 提供的朗读服务。API 密钥按 Windows 账户使用 DPAPI 加密，不以明文保存。</li><li>在 <strong>设置 › 语音</strong> 中调节语速、音量，试听并测试连接。</li></ul>"
+      "body": "<p>开启 <strong>按 Space 后朗读</strong>，Én Key 会朗读刚输入的单词。只有按 Space 确认的单词才会被朗读。</p><ul><li><strong>Windows SAPI</strong>：使用本机已安装的语音，完全离线朗读。需要在 Windows 设置 › 时间和语言 › 语音 中安装 Vietnamese（越南语）语音。</li><li>不会通过网络发送任何单词；一切都在您的电脑上处理。</li><li>在 <strong>设置 › 语音</strong> 中调节语速、音量，试听和停止。</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -260,7 +260,7 @@
     {
       "slug": "rieng-tu",
       "title": "隐私与安全",
-      "body": "<ul><li>Én Key 不记录您的按键，也不保存输入内容日志。</li><li>输入核心离线运行；不发送文字、剪贴板内容或截图。</li><li>只有当您为语音功能开启 HTTP 网关时，已确认的单词才会发送到您配置的地址。</li><li>API 密钥使用 DPAPI 加密；在密码框中自动关闭。</li></ul>"
+      "body": "<ul><li>Én Key 不记录您的按键，也不保存输入内容日志。</li><li>Én Key 不通过网络发送任何内容：不发送文字、剪贴板内容或截图。</li><li>语音功能使用系统自带的 Windows SAPI 语音，在本机离线运行。</li><li>在密码框中自动关闭。</li></ul>"
     }
   ],
   "install": [
@@ -318,7 +318,7 @@
     },
     {
       "q": "Én Key 会收集我输入的数据吗？",
-      "a": "不会。Én Key 不记录按键，输入核心离线运行，不发送文字、剪贴板内容或截图。只有当您自行为语音功能开启 HTTP 网关时，已确认的单词才会发送到您配置的地址。"
+      "a": "不会。Én Key 不记录按键，也不通过网络发送任何内容：不发送文字、剪贴板内容或截图。语音功能同样使用本机自带的 Windows SAPI 语音，完全离线运行。"
     },
     {
       "q": "如何将缩写词典迁移到另一台电脑？",

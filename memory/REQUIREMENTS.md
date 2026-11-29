@@ -2,7 +2,7 @@
 type: requirements
 tags: [enkey, memory, requirements]
 aliases: [Yêu cầu]
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 # REQUIREMENTS
 
@@ -14,7 +14,7 @@ Nguồn: `SPEC_BOGOTIENGVIET.md`, `CLAUDE_CODE_PROMPT.md`, `tinhnang.txt`. Liên
 - Một adapter sở hữu một context; không chạy song song TSF + hook.
 - Backspace theo grapheme hiển thị; `dowwnload` → `download`; macro mở rộng tại ranh giới từ.
 - TTS chỉ nhận commit Space đã xác nhận sau khi resolve macro.
-- Không log phím gõ thô toàn cục; không lưu API key plaintext (DPAPI).
+- Không log phím gõ thô toàn cục. Giọng nói chỉ dùng Windows SAPI offline — app không gửi gì qua mạng ([[DECISIONS#D-USR-16]]).
 - Báo cáo build/test trung thực; fixture không phải là test đã pass.
 
 ## Yêu cầu người dùng đã chốt

@@ -14,6 +14,7 @@ Trạng thái hiện tại ở trên, nhật ký phiên ở dưới (mới nhấ
 - Test gần nhất (`docs/TEST_REPORT.md`): golden 215/215 (x64, x86); corpus 120/120; SQLite 24/24; speech 19/19; TSF E2E Notepad x64/x86 17/17; cài/nâng cấp/gỡ PASS; core p95 7,9 µs/phím.
 
 ## 2026-11-30
+- Rà mã nguồn tìm điểm dễ bị diệt virus nghi ngờ (chụp màn hình dùng RegisterHotKey + BitBlt chỉ khi người dùng bấm; rủi ro lớn nhất là chưa ký số). Theo yêu cầu: gỡ giọng nói qua mạng, chỉ còn SAPI ([[DECISIONS#D-USR-16]]). ctest 5/5 (speech test viết lại, không còn mock HTTP); `enkey.exe` không còn import WinHTTP/Crypt32/WS2_32. Bỏ 13 chuỗi dịch thừa × 10 ngôn ngữ; sửa USER_GUIDE + website.
 - Phát hành GitHub Release `v1.0.0` (tag trên `10753ed`): https://github.com/VietSpeakTTS/bogotiengviet/releases/tag/v1.0.0 — bộ cài C++ 3.226.776 byte (GitHub báo đúng kích thước). Không có `gh`: dùng REST API + credential git.
 - Port bản sửa BUG-2/5/6/8/9 sang TIP Rust (`rust/bgtv-tsf/src/text_service.rs`: `is_legacy_edit`, `clear_legacy_edit_selection`, `commit_before_mouse` chốt bằng IMM + gửi lại cú nhấn, cài lại hook chuột khi bắt đầu composition). Build x64/x86 sạch, unit 29/29. **Chưa E2E**; bộ cài vẫn dùng C++ ([[DECISIONS#D-USR-14]]).
 

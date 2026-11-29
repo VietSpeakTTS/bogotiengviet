@@ -2,7 +2,7 @@
 type: changelog
 tags: [enkey, memory, changelog]
 aliases: [Nhật ký thay đổi]
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 # CHANGELOG
 
@@ -22,6 +22,7 @@ Theo Keep a Changelog. Chỉ ghi thay đổi mà người dùng/nhà phát tri�
 - mRemoteNG / PropertyGrid: gõ IP không nhấn Space rồi bấm ra ngoài không còn bị nhảy chữ.
 
 ### Thay đổi
+- Giọng nói: bỏ tùy chọn HTTP gateway / khóa API; chỉ dùng giọng Windows (SAPI) offline, app không gửi gì qua mạng.
 - `package.ps1` mặc định đóng gói TIP C++; bộ cài đổi tên thành `EnKey-Setup-CPP-1.0.0-x64.exe` / `EnKey-Setup-Rust-1.0.0-x64.exe`.
 
 ## 1.0.0 - 2026-11-28

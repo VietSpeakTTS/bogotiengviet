@@ -863,19 +863,7 @@ void MainWindow::settings_speech(float x, float y, float w, float& yy) {
           12.5f, false, color::kTextSub)
         .sub = L"wrap";
     y += 50;
-    const bool sapi = sp.kind == "sapi";
-    radio(x, y, w / 2 - 10, TR(L"Windows SAPI (giọng có sẵn trên máy)"), sapi, [this, &c] {
-        auto r = c.st.speech;
-        r.kind = "sapi";
-        c.save_speech(r, nullptr, nullptr);
-    });
-    radio(x + w / 2, y, w / 2, TR(L"HTTP gateway v1 (dịch vụ ngoài)"), !sapi, [this, &c] {
-        auto r = c.st.speech;
-        r.kind = "http_gateway_v1";
-        c.save_speech(r, nullptr, nullptr);
-    });
-    y += 44;
-    if (sapi) {
+    {
         auto voices = list_vietnamese_sapi_voices();
         label(x, y, 120, 32, TR(L"Giọng vi-VN:"), 14);
         HWND cb = native("sp_voice_combo", WC_COMBOBOX, WS_VISIBLE | WS_TABSTOP | CBS_DROPDOWNLIST | WS_VSCROLL, x + 120, y, w - 120, 200);
@@ -889,35 +877,9 @@ void MainWindow::settings_speech(float x, float y, float w, float& yy) {
         EnableWindow(cb, !voices.empty());
         y += 42;
         if (voices.empty()) {
-            add(Kind::Banner, x, y, w, 36, TR(L"Chưa có giọng tiếng Việt phù hợp. Cài giọng “Vietnamese” trong Windows hoặc dùng HTTP gateway."));
+            add(Kind::Banner, x, y, w, 36, TR(L"Chưa có giọng tiếng Việt phù hợp. Cài giọng “Vietnamese” trong Windows."));
             y += 46;
         }
-    } else {
-        label(x, y, 120, 32, L"Endpoint:", 14);
-        HWND e = native("sp_endpoint", L"EDIT", WS_VISIBLE | WS_TABSTOP | ES_AUTOHSCROLL, x + 120, y, w - 120, 32, WS_EX_CLIENTEDGE,
-                        sp.endpoint.c_str());
-        SendMessageW(e, EM_SETCUEBANNER, TRUE, reinterpret_cast<LPARAM>(TR(L"https://…/v1/speech")));
-        y += 42;
-        label(x, y, 120, 32, TR(L"Khóa API:"), 14);
-        HWND k = native("sp_key", L"EDIT", WS_VISIBLE | WS_TABSTOP | ES_AUTOHSCROLL | ES_PASSWORD, x + 120, y, w - 260, 32, WS_EX_CLIENTEDGE);
-        SendMessageW(k, EM_SETCUEBANNER, TRUE,
-                     reinterpret_cast<LPARAM>(sp.credential_ref.empty() ? TR(L"chưa lưu khóa") : TR(L"đã lưu (mã hóa DPAPI) — nhập để thay")));
-        Widget& show = check(x + w - 130, y, 130, TR(L"Hiện"), false, [k] {
-            const bool hidden = SendMessageW(k, EM_GETPASSWORDCHAR, 0, 0) != 0;
-            SendMessageW(k, EM_SETPASSWORDCHAR, hidden ? 0 : L'•', 0);
-            InvalidateRect(k, nullptr, TRUE);
-        });
-        show.checked = SendMessageW(k, EM_GETPASSWORDCHAR, 0, 0) == 0;
-        y += 42;
-        label(x, y, 120, 32, L"Voice ID:", 14);
-        native("sp_voice_id", L"EDIT", WS_VISIBLE | WS_TABSTOP | ES_AUTOHSCROLL, x + 120, y, w - 120, 32, WS_EX_CLIENTEDGE, sp.voice_id.c_str());
-        y += 42;
-        check(x, y, w, TR(L"Cho phép http://localhost (gateway nội bộ hoặc thử nghiệm)"), sp.allow_local_http, [&c] {
-            auto r = c.st.speech;
-            r.allow_local_http = !r.allow_local_http;
-            c.save_speech(r, nullptr, nullptr);
-        });
-        y += 40;
     }
     label(x, y, 120, 32, TR(L"Tốc độ (0,5–2):"), 14);
     native("sp_speed", L"EDIT", WS_VISIBLE | WS_TABSTOP | ES_AUTOHSCROLL, x + 120, y, 80, 32, WS_EX_CLIENTEDGE);
@@ -930,32 +892,22 @@ void MainWindow::settings_speech(float x, float y, float w, float& yy) {
         SetWindowTextW(natives_["sp_volume"], std::to_wstring(sp.volume).c_str());
     }
     y += 50;
-    auto collect = [this, &c, sapi]() {
+    auto collect = [this, &c]() {
         auto r = c.st.speech;
         r.speed = _wtof(native_text("sp_speed").c_str());
         r.volume = _wtoi(native_text("sp_volume").c_str());
-        if (sapi) {
-            auto voices = list_vietnamese_sapi_voices();
-            int i = static_cast<int>(SendMessageW(natives_["sp_voice_combo"], CB_GETCURSEL, 0, 0));
-            if (i >= 0 && static_cast<size_t>(i) < voices.size()) r.voice_id = voices[static_cast<size_t>(i)].first;
-        } else {
-            r.endpoint = native_text("sp_endpoint");
-            r.voice_id = native_text("sp_voice_id");
-        }
+        auto voices = list_vietnamese_sapi_voices();
+        int i = static_cast<int>(SendMessageW(natives_["sp_voice_combo"], CB_GETCURSEL, 0, 0));
+        if (i >= 0 && static_cast<size_t>(i) < voices.size()) r.voice_id = voices[static_cast<size_t>(i)].first;
         return r;
     };
-    button(x, y, 100, TR(L"Lưu"), [this, &c, collect, sapi] {
-        auto r = collect();
-        std::wstring key = sapi ? std::wstring() : native_text("sp_key");
-        c.save_speech(r, key.empty() ? nullptr : &key, [this](DbResult res) {
+    button(x, y, 100, TR(L"Lưu"), [this, &c, collect] {
+        c.save_speech(collect(), [this](DbResult res) {
             message(res.ok() ? TR(L"Đã lưu cấu hình giọng nói.") : res.message, res.ok() ? MB_ICONINFORMATION : MB_ICONWARNING);
         });
-        SecureZeroMemory(key.data(), key.size() * sizeof(wchar_t));
-        if (!sapi) SetWindowTextW(natives_["sp_key"], L"");
     });
-    button(x + 110, y, 160, TR(L"Kiểm tra kết nối"), [&c] { c.speech.test_connection(); }, false);
-    button(x + 280, y, 110, TR(L"Đọc thử"), [&c] { c.speech.speak_sample(TR(L"Xin chào, đây là Én Key, bộ gõ tiếng Việt.")); }, false);
-    button(x + 400, y, 110, TR(L"Dừng đọc"), [&c] { c.speech.cancel_all(); }, false);
+    button(x + 110, y, 110, TR(L"Đọc thử"), [&c] { c.speech.speak_sample(TR(L"Xin chào, đây là Én Key, bộ gõ tiếng Việt.")); }, false);
+    button(x + 230, y, 110, TR(L"Dừng đọc"), [&c] { c.speech.cancel_all(); }, false);
     y += 50;
     label(x, y, w, 30, TR(L"Trạng thái: ") + c.st.speech_status + TR(L" · bỏ qua do hàng đợi đầy: ") + std::to_wstring(c.speech.dropped()), 14, true,
           c.st.speech_state == SpeechState::Error ? color::kRed : color::kText);
@@ -1118,7 +1070,6 @@ void MainWindow::settings_backup(float x, float y, float w, float& yy) {
             r = d.backup_to(win::user_data_dir(L"backups") + L"\\before-delete-all.db");
             if (r.ok()) r = d.delete_all_user_data();
         });
-        delete_secret(c.st.speech.credential_ref);
         c.reload_all();
         message(r.ok() ? TR(L"Đã xóa dữ liệu.") : r.message, r.ok() ? MB_ICONINFORMATION : MB_ICONWARNING);
     }, false);

@@ -40,7 +40,7 @@ Không có quyết định nào đổi expected của fixture để làm test xa
 - **D-APP-1** Một thread DB worker (single writer). Hộp thoại Thêm/Sửa chờ đồng bộ worker để báo trùng ngay trong hộp thoại (thao tác ms, busy_timeout 2 s) — ngoại lệ có chủ đích với quy tắc "UI không chờ DB".
 - **D-APP-2** UI: Direct2D/DirectWrite cho chrome & điều khiển tự vẽ; EDIT/RichEdit/ListView/ComboBox native cho nhập liệu và danh sách. Titlebar tự vẽ (WM_NCCALCSIZE/NCHITTEST). Widget tự vẽ có focus bằng Tab/Space nhưng **chưa có UI Automation provider** (known issue).
 - **D-APP-3** WinHTTP đồng bộ không tôn trọng ổn định timeout chờ header ⇒ thêm watchdog đóng request handle khi quá hạn tổng (bug thật do test mock bắt).
-- **D-APP-4** Khóa API: DPAPI CurrentUser, file `secrets\speech-default.bin`; DB chỉ lưu tên file.
+- **D-APP-4** ~~Khóa API: DPAPI CurrentUser, file `secrets\speech-default.bin`; DB chỉ lưu tên file.~~ Bỏ 2026-11-30: gỡ HTTP gateway, chỉ còn Windows SAPI offline (memory/DECISIONS D-USR-16).
 - **D-APP-5** Hook tương thích (WH_KEYBOARD_LL) **chưa triển khai** trong bản này: UI hiển thị "chưa khả dụng", hồ sơ không cho chọn. Có Soạn nổi (sao chép Unicode thủ công) thay thế.
 - **D-APP-6** Chuyển bảng mã: NFC/NFD/VIQR khả dụng; TCVN3 và VNI Windows **disabled có lý do** vì chưa có bảng ánh xạ đã kiểm chứng.
 - **D-APP-7** Tùy chỉnh cỡ chữ/vị trí thanh gợi ý chưa có (ghi rõ trên UI).

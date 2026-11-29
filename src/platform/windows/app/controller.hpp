@@ -79,7 +79,7 @@ public:
     void set_macro_enabled(const std::string& id, bool on);
     void save_profile(ProfileRow row, std::function<void(DbResult)> done);
     void delete_profile(const std::string& id);
-    void save_speech(const SpeechProviderRow& row, const std::wstring* new_key, std::function<void(DbResult)> done);
+    void save_speech(const SpeechProviderRow& row, std::function<void(DbResult)> done);
     void record_lesson(const std::string& id, double acc, double wpm);
     void refresh_tip_status();
     void reload_all();

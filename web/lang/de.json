@@ -159,7 +159,7 @@
       "icon": "speech",
       "title": "Sprachausgabe",
       "summary": "Liest das gerade getippte Wort nach Space vor – so prüfen Sie die Rechtschreibung mit dem Ohr.",
-      "body": "<ul><li>Liest nur mit Space bestätigte Wörter (nach Kürzeln, Tonzeichen und Großschreibung).</li><li>Nutzt die installierten Windows-SAPI-Stimmen oder ein HTTP-Gateway; der API-Schlüssel wird mit DPAPI verschlüsselt.</li><li>Tempo und Lautstärke einstellen, Stimme testen, Verbindung testen. Ausgeschaltet wird nichts gesendet.</li></ul>"
+      "body": "<ul><li>Liest nur mit Space bestätigte Wörter (nach Kürzeln, Tonzeichen und Großschreibung).</li><li>Nutzt die installierten Windows-SAPI-Stimmen, komplett offline; es wird nichts über das Netzwerk gesendet.</li><li>Tempo und Lautstärke einstellen, Stimme testen und stoppen.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -230,7 +230,7 @@
     {
       "slug": "giong-noi",
       "title": "Sprachausgabe",
-      "body": "<p>Aktivieren Sie <strong>Nach Space vorlesen</strong>, damit Én Key das gerade getippte Wort laut vorliest. Vorgelesen werden nur mit Space bestätigte Wörter.</p><ul><li><strong>Windows SAPI</strong>: nutzt die auf dem PC installierten Stimmen. Installieren Sie dazu die Stimme „Vietnamese“ unter Windows-Einstellungen › Zeit und Sprache › Spracherkennung.</li><li><strong>HTTP-Gateway</strong>: Vorlesedienst über https. Der API-Schlüssel wird mit DPAPI für Ihr Windows-Konto verschlüsselt und nie im Klartext gespeichert.</li><li>Tempo, Lautstärke, Stimme testen und Verbindung testen finden Sie unter <strong>Einstellungen › Sprache</strong>.</li></ul>"
+      "body": "<p>Aktivieren Sie <strong>Nach Space vorlesen</strong>, damit Én Key das gerade getippte Wort laut vorliest. Vorgelesen werden nur mit Space bestätigte Wörter.</p><ul><li><strong>Windows SAPI</strong>: nutzt die auf dem PC installierten Stimmen und liest komplett offline vor. Installieren Sie dazu die Stimme „Vietnamese“ unter Windows-Einstellungen › Zeit und Sprache › Spracherkennung.</li><li>Es werden keine Wörter über das Netzwerk gesendet; alles wird direkt auf Ihrem PC verarbeitet.</li><li>Tempo, Lautstärke, Stimme testen und stoppen finden Sie unter <strong>Einstellungen › Sprache</strong>.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -260,7 +260,7 @@
     {
       "slug": "rieng-tu",
       "title": "Datenschutz und Sicherheit",
-      "body": "<ul><li>Én Key zeichnet Ihre Tastenanschläge nicht auf und führt kein Protokoll über getippte Inhalte.</li><li>Der Eingabekern arbeitet offline; es werden weder Text noch Zwischenablage oder Screenshots gesendet.</li><li>Nur wenn Sie das HTTP-Gateway für die Sprachausgabe aktivieren, werden bestätigte Wörter an die von Ihnen konfigurierte Adresse gesendet.</li><li>Der API-Schlüssel wird mit DPAPI verschlüsselt; in Passwortfeldern schaltet sich die Eingabe automatisch aus.</li></ul>"
+      "body": "<ul><li>Én Key zeichnet Ihre Tastenanschläge nicht auf und führt kein Protokoll über getippte Inhalte.</li><li>Én Key sendet nichts über das Netzwerk: weder Text noch Zwischenablage oder Screenshots.</li><li>Die Sprachausgabe nutzt die integrierten Windows-SAPI-Stimmen und läuft offline auf Ihrem PC.</li><li>In Passwortfeldern schaltet sich die Eingabe automatisch aus.</li></ul>"
     }
   ],
   "install": [
@@ -318,7 +318,7 @@
     },
     {
       "q": "Sammelt Én Key meine Eingaben?",
-      "a": "Nein. Én Key zeichnet keine Tastenanschläge auf, der Eingabekern läuft offline und sendet weder Text noch Zwischenablage oder Screenshots. Nur wenn Sie selbst das HTTP-Gateway für die Sprachausgabe aktivieren, werden bestätigte Wörter an die von Ihnen konfigurierte Adresse gesendet."
+      "a": "Nein. Én Key zeichnet keine Tastenanschläge auf und sendet nichts über das Netzwerk: weder Text noch Zwischenablage oder Screenshots. Auch die Sprachausgabe nutzt die auf dem PC integrierten Windows-SAPI-Stimmen und läuft komplett offline."
     },
     {
       "q": "Wie übertrage ich mein Kürzelwörterbuch auf einen anderen PC?",

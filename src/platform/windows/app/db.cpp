@@ -506,18 +506,12 @@ DbResult Database::save_teacher_style(const TeacherStyle& s) { return set_settin
 
 SpeechProviderRow Database::load_speech() {
     SpeechProviderRow r;
-    Stmt s(db_, "SELECT id, kind, IFNULL(endpoint,''), IFNULL(voice_id,''), speed, volume, IFNULL(credential_ref,'') FROM speech_providers LIMIT 1;");
+    Stmt s(db_, "SELECT id, kind, IFNULL(voice_id,''), speed, volume FROM speech_providers LIMIT 1;");
     if (s.step() == SQLITE_ROW) {
         r.id = s.text(0);
-        r.kind = s.text(1);
-        r.endpoint = s.wtext(2);
-        r.voice_id = s.wtext(3);
-        r.speed = s.dbl(4);
-        r.volume = (int)s.i64(5);
-        r.credential_ref = s.wtext(6);
-    }
-    if (auto x = get_setting("speech_extra")) {
-        try { r.allow_local_http = json::parse(*x)["allow_local_http"].as_bool(); } catch (...) {}
+        if (s.text(1) == "sapi") r.voice_id = s.wtext(2);  // an old online-gateway voice id is meaningless to SAPI
+        r.speed = s.dbl(3);
+        r.volume = (int)s.i64(4);
     }
     return r;
 }
@@ -528,13 +522,11 @@ DbResult Database::save_speech(const SpeechProviderRow& r) {
                 "VALUES(?1,?2,?3,?4,?5,?6,?7,?8,1,?9) ON CONFLICT(id) DO UPDATE SET kind=excluded.kind, endpoint=excluded.endpoint, "
                 "voice_id=excluded.voice_id, speed=excluded.speed, volume=excluded.volume, credential_ref=excluded.credential_ref, "
                 "updated_at_ms=excluded.updated_at_ms;");
-    s.bind(1, r.id).bind(2, std::string(r.kind == "sapi" ? "Windows SAPI" : "HTTP gateway v1")).bind(3, r.kind).bindw(4, r.endpoint)
-        .bindw(5, r.voice_id).bind(6, r.speed).bind(7, (std::int64_t)r.volume).bindw(8, r.credential_ref).bind(9, now_ms());
+    s.bind(1, r.id).bind(2, std::string("Windows SAPI")).bind(3, std::string("sapi")).bindw(4, std::wstring())
+        .bindw(5, r.voice_id).bind(6, r.speed).bind(7, (std::int64_t)r.volume).bindw(8, std::wstring()).bind(9, now_ms());
     int rc = s.step();
     if (rc != SQLITE_DONE) return fail(rc, TR(L"Không lưu được cấu hình giọng nói"));
-    json::Object o;
-    o.emplace_back("allow_local_http", r.allow_local_http);
-    return set_setting("speech_extra", json::dump(json::Value(o), -1));
+    return {};
 }
 
 // ---- lessons --------------------------------------------------------------------------------

@@ -28,6 +28,7 @@ Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 - [ ] Chủ dự án quyết định repo GitHub public hay private (hiện đang public).
 
 ## Xong
+- [x] 2026-11-30 Gỡ giọng nói HTTP gateway / khóa API — chỉ còn Windows SAPI ([[DECISIONS#D-USR-16]]).
 - [x] 2026-11-30 GitHub Release `v1.0.0` kèm `EnKey-Setup-CPP-1.0.0-x64.exe` (SHA-256 `a6b68dbf…`).
 - [x] 2026-11-30 Port bản sửa BUG-2/5/6/8/9 sang TIP Rust (build x64/x86 OK, unit 29/29; chưa E2E).
 - [x] 2026-11-29 Sửa WinForms/PropertyGrid (mRemoteNG) — người dùng xác nhận; đóng gói lại bộ cài; push.

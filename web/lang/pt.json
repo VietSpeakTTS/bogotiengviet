@@ -159,7 +159,7 @@
       "icon": "speech",
       "title": "Voz",
       "summary": "Lê em voz alta a palavra recém-digitada após o Space, para conferir a ortografia de ouvido.",
-      "body": "<ul><li>Lê apenas o texto confirmado após o Space (depois de atalhos, acentos e maiúsculas).</li><li>Usa as vozes do Windows SAPI instaladas no computador ou um HTTP gateway; a chave de API é criptografada com DPAPI.</li><li>Ajuste velocidade e volume; teste a voz; verifique a conexão. Desativado, nada é enviado.</li></ul>"
+      "body": "<ul><li>Lê apenas o texto confirmado após o Space (depois de atalhos, acentos e maiúsculas).</li><li>Usa as vozes do Windows SAPI integradas ao computador, totalmente offline; nada é enviado pela rede.</li><li>Ajuste velocidade e volume; teste a voz e pare a leitura.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -230,7 +230,7 @@
     {
       "slug": "giong-noi",
       "title": "Voz",
-      "body": "<p>Ative <strong>Ler após Space</strong> para que o Én Key leia em voz alta a palavra recém-digitada. Só o texto confirmado após o Space é lido.</p><ul><li><strong>Windows SAPI</strong>: usa as vozes instaladas no computador. Instale a voz em vietnamita em Configurações do Windows › Hora e idioma › Fala.</li><li><strong>HTTP gateway</strong>: serviço de leitura via https. A chave de API é criptografada com DPAPI por conta do Windows e nunca fica salva em texto simples.</li><li>Ajuste velocidade e volume, teste a voz e verifique a conexão em <strong>Configurações › Voz</strong>.</li></ul>"
+      "body": "<p>Ative <strong>Ler após Space</strong> para que o Én Key leia em voz alta a palavra recém-digitada. Só o texto confirmado após o Space é lido.</p><ul><li><strong>Windows SAPI</strong>: usa as vozes instaladas no computador e lê totalmente offline. Instale a voz em vietnamita em Configurações do Windows › Hora e idioma › Fala.</li><li>Nenhuma palavra é enviada pela rede; tudo é processado no seu computador.</li><li>Ajuste velocidade e volume, teste a voz e pare a leitura em <strong>Configurações › Voz</strong>.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -260,7 +260,7 @@
     {
       "slug": "rieng-tu",
       "title": "Privacidade e segurança",
-      "body": "<ul><li>O Én Key não grava as teclas digitadas nem mantém registro do conteúdo digitado.</li><li>O núcleo de digitação funciona offline; não envia texto, área de transferência nem capturas de tela.</li><li>Somente se você ativar o HTTP gateway para voz, as palavras confirmadas são enviadas ao endereço que você configurou.</li><li>A chave de API é criptografada com DPAPI; o teclado desativa sozinho em campos de senha.</li></ul>"
+      "body": "<ul><li>O Én Key não grava as teclas digitadas nem mantém registro do conteúdo digitado.</li><li>O Én Key não envia nada pela rede: nem texto, nem área de transferência, nem capturas de tela.</li><li>A voz usa as vozes do Windows SAPI integradas e funciona offline no computador.</li><li>O teclado desativa sozinho em campos de senha.</li></ul>"
     }
   ],
   "install": [
@@ -318,7 +318,7 @@
     },
     {
       "q": "O Én Key coleta o que eu digito?",
-      "a": "Não. O Én Key não grava as teclas, o núcleo de digitação funciona offline e não envia texto, área de transferência nem capturas de tela. Somente se você mesmo ativar o HTTP gateway para voz, as palavras confirmadas são enviadas ao endereço que você configurou."
+      "a": "Não. O Én Key não grava as teclas e não envia nada pela rede: nem texto, nem área de transferência, nem capturas de tela. A voz também usa as vozes do Windows SAPI integradas ao computador e funciona totalmente offline."
     },
     {
       "q": "Como levar meu dicionário de atalhos para outro computador?",

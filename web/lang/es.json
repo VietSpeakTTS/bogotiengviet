@@ -159,7 +159,7 @@
       "icon": "speech",
       "title": "Voz",
       "summary": "Lee en voz alta la palabra que acabas de escribir tras pulsar Space, para revisar la ortografía de oído.",
-      "body": "<ul><li>Solo lee el texto confirmado tras Space (después de atajos, tonos y mayúsculas).</li><li>Usa las voces Windows SAPI instaladas en el equipo o un HTTP gateway; la clave de API se cifra con DPAPI.</li><li>Ajusta velocidad y volumen; prueba la lectura; comprueba la conexión. Si está desactivada, no se envía nada.</li></ul>"
+      "body": "<ul><li>Solo lee el texto confirmado tras Space (después de atajos, tonos y mayúsculas).</li><li>Usa las voces Windows SAPI integradas en el equipo, totalmente sin conexión; no se envía nada por la red.</li><li>Ajusta velocidad y volumen; prueba la lectura y detenla.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -230,7 +230,7 @@
     {
       "slug": "giong-noi",
       "title": "Voz",
-      "body": "<p>Activa <strong>Leer tras Space</strong> para que Én Key lea en voz alta la palabra que acabas de escribir. Solo se lee el texto confirmado tras Space.</p><ul><li><strong>Windows SAPI</strong>: usa las voces instaladas en el equipo. Instala una voz vietnamita en Configuración de Windows › Hora e idioma › Voz.</li><li><strong>HTTP gateway</strong>: servicio de lectura por https. La clave de API se cifra con DPAPI según tu cuenta de Windows y nunca se guarda en texto plano.</li><li>Ajusta velocidad y volumen, prueba la lectura y comprueba la conexión en <strong>Configuración › Voz</strong>.</li></ul>"
+      "body": "<p>Activa <strong>Leer tras Space</strong> para que Én Key lea en voz alta la palabra que acabas de escribir. Solo se lee el texto confirmado tras Space.</p><ul><li><strong>Windows SAPI</strong>: usa las voces instaladas en el equipo y lee totalmente sin conexión. Instala una voz vietnamita en Configuración de Windows › Hora e idioma › Voz.</li><li>No se envía ninguna palabra por la red; todo se procesa en tu equipo.</li><li>Ajusta velocidad y volumen, prueba la lectura y detenla en <strong>Configuración › Voz</strong>.</li></ul>"
     },
     {
       "slug": "chup-man-hinh",
@@ -260,7 +260,7 @@
     {
       "slug": "rieng-tu",
       "title": "Privacidad y seguridad",
-      "body": "<ul><li>Én Key no registra tus pulsaciones ni guarda historial de lo que escribes.</li><li>El motor de escritura funciona sin conexión; no envía texto, portapapeles ni capturas.</li><li>Solo si activas el HTTP gateway de voz, las palabras confirmadas se envían a la dirección que hayas configurado.</li><li>La clave de API se cifra con DPAPI; el teclado se desactiva en los campos de contraseña.</li></ul>"
+      "body": "<ul><li>Én Key no registra tus pulsaciones ni guarda historial de lo que escribes.</li><li>Én Key no envía nada por la red: ni texto, ni portapapeles, ni capturas.</li><li>La voz usa las voces Windows SAPI integradas y funciona sin conexión en tu equipo.</li><li>El teclado se desactiva en los campos de contraseña.</li></ul>"
     }
   ],
   "install": [
@@ -318,7 +318,7 @@
     },
     {
       "q": "¿Én Key recopila lo que escribo?",
-      "a": "No. Én Key no registra tus pulsaciones, el motor funciona sin conexión y no envía texto, portapapeles ni capturas. Solo si activas tú mismo el HTTP gateway de voz, las palabras confirmadas se envían a la dirección que hayas configurado."
+      "a": "No. Én Key no registra tus pulsaciones y no envía nada por la red: ni texto, ni portapapeles, ni capturas. La voz también usa las voces Windows SAPI integradas en el equipo y funciona totalmente sin conexión."
     },
     {
       "q": "¿Cómo paso mi diccionario de atajos a otro equipo?",
