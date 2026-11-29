@@ -270,6 +270,44 @@ static void expect_click_at(const char* name, const char* before, int idx, const
                 wide_to_utf8(after_click).c_str(), wide_to_utf8(want).c_str(), wide_to_utf8(got).c_str());
 }
 
+// Type, then click somewhere else in the window (focus leaves the field), then read the field.
+static void expect_click_away(const char* name, const char* before, const wchar_t* want) {
+    SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+    Sleep(100);
+    RECT rc{};
+    GetWindowRect(g_edit, &rc);
+    {  // focus the field under test with a click (SetFocus does not work across processes)
+        SetCursorPos(rc.right - 20, (rc.top + rc.bottom) / 2);
+        INPUT c[2] = {};
+        c[0].type = c[1].type = INPUT_MOUSE;
+        c[0].mi.dwFlags = MOUSEEVENTF_LEFTDOWN;
+        c[1].mi.dwFlags = MOUSEEVENTF_LEFTUP;
+        SendInput(2, c, sizeof(INPUT));
+        Sleep(300);
+    }
+    type(before);
+    SetCursorPos(rc.left + 40, rc.bottom + 45);  // the second field below (WinForms host) / empty area
+    INPUT m[2] = {};
+    m[0].type = m[1].type = INPUT_MOUSE;
+    m[0].mi.dwFlags = MOUSEEVENTF_LEFTDOWN;
+    m[1].mi.dwFlags = MOUSEEVENTF_LEFTUP;
+    SendInput(1, &m[0], sizeof(INPUT));
+    Sleep(120);
+    SendInput(1, &m[1], sizeof(INPUT));
+    Sleep(600);
+    const std::wstring got = text();
+    wchar_t fc[64] = {};
+    GUITHREADINFO gi{sizeof gi};
+    if (GetGUIThreadInfo(GetWindowThreadProcessId(g_np, nullptr), &gi) && gi.hwndFocus) GetClassNameW(gi.hwndFocus, fc, 64);
+    const bool ok = got == want;
+    ok ? ++g_pass : ++g_fail;
+    std::printf("%s %-26s focus_now=%S want=\"%s\" got=\"%s\"\n", ok ? "PASS" : "FAIL", name, fc,
+                wide_to_utf8(want).c_str(), wide_to_utf8(got).c_str());
+    SetCursorPos(rc.right - 20, (rc.top + rc.bottom) / 2);  // give focus back to the field under test
+    SendInput(2, m, sizeof(INPUT));
+    Sleep(300);
+}
+
 static void clear() {
     SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
     Sleep(100);
@@ -341,7 +379,8 @@ int wmain(int argc, wchar_t** argv) {
             return TRUE;
         }, 0);
     }
-    if (!g_edit) {
+    const bool grid = argc > 3 && std::wstring(argv[2]) == L"--grid";  // PropertyGrid host: argv[3] = keys
+    if (!g_edit && !grid) {
         wchar_t wc[64] = {}, wt[64] = {};
         if (g_np) GetClassNameW(g_np, wc, 64), GetWindowTextW(g_np, wt, 64);
         std::printf("notepad Edit control not found (top window: %S \"%S\")\n", wc, wt);
@@ -360,6 +399,33 @@ int wmain(int argc, wchar_t** argv) {
 
     std::string snap;
     read_file_utf8(snapshot_path(), snap, 8u << 20);
+    if (grid) {
+        // Hostname row is selected: typing starts editing it. Then click the TextBox below the grid
+        // (focus leaves the cell, the grid commits) and read what the grid stored.
+        const std::string keys = wide_to_utf8(argv[3]);
+        type(keys.c_str());
+        POINT p{40, 210};
+        ClientToScreen(g_np, &p);
+        SetCursorPos(p.x, p.y);
+        INPUT m[2] = {};
+        m[0].type = m[1].type = INPUT_MOUSE;
+        m[0].mi.dwFlags = MOUSEEVENTF_LEFTDOWN;
+        m[1].mi.dwFlags = MOUSEEVENTF_LEFTUP;
+        SendInput(1, &m[0], sizeof(INPUT));
+        Sleep(150);
+        SendInput(1, &m[1], sizeof(INPUT));
+        Sleep(1000);
+        wchar_t tp[MAX_PATH];
+        GetTempPathW(MAX_PATH, tp);
+        std::string log;
+        read_file_utf8(std::wstring(tp) + L"bgtv_pg.txt", log, 1 << 20);
+        std::printf("grid keys=\"%s\" committed values:\n%s\n", keys.c_str(), log.c_str());
+        PostMessageW(g_np, WM_CLOSE, 0, 0);
+        Sleep(500);
+        TerminateProcess(pi.hProcess, 0);
+        mgr->Release();
+        return 0;
+    }
     const bool vni = snap.find("\"method\":\"vni\"") != std::string::npos;
     std::printf("configured method: %s\n", vni ? "VNI" : "Telex");
     if (vni) {
@@ -390,6 +456,9 @@ int wmain(int argc, wchar_t** argv) {
         const std::wstring dir = argv[3];
         expect("ip address", "192.168.1.10", L"192.168.1.10");
         expect("hostname", "server01.local", L"server01.local");
+        expect_click_away("ip then click away", "192.168.1.1", L"192.168.1.1");
+        expect_click_away("ip+space then click away", "192.168.1.1 ", L"192.168.1.1 ");
+        expect_click_away("word then click away", "xin chaof", L"xin chào");
         expect_click_at("ip click start", "190.168.1.1", 0, L"190.168.1.1");
         expect_click_at("ip click middle", "190.168.1.1", 4, L"190.168.1.1");
         expect_click_at("ip click far right", "190.168.1.1", -1, L"190.168.1.1");

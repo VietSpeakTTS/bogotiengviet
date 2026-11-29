@@ -904,6 +904,7 @@ HRESULT TextService::run_plan(ITfContext* pic, EditPlan plan, bool strip_boundar
         plan.adapter_inserts_boundary = false;
     }
     RECT rc{};
+    const bool had_composition = composition_ != nullptr;
     auto* sess = new FnEditSession([&](TfEditCookie ec) { return apply_plan(ec, pic, plan, &rc); });
     HRESULT hrs = E_FAIL;
     in_own_session_ = true;
@@ -912,6 +913,13 @@ HRESULT TextService::run_plan(ITfContext* pic, EditPlan plan, bool strip_boundar
     sess->Release();
     const bool ok = SUCCEEDED(hr) && SUCCEEDED(hrs);
     if (ok) ++doc_revision_;
+    if (!had_composition && composition_ && t_mouse_hook && t_mouse_owner == this) {
+        // A word starts composing: put our mouse hook first in the chain. Controls such as the WinForms
+        // PropertyGrid install their own thread mouse hook when editing starts and commit the cell on
+        // an outside click; without this they would read the field before the word is committed.
+        remove_mouse_hook();
+        install_mouse_hook();
+    }
     ApplyReceipt rcpt{plan.plan_id, stamp(), ok ? ApplyStatus::Applied : ApplyStatus::Failed};
     ResolveResult res = engine_.resolve(rcpt);
     if (!ok) {

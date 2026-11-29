@@ -30,6 +30,9 @@ Kinh nghiệm kỹ thuật đáng giữ. Liên quan: [[BUGS]]
 - Nhận diện ô EDIT kiểu cũ không chỉ bằng tên lớp `Edit`: WinForms (`WindowsForms10.EDIT…`), Delphi… cũng là EDIT; `RealGetWindowClassW` không nhận ra WinForms.
 - Host WinForms cho E2E: `tests/windows/winforms_textbox.ps1` (bỏ qua cửa sổ `ConsoleWindowClass` cùng PID).
 
+- Hook WH_MOUSE cài sau được gọi trước: control khác (PropertyGrid) có thể xử lý cú click trước TIP → cài lại hook khi bắt đầu soạn từ.
+- Tái hiện lỗi app thật bằng host tối giản cùng loại control (TextBox, PropertyGrid qua PowerShell) và ghi giá trị app nhận được ra file.
+
 ## Phát hành
 - Ghi biến thể vào tên artifact (`-CPP` / `-Rust`) để không nhầm bản phát hành.
 - Log chẩn đoán trong TIP phải opt-in và không chứa ký tự gõ.

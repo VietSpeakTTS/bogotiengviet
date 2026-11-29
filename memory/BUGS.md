@@ -65,6 +65,14 @@ Tìm nhanh: `grep -n "^## \|Trạng thái" memory/BUGS.md`. Liên quan: [[TASKS]
 - **Người dùng báo thêm:** gõ `190.168.1.1` rồi bấm-nhả chuột → `1190.168.1.` (số cuối đang soạn nhảy lên đầu). Với DLL đã sửa (`stage\cpp-winforms`): ca `ip click start/middle/far right` PASS 3/3. Lúc báo, mRemoteNG có thể còn nạp DLL cũ (mở trước khi đăng ký).
 - **Còn lại:** WinForms, đang soạn rồi nhấn **thẳng lên chữ đang soạn**: cú nhấn không qua hook WH_MOUSE của thread (log xác nhận) → chưa chốt được. Cần hook toàn hệ thống — chưa làm.
 
+## BUG-9
+- **Trạng thái:** đã sửa (C++) 2026-11-29
+- **Triệu chứng:** mRemoteNG, ô Hostname/IP (PropertyGrid): gõ `192.168.1.1` **không Space** rồi bấm ra ngoài → chữ nhảy; có Space thì không sao.
+- **Nguyên nhân:** PropertyGrid cài hook WH_MOUSE riêng khi bắt đầu sửa ô (sau hook của TIP) → được gọi trước, lưu giá trị khi số cuối còn đang soạn (`…168.1.`), rồi số đó mới được chèn sau.
+- **Khắc phục:** `run_plan`: khi bắt đầu một composition mới, gỡ và cài lại hook chuột của TIP để đứng đầu chuỗi hook.
+- **Kiểm chứng:** `tests/windows/winforms_propertygrid.ps1` + `bgtv_tsf_e2e.exe <ps1> --grid "192.168.1.1"`: trước `VALUE=…168.1.` rồi `…168.1.1`; sau: một lần `…168.1.1`. Hồi quy Notepad 48/48, WinForms 13/14 (ca còn lại của [[BUGS#BUG-8]]).
+- **Phát hiện kèm (chưa sửa):** bắt đầu sửa ô PropertyGrid bằng cách gõ thẳng phím (không bấm vào ô trước) → mất ký tự đầu, lặp ký tự thứ hai (`192…` → `992…`).
+
 ## Đã sửa trước 2026-11-29
 Chi tiết `docs/TEST_REPORT.md`.
 - Seed bị ghi đè (`REOPEN-VERIFIED`).
