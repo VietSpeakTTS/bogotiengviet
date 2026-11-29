@@ -13,6 +13,9 @@ Kinh nghiệm kỹ thuật đáng giữ. Liên quan: [[BUGS]]
 - Property/fuzz test bắt lỗi mà fixture không thấy (dời dấu sau Backspace).
 - Layout hiện hành (Vietnamese vs US) ảnh hưởng VNI/Shift+số — test với cả hai.
 
+- Trước khi điều tra lỗi TIP: kiểm tra DLL nào đang đăng ký (`reg query HKCR\CLSID\{4581DF4B-...}\InprocServer32`) — dev_register có thể đã đè bản cài.
+- Phím tổ hợp trong E2E phải gửi theo nhịp người (giữ modifier), nếu không sẽ ra lỗi giả do `reinject` đến sau khi Ctrl đã nhả.
+
 ## Phát hành
 - Ghi biến thể vào tên artifact (`-CPP` / `-Rust`) để không nhầm bản phát hành.
 - Log chẩn đoán trong TIP phải opt-in và không chứa ký tự gõ.

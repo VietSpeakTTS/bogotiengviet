@@ -109,6 +109,41 @@ static void expect_click(const char* name, const char* before, const char* after
     std::printf("%s %-28s want=\"%s\" got=\"%s\"\n", ok ? "PASS" : "FAIL", name, wide_to_utf8(want).c_str(), wide_to_utf8(got).c_str());
 }
 
+static void chord(WORD mod, WORD vk) {
+    if (!ensure_foreground()) return;
+    INPUT in[4] = {};
+    const WORD v[4] = {mod, vk, vk, mod};
+    for (int i = 0; i < 4; ++i) {
+        in[i].type = INPUT_KEYBOARD;
+        in[i].ki.wVk = v[i];
+        in[i].ki.wScan = static_cast<WORD>(MapVirtualKeyW(v[i], MAPVK_VK_TO_VSC));
+        in[i].ki.dwFlags = i >= 2 ? KEYEVENTF_KEYUP : 0;
+    }
+    for (int i = 0; i < 4; ++i) {  // human timing: modifier held while the key goes down and up
+        SendInput(1, &in[i], sizeof(INPUT));
+        Sleep(120);
+    }
+    Sleep(200);
+}
+
+// Shortcut (Ctrl+<key>) while a word is still composing: the word must be committed exactly once.
+static void expect_ctrl(const char* name, const char* before, WORD vk, const char* after, const wchar_t* want) {
+    SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+    Sleep(100);
+    if (!type(before)) { ++g_fail; return; }
+    chord(VK_CONTROL, vk);
+    DWORD s0 = 0, s1 = 0;
+    SendMessageW(g_edit, EM_GETSEL, reinterpret_cast<WPARAM>(&s0), reinterpret_cast<LPARAM>(&s1));
+    std::printf("     (after Ctrl: selection %lu..%lu)\n", static_cast<unsigned long>(s0), static_cast<unsigned long>(s1));
+    if (*after && !type(after)) { ++g_fail; return; }
+    if (*after) key(VK_END);
+    Sleep(250);
+    std::wstring got = text();
+    const bool ok = got == want;
+    ok ? ++g_pass : ++g_fail;
+    std::printf("%s %-28s want=\"%s\" got=\"%s\"\n", ok ? "PASS" : "FAIL", name, wide_to_utf8(want).c_str(), wide_to_utf8(got).c_str());
+}
+
 static void clear() {
     SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
     Sleep(100);
@@ -198,6 +233,43 @@ int wmain(int argc, wchar_t** argv) {
         expect("vni enter forwarded", "vie6t5\nnam", L"việt\r\nnam");
         expect("vni no leading digit", "1a", L"1a");
         expect("vni anti double", "na2y lo64i tie6ng1 vie6t5", L"này lỗi tiếng việt");
+        std::printf("\nE2E %S: %d passed, %d failed\n", argv[1], g_pass, g_fail);
+        SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+        PostMessageW(g_np, WM_CLOSE, 0, 0);
+        Sleep(500);
+        TerminateProcess(pi.hProcess, 0);
+        mgr->Release();
+        return g_fail ? 1 : 0;
+    }
+    expect_ctrl("ctrl+a digits", "25251325", 'A', "", L"25251325");
+    expect_ctrl("ctrl+a word", "xin chaof", 'A', "", L"xin chào");
+    expect_ctrl("ctrl+a then type", "25251325", 'A', "b", L"b");
+    expect_ctrl("ctrl+a after space, type", "xin chaof ", 'A', "b", L"b");
+    expect_ctrl("ctrl+a then type digit", "25251325", 'A', "7", L"7");
+    {  // user report: type, Ctrl+A, Ctrl+C (then type / paste)
+        auto seq = [&](const char* name, const char* after, bool paste, const wchar_t* want) {
+            clear();
+            type("25251325");
+            chord(VK_CONTROL, 'A');
+            chord(VK_CONTROL, 'C');
+            std::wstring mid = text();
+            if (*after) type(after);
+            if (paste) chord(VK_CONTROL, 'V');
+            key(VK_END);  // commit whatever is still composing before reading
+            Sleep(300);
+            std::wstring got = text();
+            const bool ok = got == want;
+            ok ? ++g_pass : ++g_fail;
+            std::printf("%s %-28s mid=\"%s\" want=\"%s\" got=\"%s\"\n", ok ? "PASS" : "FAIL", name, wide_to_utf8(mid).c_str(),
+                        wide_to_utf8(want).c_str(), wide_to_utf8(got).c_str());
+        };
+        seq("ctrl+a ctrl+c", "", false, L"25251325");
+        seq("ctrl+a ctrl+c type", "7", false, L"7");
+        seq("ctrl+a ctrl+c ctrl+v", "", true, L"25251325");
+        seq("ctrl+a ctrl+c type space", "7 ", false, L"7 ");
+        seq("ctrl+a ctrl+c type ctrl+v", "7", true, L"725251325");
+    }
+    if (argc > 2 && std::wstring(argv[2]) == L"--ctrl") {
         std::printf("\nE2E %S: %d passed, %d failed\n", argv[1], g_pass, g_fail);
         SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
         PostMessageW(g_np, WM_CLOSE, 0, 0);

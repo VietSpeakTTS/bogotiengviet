@@ -24,6 +24,18 @@ Tìm nhanh: `grep -n "^## \|Trạng thái" memory/BUGS.md`. Liên quan: [[TASKS]
 - **Triệu chứng:** bước SHA256SUMS trong `package.ps1` lỗi trên Windows PowerShell của máy build (không có `Get-FileHash`).
 - **Khắc phục tạm:** chạy bằng `pwsh` hoặc tính bằng `sha256sum`.
 
+## BUG-4
+- **Trạng thái:** mở — tái hiện trên cả Rust và C++ **chỉ khi Ctrl+A bấm tức thời** (4 phím trong 1 SendInput). Với nhịp người thật (giữ Ctrl ~120 ms/phím) bản C++ PASS 5/5. Chưa tái hiện được đúng thao tác của người dùng.
+- **Dấu vết log người dùng (Rust):** gõ 8 phím → Ctrl+A (chốt OK) → Ctrl+C → chữ bị gấp đôi.
+- **2026-11-29, bản C++ (bộ cài 1.0.0.2611281920):** chuỗi gõ → Ctrl+A → Ctrl+C → gõ / dán / Space: 10/10 PASS (`--ctrl`). Lỗi người dùng thấy là trên **TIP Rust debug**; bản C++ chỉ còn ca Ctrl+A bấm tức thời.
+- **Hướng sửa ca tức thời (chưa làm):** trong `reinject`, nếu Ctrl/Alt đang giữ lúc nhận phím (GetKeyState) nhưng đã nhả lúc gửi (GetAsyncKeyState) thì gửi kèm modifier.
+- **Lưu ý test:** đọc text khi còn đang soạn → WM_GETTEXT chưa có chữ (CUAS giữ composition); phải chốt (End/Space) trước khi đọc.
+- **Triệu chứng:** Notepad, đang soạn từ (vd `25251325`, chưa Space) → Ctrl+A: từ được chốt nhưng **không chọn gì** (EM_GETSEL 8..8); gõ tiếp bị nối vào cuối (`25251325b`) thay vì thay vùng chọn. Người dùng thấy chữ bị nhân đôi.
+- **Không lỗi:** Ctrl+A sau khi đã Space (chọn 0..9, gõ thay đúng).
+- **Nguyên nhân (giả thuyết):** nhánh phím Foreign: `release_token` rồi `reinject` (SendInput) — phím A gửi lại đến sau khi Ctrl đã nhả hoặc bị Notepad/CUAS nuốt.
+- **Phát hiện kèm:** máy dev đang đăng ký TIP Rust debug (`stage\rustdbg`), không phải C++ của bộ cài — đăng ký đè lúc 2026-11-28 19:33.
+- **Test:** `bgtv_tsf_e2e.exe notepad.exe --ctrl` (ca `ctrl+a then type`, `ctrl+a then type digit`).
+
 ## Đã sửa trước 2026-11-29
 Chi tiết `docs/TEST_REPORT.md`.
 - Seed bị ghi đè (`REOPEN-VERIFIED`).
