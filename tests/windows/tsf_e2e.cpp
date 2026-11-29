@@ -290,16 +290,21 @@ int wmain(int argc, wchar_t** argv) {
     STARTUPINFOW si{sizeof si};
     PROCESS_INFORMATION pi{};
     std::wstring cmd = L"\"" + std::wstring(argv[1]) + L"\"";
+    const std::wstring a1 = argv[1];
+    if (a1.size() > 4 && _wcsicmp(a1.c_str() + a1.size() - 4, L".ps1") == 0)  // WinForms host script
+        cmd = L"powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"" + a1 + L"\"";
     if (!CreateProcessW(nullptr, cmd.data(), nullptr, nullptr, FALSE, 0, nullptr, nullptr, &si, &pi)) {
         std::printf("cannot start notepad\n");
         return 4;
     }
     WaitForInputIdle(pi.hProcess, 5000);
-    for (int i = 0; i < 50 && !g_np; ++i) {
+    for (int i = 0; i < 200 && !g_np; ++i) {  // a PowerShell/WinForms host needs a few seconds
         EnumWindows([](HWND h, LPARAM lp) -> BOOL {
             DWORD pid = 0;
             GetWindowThreadProcessId(h, &pid);
-            if (pid == static_cast<DWORD>(lp) && IsWindowVisible(h)) {
+            wchar_t wc[32] = {};
+            GetClassNameW(h, wc, 32);
+            if (pid == static_cast<DWORD>(lp) && IsWindowVisible(h) && _wcsicmp(wc, L"ConsoleWindowClass") != 0) {
                 g_np = h;
                 return FALSE;
             }
@@ -308,8 +313,22 @@ int wmain(int argc, wchar_t** argv) {
         Sleep(100);
     }
     g_edit = g_np ? FindWindowExW(g_np, nullptr, L"Edit", nullptr) : nullptr;
+    if (g_np && !g_edit) {  // superclassed EDIT (WinForms TextBox): match the real base class
+        EnumChildWindows(g_np, [](HWND h, LPARAM) -> BOOL {
+            wchar_t c[64] = {}, n[96] = {};
+            GetClassNameW(h, n, 96);
+            if ((RealGetWindowClassW(h, c, 64) && _wcsicmp(c, L"Edit") == 0) || wcsstr(n, L".EDIT.")) {
+                std::printf("edit control class: %S (real: %S)\n", n, c);
+                g_edit = h;
+                return FALSE;
+            }
+            return TRUE;
+        }, 0);
+    }
     if (!g_edit) {
-        std::printf("notepad Edit control not found\n");
+        wchar_t wc[64] = {}, wt[64] = {};
+        if (g_np) GetClassNameW(g_np, wc, 64), GetWindowTextW(g_np, wt, 64);
+        std::printf("notepad Edit control not found (top window: %S \"%S\")\n", wc, wt);
         TerminateProcess(pi.hProcess, 0);
         return 5;
     }
@@ -353,6 +372,8 @@ int wmain(int argc, wchar_t** argv) {
     }
     if (argc > 3 && std::wstring(argv[2]) == L"--select") {  // argv[3] = folder for screenshots
         const std::wstring dir = argv[3];
+        expect("ip address", "192.168.1.10", L"192.168.1.10");
+        expect("hostname", "server01.local", L"server01.local");
         expect_select_type("select committed, type", "xin chaof ", "tieengs", L"tiếng", (dir + L"\\a").c_str());
         expect_select_type("select composing, type", "25251325", "tieengs", L"tiếng", (dir + L"\\b").c_str());
         expect_drag("drag all after space", "xin chaof ", L"xin chào ", 0, -1, "tieengs", L"tiếng", dir + L"\\m1");

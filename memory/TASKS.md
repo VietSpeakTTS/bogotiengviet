@@ -9,6 +9,8 @@ updated: 2026-11-29
 Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 
 ## Đang mở
+- [ ] Đóng gói lại bộ cài có bản sửa [[BUGS#BUG-8]] (WinForms).
+- [ ] WinForms: nhấn thẳng lên chữ đang soạn (phần còn lại của BUG-8).
 - [ ] Đưa bộ cài lên nơi tải (website / GitHub Release).
 - [ ] Gỡ cài: hẹn xóa DLL TIP cũ đang bị khóa khi khởi động lại (`RestartReplace`), để không sót thư mục trong Program Files.
 - [ ] Nâng cấp im lặng (/VERYSILENT): mở lại `enkey.exe` nếu trước đó đang chạy (hiện bộ gõ tắt tới khi người dùng tự mở app).

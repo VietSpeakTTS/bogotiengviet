@@ -56,6 +56,14 @@ Tìm nhanh: `grep -n "^## \|Trạng thái" memory/BUGS.md`. Liên quan: [[TASKS]
 - **Nguyên nhân:** test đợi cố định 1.400 ms; WM_TIMER 50 ms trên máy này chạy chậm hơn, 20 lần thử mất 1.375–1.453 ms. Code sản phẩm đúng, không đổi từ 1.0.0.
 - **Khắc phục:** test đợi tới khi việc thử lại kết thúc (tối đa 10 s) và in thời gian thực tế. 175/175.
 
+## BUG-8
+- **Trạng thái:** đã sửa phần lớn (C++) 2026-11-29 · còn 1 ca hạn chế
+- **Triệu chứng:** mRemoteNG (WinForms), ô Hostname/IP: gõ dở rồi bấm/kéo chuột → chữ nhảy (`chào` → `chaoftieengs`), giống [[BUGS#BUG-6]].
+- **Nguyên nhân:** bản sửa BUG-5/6 chỉ nhận class `Edit`; TextBox WinForms là `WindowsForms10.EDIT.app…` và `RealGetWindowClassW` **không** trả về `Edit` cho nó.
+- **Khắc phục:** `is_legacy_edit()` — RealGetWindowClass == `Edit` hoặc tên lớp `Edit` / chứa `.EDIT.`.
+- **Kiểm chứng:** form `tests/windows/winforms_textbox.ps1` + `bgtv_tsf_e2e.exe <ps1> --select`: 7/8; Notepad `--select` 8/8. Gõ IP `192.168.1.10`, `server01.local` đúng.
+- **Còn lại:** WinForms, đang soạn rồi nhấn **thẳng lên chữ đang soạn**: cú nhấn không qua hook WH_MOUSE của thread (log xác nhận) → chưa chốt được. Cần hook toàn hệ thống — chưa làm.
+
 ## Đã sửa trước 2026-11-29
 Chi tiết `docs/TEST_REPORT.md`.
 - Seed bị ghi đè (`REOPEN-VERIFIED`).

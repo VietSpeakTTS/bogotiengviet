@@ -599,6 +599,15 @@ void TextService::remove_mouse_hook() {
     t_mouse_owner = nullptr;
 }
 
+// A plain EDIT control, including superclassed ones (WinForms TextBox "WindowsForms10.EDIT…",
+// Delphi TEdit…): RealGetWindowClass reports the system base class.
+static bool is_legacy_edit(HWND h) {
+    wchar_t cls[64] = {};
+    if (!h) return false;
+    if (RealGetWindowClassW(h, cls, 64) && _wcsicmp(cls, L"Edit") == 0) return true;
+    return GetClassNameW(h, cls, 64) && (_wcsicmp(cls, L"Edit") == 0 || wcsstr(cls, L".EDIT.") != nullptr);
+}
+
 bool TextService::commit_before_mouse(HWND hwnd, bool client, UINT msg, POINT pt) {
     if (!composition_ || !edit_sink_ctx_) return false;
     bool legacy = false;
@@ -607,8 +616,7 @@ bool TextService::commit_before_mouse(HWND hwnd, bool client, UINT msg, POINT pt
         legacy = ImmGetCompositionStringW(himc, GCS_COMPSTR, nullptr, 0) > 0;
         ImmReleaseContext(focus, himc);
     }
-    wchar_t focus_cls[16] = {};
-    const bool legacy_edit = legacy && focus && GetClassNameW(focus, focus_cls, 16) && _wcsicmp(focus_cls, L"Edit") == 0;
+    const bool legacy_edit = legacy && is_legacy_edit(focus);
     // Left press on the EDIT itself, or on the composition window CUAS draws over it (same thread,
     // not the app frame) — the user clicked or started dragging on the word being typed.
     const bool on_edit = msg == WM_LBUTTONDOWN && hwnd == focus;
@@ -676,8 +684,7 @@ void TextService::insert_char(ITfContext* pic, char32_t ch) {
 // itself would for a typed character. Plain EDIT only; TSF-native controls replace the selection.
 static void clear_legacy_edit_selection() {
     HWND f = GetFocus();
-    wchar_t cls[16] = {};
-    if (!f || !GetClassNameW(f, cls, 16) || _wcsicmp(cls, L"Edit") != 0) return;
+    if (!is_legacy_edit(f)) return;
     DWORD a = 0, b = 0;
     SendMessageW(f, EM_GETSEL, reinterpret_cast<WPARAM>(&a), reinterpret_cast<LPARAM>(&b));
     if (a != b) SendMessageW(f, WM_CLEAR, 0, 0);

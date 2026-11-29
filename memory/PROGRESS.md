@@ -14,6 +14,7 @@ Trạng thái hiện tại ở trên, nhật ký phiên ở dưới (mới nhấ
 - Test gần nhất (`docs/TEST_REPORT.md`): golden 215/215 (x64, x86); corpus 120/120; SQLite 24/24; speech 19/19; TSF E2E Notepad x64/x86 17/17; cài/nâng cấp/gỡ PASS; core p95 7,9 µs/phím.
 
 ## 2026-11-29
+- Sửa [[BUGS#BUG-8]] (ô WinForms như mRemoteNG). Máy dev đang đăng ký `stage\cpp-winforms`. Bộ cài `dist\EnKey-Setup-CPP` **chưa** có bản sửa này.
 - Chu trình bộ cài mới (`installer_cycle.ps1`): nâng cấp từ 1.0.0.2611281920 → 2611292301 exit=0, DLL đúng hash; gỡ exit=0, COM/CTF x64+x86 xóa, DB giữ, TIP 21→20; cài lại exit=0, DB còn. Còn sót `Program Files\BoGoTiengViet\tip\<bản cũ>\x64\bgtv_tsf.dll` do DLL cũ đang bị app nạp (thiết kế: xóa ở lần cài sau). E2E trên bản đã cài: Notepad x64 48/48, x86 48/48, `--select` 6/6, `--ctrl` 9/10 (ca sai do người dùng gõ phím trong lúc test).
 - Đóng gói `dist/EnKey-Setup-CPP-1.0.0-x64.exe` (3.226.501 byte, SHA-256 `4abbe8c2…36d0fb`) có bản sửa BUG-2/5/6: ctest 5/5, golden 253/253, PE OK. DLL trong bộ cài trùng hash với DLL đã E2E. Sửa test chụp màn hình bị lệch thời gian ([[BUGS#BUG-7]]). Đã push.
 - Sửa [[BUGS#BUG-6]] (kéo chuột bôi đen khi đang soạn → chữ nhảy) và kéo theo [[BUGS#BUG-2]] trong TIP C++. E2E Notepad x64/x86 48/48, `--select` 6/6, `--ctrl` 10/10. Chưa đóng gói bộ cài mới.

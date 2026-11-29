@@ -27,6 +27,9 @@ Kinh nghiệm kỹ thuật đáng giữ. Liên quan: [[BUGS]]
 
 - E2E dùng bàn phím/chuột thật: báo người dùng trước và chỉ chạy bộ test cần thiết (1–2 lần); người dùng gõ phím giữa chừng làm test sai.
 
+- Nhận diện ô EDIT kiểu cũ không chỉ bằng tên lớp `Edit`: WinForms (`WindowsForms10.EDIT…`), Delphi… cũng là EDIT; `RealGetWindowClassW` không nhận ra WinForms.
+- Host WinForms cho E2E: `tests/windows/winforms_textbox.ps1` (bỏ qua cửa sổ `ConsoleWindowClass` cùng PID).
+
 ## Phát hành
 - Ghi biến thể vào tên artifact (`-CPP` / `-Rust`) để không nhầm bản phát hành.
 - Log chẩn đoán trong TIP phải opt-in và không chứa ký tự gõ.
