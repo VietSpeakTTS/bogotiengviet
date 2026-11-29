@@ -144,6 +144,53 @@ static void expect_ctrl(const char* name, const char* before, WORD vk, const cha
     std::printf("%s %-28s want=\"%s\" got=\"%s\"\n", ok ? "PASS" : "FAIL", name, wide_to_utf8(want).c_str(), wide_to_utf8(got).c_str());
 }
 
+// Screen capture of the Notepad window as a 24-bit BMP (what the user actually sees, incl. composition).
+static void snap_bmp(const wchar_t* path) {
+    RECT r{};
+    GetWindowRect(g_np, &r);
+    const int w = r.right - r.left, h = (r.bottom - r.top) / 3;  // top third: menu + first lines
+    HDC scr = GetDC(nullptr), mem = CreateCompatibleDC(scr);
+    BITMAPINFO bi{};
+    bi.bmiHeader = {sizeof(BITMAPINFOHEADER), w, h, 1, 24, BI_RGB};
+    void* bits = nullptr;
+    HBITMAP bmp = CreateDIBSection(scr, &bi, DIB_RGB_COLORS, &bits, nullptr, 0);
+    HGDIOBJ old = SelectObject(mem, bmp);
+    BitBlt(mem, 0, 0, w, h, scr, r.left, r.top, SRCCOPY);
+    SelectObject(mem, old);
+    const DWORD stride = ((w * 3 + 3) & ~3), size = stride * h;
+    BITMAPFILEHEADER fh{0x4D42, static_cast<DWORD>(sizeof fh + sizeof bi.bmiHeader + size), 0, 0, sizeof fh + sizeof bi.bmiHeader};
+    if (FILE* f = _wfopen(path, L"wb")) {
+        fwrite(&fh, sizeof fh, 1, f);
+        fwrite(&bi.bmiHeader, sizeof bi.bmiHeader, 1, f);
+        fwrite(bits, size, 1, f);
+        fclose(f);
+    }
+    DeleteObject(bmp);
+    DeleteDC(mem);
+    ReleaseDC(nullptr, scr);
+}
+
+// Select all, then type: the selection must disappear as soon as typing starts (not only at commit).
+static void expect_select_type(const char* name, const char* before, const char* typed, const wchar_t* want,
+                               const wchar_t* shot) {
+    SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+    Sleep(100);
+    type(before);
+    chord(VK_CONTROL, 'A');
+    type(typed);
+    Sleep(300);
+    std::wstring mid = text();
+    snap_bmp((std::wstring(shot) + L"_mid.bmp").c_str());
+    key(VK_END);
+    Sleep(300);
+    std::wstring got = text();
+    snap_bmp((std::wstring(shot) + L"_end.bmp").c_str());
+    const bool ok = got == want;
+    ok ? ++g_pass : ++g_fail;
+    std::printf("%s %-28s mid=\"%s\" want=\"%s\" got=\"%s\"\n", ok ? "PASS" : "FAIL", name, wide_to_utf8(mid).c_str(),
+                wide_to_utf8(want).c_str(), wide_to_utf8(got).c_str());
+}
+
 static void clear() {
     SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
     Sleep(100);
@@ -233,6 +280,18 @@ int wmain(int argc, wchar_t** argv) {
         expect("vni enter forwarded", "vie6t5\nnam", L"việt\r\nnam");
         expect("vni no leading digit", "1a", L"1a");
         expect("vni anti double", "na2y lo64i tie6ng1 vie6t5", L"này lỗi tiếng việt");
+        std::printf("\nE2E %S: %d passed, %d failed\n", argv[1], g_pass, g_fail);
+        SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+        PostMessageW(g_np, WM_CLOSE, 0, 0);
+        Sleep(500);
+        TerminateProcess(pi.hProcess, 0);
+        mgr->Release();
+        return g_fail ? 1 : 0;
+    }
+    if (argc > 3 && std::wstring(argv[2]) == L"--select") {  // argv[3] = folder for screenshots
+        const std::wstring dir = argv[3];
+        expect_select_type("select committed, type", "xin chaof ", "tieengs", L"tiếng", (dir + L"\\a").c_str());
+        expect_select_type("select composing, type", "25251325", "tieengs", L"tiếng", (dir + L"\\b").c_str());
         std::printf("\nE2E %S: %d passed, %d failed\n", argv[1], g_pass, g_fail);
         SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
         PostMessageW(g_np, WM_CLOSE, 0, 0);

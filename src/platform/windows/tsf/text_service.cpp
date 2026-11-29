@@ -641,6 +641,18 @@ void TextService::insert_char(ITfContext* pic, char32_t ch) {
     ++doc_revision_;
 }
 
+// Typing over a selection in a legacy EDIT control (Notepad via CUAS): CUAS keeps the selected text on
+// screen in front of the composition until it is committed. Delete the selection first, as the app
+// itself would for a typed character. Plain EDIT only; TSF-native controls replace the selection.
+static void clear_legacy_edit_selection() {
+    HWND f = GetFocus();
+    wchar_t cls[16] = {};
+    if (!f || !GetClassNameW(f, cls, 16) || _wcsicmp(cls, L"Edit") != 0) return;
+    DWORD a = 0, b = 0;
+    SendMessageW(f, EM_GETSEL, reinterpret_cast<WPARAM>(&a), reinterpret_cast<LPARAM>(&b));
+    if (a != b) SendMessageW(f, WM_CLEAR, 0, 0);
+}
+
 bool TextService::decide(ITfContext* pic, const KeyInfo& k) {
     const bool active = snap_ && broker_running_bit_ && !excluded_ && !sensitive_;
     const bool fix_layout = k.cls == KeyClass::Text && !sensitive_ && vietnamese_layout();
@@ -710,6 +722,7 @@ STDMETHODIMP TextService::OnKeyDown(ITfContext* pic, WPARAM vk, LPARAM lp, BOOL*
         *eaten = TRUE;
         return S_OK;
     }
+    if (!composition_ && k.cls == KeyClass::Text) clear_legacy_edit_selection();  // before the engine sees the key
     EditPlan plan = engine_.prepare(make_event(k, pic), view);
     if (k.cls == KeyClass::Enter || k.cls == KeyClass::Tab) {
         if (plan.disposition == Disposition::Consume) run_plan(pic, std::move(plan), /*strip_boundary=*/true);

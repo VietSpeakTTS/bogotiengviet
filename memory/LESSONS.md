@@ -16,6 +16,11 @@ Kinh nghiệm kỹ thuật đáng giữ. Liên quan: [[BUGS]]
 - Trước khi điều tra lỗi TIP: kiểm tra DLL nào đang đăng ký (`reg query HKCR\CLSID\{4581DF4B-...}\InprocServer32`) — dev_register có thể đã đè bản cài.
 - Phím tổ hợp trong E2E phải gửi theo nhịp người (giữ modifier), nếu không sẽ ra lỗi giả do `reinject` đến sau khi Ctrl đã nhả.
 
+- Test TIP phải kiểm cả **lúc đang soạn** (đọc text + chụp màn hình), không chỉ kết quả sau khi chốt — lỗi hiển thị CUAS chỉ thấy ở giữa chừng.
+- CUAS (Notepad/EDIT) bỏ qua sửa đổi TSF ngoài composition; muốn tác động ngay thì gửi message trực tiếp cho control (TIP chạy cùng thread UI).
+- Thay DLL TIP đang bị nạp mà không cần admin: đổi tên file cũ trong thư mục stage rồi chép file mới (đăng ký vẫn trỏ cùng đường dẫn; app mở mới nạp bản mới).
+- Khi một ca cũ ra kết quả lạ: chạy A/B với DLL trước khi sửa trước khi kết luận là hồi quy.
+
 ## Phát hành
 - Ghi biến thể vào tên artifact (`-CPP` / `-Rust`) để không nhầm bản phát hành.
 - Log chẩn đoán trong TIP phải opt-in và không chứa ký tự gõ.

@@ -15,6 +15,9 @@ Theo Keep a Changelog. Chỉ ghi thay đổi mà người dùng/nhà phát tri�
 - Website: link mã nguồn GitHub (11 ngôn ngữ).
 - Benchmark độ trễ phím lõi Rust.
 
+### Sửa lỗi
+- Notepad: bôi đen rồi gõ, chữ cũ không còn hiện phía trước chữ đang gõ (TIP C++).
+
 ### Thay đổi
 - `package.ps1` mặc định đóng gói TIP C++; bộ cài đổi tên thành `EnKey-Setup-CPP-1.0.0-x64.exe` / `EnKey-Setup-Rust-1.0.0-x64.exe`.
 

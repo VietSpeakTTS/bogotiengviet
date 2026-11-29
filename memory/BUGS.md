@@ -36,6 +36,13 @@ Tìm nhanh: `grep -n "^## \|Trạng thái" memory/BUGS.md`. Liên quan: [[TASKS]
 - **Phát hiện kèm:** máy dev đang đăng ký TIP Rust debug (`stage\rustdbg`), không phải C++ của bộ cài — đăng ký đè lúc 2026-11-28 19:33.
 - **Test:** `bgtv_tsf_e2e.exe notepad.exe --ctrl` (ca `ctrl+a then type`, `ctrl+a then type digit`).
 
+## BUG-5
+- **Trạng thái:** đã sửa (C++) 2026-11-29 · Rust chưa sửa
+- **Triệu chứng:** Notepad: bôi đen (Ctrl+A) rồi gõ → chữ cũ vẫn hiện, còn bôi xanh, phía trước chữ đang soạn; chỉ mất khi chốt từ.
+- **Nguyên nhân:** ô EDIT kiểu cũ qua CUAS hiển thị composition cạnh vùng chọn, chỉ thay vùng chọn khi có result string. `ITfRange::SetText("")` lên vùng chọn trước StartComposition **không có tác dụng** dưới CUAS (đã thử).
+- **Khắc phục:** `clear_legacy_edit_selection()` trong `text_service.cpp`: trước khi soạn phím chữ đầu tiên, nếu focus là class `Edit` và EM_GETSEL có vùng chọn → `WM_CLEAR`. Chỉ áp cho `Edit`.
+- **Kiểm chứng:** `bgtv_tsf_e2e.exe notepad.exe --select <thư mục ảnh>` 2/2 (mid="" + ảnh chụp); hồi quy Notepad x64 47/48, x86 47/48, `--ctrl` 10/10. Ca sai duy nhất là [[BUGS#BUG-2]], sai y hệt với DLL trước khi sửa (A/B).
+
 ## Đã sửa trước 2026-11-29
 Chi tiết `docs/TEST_REPORT.md`.
 - Seed bị ghi đè (`REOPEN-VERIFIED`).
