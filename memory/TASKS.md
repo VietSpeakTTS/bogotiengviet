@@ -2,7 +2,7 @@
 type: tasks
 tags: [enkey, memory, tasks]
 aliases: [Nhiệm vụ]
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 # TASKS
 
@@ -14,7 +14,7 @@ Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 - [ ] Đưa bộ cài lên nơi tải (website / GitHub Release).
 - [ ] Gỡ cài: hẹn xóa DLL TIP cũ đang bị khóa khi khởi động lại (`RestartReplace`), để không sót thư mục trong Program Files.
 - [ ] Nâng cấp im lặng (/VERYSILENT): mở lại `enkey.exe` nếu trước đó đang chạy (hiện bộ gõ tắt tới khi người dùng tự mở app).
-- [ ] Port các bản sửa BUG-5/6/2 sang TIP Rust.
+- [ ] E2E bản port Rust của BUG-2/5/6/8/9 (`dev_register.ps1 -Source rust`, rồi `--select`, WinForms `--select`, `--grid`).
 - [ ] Kiểm thử chuột/bôi đen trên app khác dùng ô Edit kiểu cũ (hộp thoại Windows, app Win32 cũ).
 - [ ] Ca Ctrl+A bấm tức thời ([[BUGS#BUG-4]]) — sửa `reinject` gửi kèm modifier.
 - [ ] Sửa [[BUGS#BUG-1]] (TIP Rust trong cmd.exe): bật `BGTV_DEBUG`, đọc log, sửa, E2E lại cả cmd → mới cân nhắc ship Rust.
@@ -28,6 +28,7 @@ Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 - [ ] Chủ dự án quyết định repo GitHub public hay private (hiện đang public).
 
 ## Xong
+- [x] 2026-11-30 Port bản sửa BUG-2/5/6/8/9 sang TIP Rust (build x64/x86 OK, unit 29/29; chưa E2E).
 - [x] 2026-11-29 Sửa WinForms/PropertyGrid (mRemoteNG) — người dùng xác nhận; đóng gói lại bộ cài; push.
 - [x] 2026-11-29 Đóng gói bộ cài C++ có bản sửa BUG-2/5/6; push.
 - [x] 2026-11-29 Bộ nhớ dài hạn `memory/` + quy tắc `CLAUDE.md`.

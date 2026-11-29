@@ -22,10 +22,12 @@ use windows::Win32::System::Com::CoTaskMemFree;
 use windows::Win32::System::LibraryLoader::{GetModuleFileNameW, GetModuleHandleW, GetProcAddress};
 use windows::Win32::System::Threading::{GetCurrentThreadId, OpenMutexW, SYNCHRONIZATION_SYNCHRONIZE};
 use windows::Win32::System::Variant::{VariantClear, VARIANT, VT_I4, VT_UNKNOWN};
-use windows::Win32::UI::Input::Ime::{ImmGetCompositionStringW, ImmGetContext, ImmReleaseContext, GCS_COMPSTR};
+use windows::Win32::UI::Input::Ime::{
+    ImmGetCompositionStringW, ImmGetContext, ImmNotifyIME, ImmReleaseContext, CPS_COMPLETE, GCS_COMPSTR, NI_COMPOSITIONSTR,
+};
 use windows::Win32::UI::Input::KeyboardAndMouse::{
-    GetFocus, SendInput, INPUT, INPUT_0, INPUT_KEYBOARD, KEYBDINPUT, KEYBD_EVENT_FLAGS, KEYEVENTF_EXTENDEDKEY, KEYEVENTF_KEYUP,
-    VIRTUAL_KEY,
+    GetAsyncKeyState, GetFocus, SendInput, INPUT, INPUT_0, INPUT_KEYBOARD, INPUT_MOUSE, KEYBDINPUT, KEYBD_EVENT_FLAGS,
+    KEYEVENTF_EXTENDEDKEY, KEYEVENTF_KEYUP, MOUSEEVENTF_LEFTDOWN, MOUSEEVENTF_LEFTUP, MOUSEINPUT, VIRTUAL_KEY, VK_LBUTTON, VK_RBUTTON,
 };
 use windows::Win32::UI::TextServices::{
     ITfCompartment, ITfCompartmentEventSink, ITfCompartmentEventSink_Impl, ITfCompartmentMgr, ITfComposition, ITfCompositionSink,
@@ -38,7 +40,8 @@ use windows::Win32::UI::TextServices::{
     TF_INVALID_COOKIE, TF_SELECTION, TF_SELECTIONSTYLE, TF_TF_MOVESTART,
 };
 use windows::Win32::UI::WindowsAndMessaging::{
-    CallNextHookEx, GetMessageExtraInfo, SetWindowsHookExW, UnhookWindowsHookEx, HC_ACTION, HHOOK, MOUSEHOOKSTRUCT, WH_MOUSE,
+    CallNextHookEx, GetAncestor, GetClassNameW, GetMessageExtraInfo, GetSystemMetrics, GetWindowThreadProcessId, RealGetWindowClassW,
+    SendMessageW, SetWindowsHookExW, UnhookWindowsHookEx, GA_ROOT, HC_ACTION, HHOOK, MOUSEHOOKSTRUCT, SM_SWAPBUTTON, WH_MOUSE,
     WM_LBUTTONDBLCLK, WM_LBUTTONDOWN, WM_MBUTTONDOWN, WM_NCLBUTTONDOWN, WM_NCMBUTTONDOWN, WM_NCRBUTTONDOWN, WM_RBUTTONDOWN,
 };
 
@@ -159,9 +162,8 @@ unsafe extern "system" fn mouse_proc(code: i32, wp: WPARAM, lp: LPARAM) -> LRESU
                 let client_click = matches!(msg, WM_LBUTTONDOWN | WM_RBUTTONDOWN | WM_MBUTTONDOWN | WM_LBUTTONDBLCLK);
                 if !mh.is_null() {
                     let (hwnd, pt) = unsafe { ((*mh).hwnd, (*mh).pt) };
-                    let target = if client_click { Some(hwnd) } else { None };
                     // SAFETY: the owner removes the hook (and this pointer) in Deactivate.
-                    let swallowed = crate::guard(false, || unsafe { (*owner).commit_before_mouse(target, msg, pt) });
+                    let swallowed = crate::guard(false, || unsafe { (*owner).commit_before_mouse(hwnd, client_click, msg, pt) });
                     if swallowed {
                         return LRESULT(1); // swallowed: replayed after the composition is committed
                     }
@@ -172,6 +174,45 @@ unsafe extern "system" fn mouse_proc(code: i32, wp: WPARAM, lp: LPARAM) -> LRESU
     }
     let hook = MOUSE_HOOK.with(|h| h.get());
     unsafe { CallNextHookEx(hook, code, wp, lp) }
+}
+
+const EM_GETSEL: u32 = 0x00B0;
+const WM_CLEAR: u32 = 0x0303;
+
+/// A plain EDIT control, including superclassed ones (WinForms TextBox "WindowsForms10.EDIT...",
+/// Delphi TEdit...). RealGetWindowClass does not report "Edit" for WinForms, so also match the name.
+fn is_legacy_edit(h: HWND) -> bool {
+    if h.is_invalid() {
+        return false;
+    }
+    let mut buf = [0u16; 64];
+    let n = unsafe { RealGetWindowClassW(h, &mut buf) } as usize;
+    if n > 0 && String::from_utf16_lossy(&buf[..n.min(64)]).eq_ignore_ascii_case("Edit") {
+        return true;
+    }
+    let n = unsafe { GetClassNameW(h, &mut buf) } as usize;
+    if n == 0 {
+        return false;
+    }
+    let cls = String::from_utf16_lossy(&buf[..n.min(64)]);
+    cls.eq_ignore_ascii_case("Edit") || cls.contains(".EDIT.")
+}
+
+/// Typing over a selection in a legacy EDIT control (Notepad/WinForms via CUAS): CUAS keeps the
+/// selected text on screen in front of the composition until commit. Delete the selection first, as
+/// the app itself would for a typed character. TSF-native controls replace the selection themselves.
+fn clear_legacy_edit_selection() {
+    let f = unsafe { GetFocus() };
+    if !is_legacy_edit(f) {
+        return;
+    }
+    let (mut a, mut b) = (0u32, 0u32);
+    unsafe {
+        SendMessageW(f, EM_GETSEL, Some(WPARAM(&mut a as *mut u32 as usize)), Some(LPARAM(&mut b as *mut u32 as isize)));
+        if a != b {
+            SendMessageW(f, WM_CLEAR, None, None);
+        }
+    }
 }
 
 // ---- the text service ---------------------------------------------------------------------------
@@ -813,6 +854,9 @@ impl TextService_Impl {
             }
             return true;
         }
+        if !self.has_comp() && k.cls == KeyClass::Text {
+            clear_legacy_edit_selection(); // before the engine sees the key
+        }
         let ev = self.make_event(&k);
         let plan = {
             let macros = self.macros.borrow().clone();
@@ -893,15 +937,15 @@ impl TextService_Impl {
         MOUSE_OWNER.with(|o| o.set(std::ptr::null()));
     }
 
-    /// true: click swallowed and replayed later (never, as in the C++).
-    pub fn commit_before_mouse(&self, hwnd: Option<HWND>, _msg: u32, _pt: POINT) -> bool {
+    /// true: click swallowed and replayed after the composition is committed.
+    pub fn commit_before_mouse(&self, hwnd: HWND, client: bool, msg: u32, _pt: POINT) -> bool {
         let Some(ctx) = self.sink_ctx() else { return false };
         if !self.has_comp() {
             return false;
         }
         let mut legacy = false;
+        let focus = unsafe { GetFocus() };
         unsafe {
-            let focus = GetFocus();
             if !focus.is_invalid() {
                 let himc = ImmGetContext(focus);
                 if !himc.is_invalid() {
@@ -910,9 +954,44 @@ impl TextService_Impl {
                 }
             }
         }
-        if legacy || hwnd.is_none() {
-            // Legacy IMM windows (EDIT/Notepad via CUAS): every way of ending the composition from a
-            // mouse hook was measured to lose or misplace text there, so the click is left untouched.
+        let legacy_edit = legacy && is_legacy_edit(focus);
+        // Left press on the EDIT itself, or on the composition window CUAS draws over it (same thread,
+        // not the app frame): the user clicked or started dragging on the word being typed.
+        let on_edit = msg == WM_LBUTTONDOWN && hwnd == focus;
+        let on_comp_window = (msg == WM_LBUTTONDOWN || msg == WM_NCLBUTTONDOWN)
+            && !hwnd.is_invalid()
+            && hwnd != focus
+            && hwnd != unsafe { GetAncestor(focus, GA_ROOT) }
+            && unsafe { GetWindowThreadProcessId(hwnd, None) } == unsafe { GetCurrentThreadId() };
+        if legacy_edit && (on_edit || on_comp_window) {
+            // Swallow the press, commit the word through IMM (CUAS completes it synchronously and hands
+            // the result string to the EDIT), then replay the press so it lands on the committed text.
+            unsafe {
+                let himc = ImmGetContext(focus);
+                if !himc.is_invalid() {
+                    let _ = ImmNotifyIME(himc, NI_COMPOSITIONSTR, CPS_COMPLETE, 0);
+                    let _ = ImmReleaseContext(focus, himc);
+                }
+            }
+            if self.has_comp() {
+                self.release_token(Some(&ctx));
+            }
+            self.engine.borrow_mut().reset();
+            self.bump_revision();
+            let mk = |f| INPUT {
+                r#type: INPUT_MOUSE,
+                Anonymous: INPUT_0 { mi: MOUSEINPUT { dwFlags: f, dwExtraInfo: INJECTED_MARKER, ..Default::default() } },
+            };
+            let btn = if unsafe { GetSystemMetrics(SM_SWAPBUTTON) } != 0 { VK_RBUTTON } else { VK_LBUTTON };
+            let still_down = (unsafe { GetAsyncKeyState(btn.0 as i32) } as u16 & 0x8000) != 0;
+            let input = [mk(MOUSEEVENTF_LEFTDOWN), mk(MOUSEEVENTF_LEFTUP)];
+            // a quick click already released: replay its release too
+            unsafe { SendInput(if still_down { &input[..1] } else { &input[..] }, std::mem::size_of::<INPUT>() as i32) };
+            return true;
+        }
+        if legacy || !client || hwnd.is_invalid() {
+            // Other legacy IMM windows: ending the composition from a mouse hook was measured to lose
+            // or misplace text there, so the click is left untouched.
             return false;
         }
         self.release_token(Some(&ctx)); // TSF-native apps: end the composition where it is, as displayed
@@ -1040,6 +1119,7 @@ impl TextService_Impl {
             plan.adapter_inserts_boundary = false;
         }
         let mut rc = RECT::default();
+        let had_composition = self.has_comp();
         let (hr, hrs) = match pic {
             Some(pic) => {
                 self.in_own_session.set(true);
@@ -1055,6 +1135,14 @@ impl TextService_Impl {
         dlog!("run_plan edit={:?} hr=0x{:08X} hrs=0x{:08X}", plan.edit, hr.0 as u32, hrs.0 as u32);
         if ok {
             self.bump_revision();
+        }
+        let me = self as *const TextService_Impl;
+        if !had_composition && self.has_comp() && MOUSE_HOOK.with(|h| h.get()).is_some() && MOUSE_OWNER.with(|o| o.get()) == me {
+            // A word starts composing: put our mouse hook first in the chain. Controls such as the
+            // WinForms PropertyGrid install their own thread mouse hook when editing starts and commit
+            // the cell on an outside click; without this they would read the field before the commit.
+            self.remove_mouse_hook();
+            self.install_mouse_hook();
         }
         let rcpt = ApplyReceipt {
             plan_id: plan.plan_id,

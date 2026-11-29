@@ -2,7 +2,7 @@
 type: progress
 tags: [enkey, memory, progress]
 aliases: [Tiến độ]
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 # PROGRESS
 
@@ -12,6 +12,9 @@ Trạng thái hiện tại ở trên, nhật ký phiên ở dưới (mới nhấ
 - Bản phát hành: Én Key 1.0.0, TIP C++ (x64 + x86), bộ cài Inno Setup, chưa ký số.
 - TIP Rust: có trong repo, chưa ship ([[BUGS#BUG-1]]).
 - Test gần nhất (`docs/TEST_REPORT.md`): golden 215/215 (x64, x86); corpus 120/120; SQLite 24/24; speech 19/19; TSF E2E Notepad x64/x86 17/17; cài/nâng cấp/gỡ PASS; core p95 7,9 µs/phím.
+
+## 2026-11-30
+- Port bản sửa BUG-2/5/6/8/9 sang TIP Rust (`rust/bgtv-tsf/src/text_service.rs`: `is_legacy_edit`, `clear_legacy_edit_selection`, `commit_before_mouse` chốt bằng IMM + gửi lại cú nhấn, cài lại hook chuột khi bắt đầu composition). Build x64/x86 sạch, unit 29/29. **Chưa E2E**; bộ cài vẫn dùng C++ ([[DECISIONS#D-USR-14]]).
 
 ## 2026-11-29
 - Người dùng xác nhận mRemoteNG đã hết lỗi ([[BUGS#BUG-9]]). Đóng gói lại `dist/EnKey-Setup-CPP-1.0.0-x64.exe` (3.226.776 byte, SHA-256 `a6b68dbf…`) có bản sửa BUG-2/5/6/8/9: ctest 5/5, golden 253/253, PE OK; DLL x64 trùng hash bản người dùng đã thử. Đã push.

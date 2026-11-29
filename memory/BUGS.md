@@ -2,7 +2,7 @@
 type: bugs
 tags: [enkey, memory, bugs]
 aliases: [Lỗi]
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 # BUGS
 
@@ -16,7 +16,7 @@ Tìm nhanh: `grep -n "^## \|Trạng thái" memory/BUGS.md`. Liên quan: [[TASKS]
 - **Khắc phục:** tạm ship TIP C++ ([[DECISIONS#D-USR-14]]); đã có log chẩn đoán ([[DECISIONS#D-USR-15]]).
 
 ## BUG-2
-- **Trạng thái:** đã sửa (C++) 2026-11-29 cùng [[BUGS#BUG-6]] · Rust chưa sửa
+- **Trạng thái:** đã sửa (C++) 2026-11-29 cùng [[BUGS#BUG-6]] · Rust: đã port 2026-11-30, chưa E2E
 - **Triệu chứng:** click chuột khi đang soạn từ → 1 ca E2E Notepad lỗi (37/38), cả C++ và Rust.
 
 ## BUG-3
@@ -37,14 +37,14 @@ Tìm nhanh: `grep -n "^## \|Trạng thái" memory/BUGS.md`. Liên quan: [[TASKS]
 - **Test:** `bgtv_tsf_e2e.exe notepad.exe --ctrl` (ca `ctrl+a then type`, `ctrl+a then type digit`).
 
 ## BUG-5
-- **Trạng thái:** đã sửa (C++) 2026-11-29 · Rust chưa sửa
+- **Trạng thái:** đã sửa (C++) 2026-11-29 · Rust: đã port 2026-11-30, chưa E2E
 - **Triệu chứng:** Notepad: bôi đen (Ctrl+A) rồi gõ → chữ cũ vẫn hiện, còn bôi xanh, phía trước chữ đang soạn; chỉ mất khi chốt từ.
 - **Nguyên nhân:** ô EDIT kiểu cũ qua CUAS hiển thị composition cạnh vùng chọn, chỉ thay vùng chọn khi có result string. `ITfRange::SetText("")` lên vùng chọn trước StartComposition **không có tác dụng** dưới CUAS (đã thử).
 - **Khắc phục:** `clear_legacy_edit_selection()` trong `text_service.cpp`: trước khi soạn phím chữ đầu tiên, nếu focus là class `Edit` và EM_GETSEL có vùng chọn → `WM_CLEAR`. Chỉ áp cho `Edit`.
 - **Kiểm chứng:** `bgtv_tsf_e2e.exe notepad.exe --select <thư mục ảnh>` 2/2 (mid="" + ảnh chụp); hồi quy Notepad x64 47/48, x86 47/48, `--ctrl` 10/10. Ca sai duy nhất là [[BUGS#BUG-2]], sai y hệt với DLL trước khi sửa (A/B).
 
 ## BUG-6
-- **Trạng thái:** đã sửa (C++) 2026-11-29 · Rust chưa sửa
+- **Trạng thái:** đã sửa (C++) 2026-11-29 · Rust: đã port 2026-11-30, chưa E2E
 - **Triệu chứng:** Notepad, đang soạn dở (`xin chaof`) rồi kéo chuột bôi đen → chỉ chọn được `xin `, gõ tiếp thì `chào` thành `chaoftieengs` (chữ nhảy).
 - **Nguyên nhân:** (1) với EDIT kiểu cũ, hook chuột cố ý không chốt từ → token cũ sống tiếp; (2) chốt từ bằng `EndComposition` (TSF) từ trong hook làm mất chữ vì CUAS chốt chậm hơn cú click gửi lại; (3) nhấn ngay lên chữ đang soạn là nhấn vào cửa sổ composition riêng của CUAS (`WM_NCLBUTTONDOWN`, hwnd khác focus).
 - **Khắc phục:** `commit_before_mouse` — với focus là class `Edit` đang soạn: chuột trái trên Edit hoặc trên cửa sổ composition (cùng thread, không phải khung app) → nuốt cú nhấn, `ImmNotifyIME(NI_COMPOSITIONSTR, CPS_COMPLETE)` (CUAS chốt đồng bộ), `release_token`, reset engine, gửi lại cú nhấn bằng SendInput (kèm cả nhả nếu nút đã nhả).
@@ -57,7 +57,7 @@ Tìm nhanh: `grep -n "^## \|Trạng thái" memory/BUGS.md`. Liên quan: [[TASKS]
 - **Khắc phục:** test đợi tới khi việc thử lại kết thúc (tối đa 10 s) và in thời gian thực tế. 175/175.
 
 ## BUG-8
-- **Trạng thái:** đã sửa phần lớn (C++) 2026-11-29 · còn 1 ca hạn chế
+- **Trạng thái:** đã sửa phần lớn (C++) 2026-11-29 · còn 1 ca hạn chế · Rust: đã port 2026-11-30, chưa E2E
 - **Triệu chứng:** mRemoteNG (WinForms), ô Hostname/IP: gõ dở rồi bấm/kéo chuột → chữ nhảy (`chào` → `chaoftieengs`), giống [[BUGS#BUG-6]].
 - **Nguyên nhân:** bản sửa BUG-5/6 chỉ nhận class `Edit`; TextBox WinForms là `WindowsForms10.EDIT.app…` và `RealGetWindowClassW` **không** trả về `Edit` cho nó.
 - **Khắc phục:** `is_legacy_edit()` — RealGetWindowClass == `Edit` hoặc tên lớp `Edit` / chứa `.EDIT.`.
@@ -66,7 +66,7 @@ Tìm nhanh: `grep -n "^## \|Trạng thái" memory/BUGS.md`. Liên quan: [[TASKS]
 - **Còn lại:** WinForms, đang soạn rồi nhấn **thẳng lên chữ đang soạn**: cú nhấn không qua hook WH_MOUSE của thread (log xác nhận) → chưa chốt được. Cần hook toàn hệ thống — chưa làm.
 
 ## BUG-9
-- **Trạng thái:** đã sửa (C++) 2026-11-29
+- **Trạng thái:** đã sửa (C++) 2026-11-29 · Rust: đã port 2026-11-30, chưa E2E
 - **Triệu chứng:** mRemoteNG, ô Hostname/IP (PropertyGrid): gõ `192.168.1.1` **không Space** rồi bấm ra ngoài → chữ nhảy; có Space thì không sao.
 - **Nguyên nhân:** PropertyGrid cài hook WH_MOUSE riêng khi bắt đầu sửa ô (sau hook của TIP) → được gọi trước, lưu giá trị khi số cuối còn đang soạn (`…168.1.`), rồi số đó mới được chèn sau.
 - **Khắc phục:** `run_plan`: khi bắt đầu một composition mới, gỡ và cài lại hook chuột của TIP để đứng đầu chuỗi hook.
