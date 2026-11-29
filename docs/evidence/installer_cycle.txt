@@ -1,11 +1,14 @@
-OS build: 19042  Setup SHA256: 8c1278bed238f1a25c39a068ccf90bf88699b49fcf85f839ae209265d272fbdf
+OS build: 19042  Setup SHA256: 4abbe8c26eec36a9257158846af24372315d609465296f8b7759430d1d36d0fb
 other TIPs before: 21
 install #1 exit=0
 [after install #1] COM x64=True COM x86=True CTF x64=True CTF x86=True PF=True PF86=True
-  x64 InprocServer32 = C:\Program Files\BoGoTiengViet\tip\1.0.0.2611280235\x64\bgtv_tsf.dll
-  x86 InprocServer32 = C:\Program Files (x86)\BoGoTiengViet\tip\1.0.0.2611280235\x86\bgtv_tsf.dll
+  x64 InprocServer32 = C:\Program Files\BoGoTiengViet\tip\1.0.0.2611292301\x64\bgtv_tsf.dll
+  x86 InprocServer32 = C:\Program Files (x86)\BoGoTiengViet\tip\1.0.0.2611292301\x86\bgtv_tsf.dll
+  TIP SHA256 = d40f0711c43f342c51d45d3813f17cf22175b234d180e83c5943ac9e8e83f23e  C:\Program Files\BoGoTiengViet\tip\1.0.0.2611292301\x64\bgtv_tsf.dll
+  TIP SHA256 = 3c58fe472b51872f8d070913057b736fe4cc86e6b051912bbc15f6392101f6e3  C:\Program Files (x86)\BoGoTiengViet\tip\1.0.0.2611292301\x86\bgtv_tsf.dll
+  enkey.exe running after install: False
 uninstall exit=0
-[after uninstall] COM x64=False COM x86=False CTF x64=False CTF x86=False PF=False PF86=False
+[after uninstall] COM x64=False COM x86=False CTF x64=False CTF x86=False PF=True PF86=False
   user DB kept after uninstall: True
   other TIPs after uninstall: 20 (ours removed => before-1 expected)
 install #2 exit=0

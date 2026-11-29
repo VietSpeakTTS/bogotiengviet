@@ -9,7 +9,9 @@ updated: 2026-11-29
 Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 
 ## Đang mở
-- [ ] Chu trình cài/nâng cấp/gỡ bằng bộ cài mới (chưa chạy) và đưa bộ cài lên nơi tải (website / GitHub Release).
+- [ ] Đưa bộ cài lên nơi tải (website / GitHub Release).
+- [ ] Gỡ cài: hẹn xóa DLL TIP cũ đang bị khóa khi khởi động lại (`RestartReplace`), để không sót thư mục trong Program Files.
+- [ ] Nâng cấp im lặng (/VERYSILENT): mở lại `enkey.exe` nếu trước đó đang chạy (hiện bộ gõ tắt tới khi người dùng tự mở app).
 - [ ] Port các bản sửa BUG-5/6/2 sang TIP Rust.
 - [ ] Kiểm thử chuột/bôi đen trên app khác dùng ô Edit kiểu cũ (hộp thoại Windows, app Win32 cũ).
 - [ ] Ca Ctrl+A bấm tức thời ([[BUGS#BUG-4]]) — sửa `reinject` gửi kèm modifier.

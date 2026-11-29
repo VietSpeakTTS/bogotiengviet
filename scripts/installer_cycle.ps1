@@ -25,6 +25,11 @@ $p = Start-Process $setup -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTAR
 Write-CycleLog "install #1 exit=$($p.ExitCode)"; State 'after install #1'
 Write-CycleLog ("  x64 InprocServer32 = " + (Get-ItemProperty "Registry::HKLM\SOFTWARE\Classes\CLSID\$clsid\InprocServer32").'(default)')
 Write-CycleLog ("  x86 InprocServer32 = " + (Get-ItemProperty "Registry::HKLM\SOFTWARE\WOW6432Node\Classes\CLSID\$clsid\InprocServer32").'(default)')
+foreach ($k in "HKLM\SOFTWARE\Classes\CLSID\$clsid\InprocServer32", "HKLM\SOFTWARE\WOW6432Node\Classes\CLSID\$clsid\InprocServer32") {
+    $dll = (Get-ItemProperty "Registry::$k").'(default)'
+    if ($dll -and (Test-Path $dll)) { Write-CycleLog ("  TIP SHA256 = " + (Get-FileHash $dll -Algorithm SHA256).Hash.ToLower() + "  $dll") }
+}
+Write-CycleLog "  enkey.exe running after install: $([bool](Get-Process enkey -ErrorAction SilentlyContinue))"
 $p = Start-Process 'C:\Program Files\BoGoTiengViet\unins000.exe' -ArgumentList '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -Wait -PassThru
 Start-Sleep 2
 Write-CycleLog "uninstall exit=$($p.ExitCode)"; State 'after uninstall'

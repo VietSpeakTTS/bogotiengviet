@@ -25,6 +25,8 @@ Kinh nghiệm kỹ thuật đáng giữ. Liên quan: [[BUGS]]
 - CUAS vẽ chữ đang soạn trên cửa sổ composition riêng: click lên chữ đó ra `WM_NCLBUTTONDOWN` với hwnd khác focus.
 - Trong E2E, chữ đang soạn chưa có trong bộ đệm Edit: tính tọa độ bằng độ rộng ô chữ, đừng dùng EM_POSFROMCHAR cho phần đang soạn.
 
+- E2E dùng bàn phím/chuột thật: báo người dùng trước và chỉ chạy bộ test cần thiết (1–2 lần); người dùng gõ phím giữa chừng làm test sai.
+
 ## Phát hành
 - Ghi biến thể vào tên artifact (`-CPP` / `-Rust`) để không nhầm bản phát hành.
 - Log chẩn đoán trong TIP phải opt-in và không chứa ký tự gõ.
