@@ -9,12 +9,12 @@ updated: 2026-11-29
 Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 
 ## Đang mở
-- [ ] Đóng gói bộ cài C++ mới có bản sửa [[BUGS#BUG-5]].
-- [ ] Port bản sửa [[BUGS#BUG-5]] sang TIP Rust.
+- [ ] Đóng gói bộ cài C++ mới có bản sửa [[BUGS#BUG-5]], [[BUGS#BUG-6]], [[BUGS#BUG-2]].
+- [ ] Port các bản sửa BUG-5/6/2 sang TIP Rust.
+- [ ] Kiểm thử chuột/bôi đen trên app khác dùng ô Edit kiểu cũ (hộp thoại Windows, app Win32 cũ).
 - [ ] Ca Ctrl+A bấm tức thời ([[BUGS#BUG-4]]) — sửa `reinject` gửi kèm modifier.
 - [ ] Sửa [[BUGS#BUG-1]] (TIP Rust trong cmd.exe): bật `BGTV_DEBUG`, đọc log, sửa, E2E lại cả cmd → mới cân nhắc ship Rust.
 - [ ] Sửa [[BUGS#BUG-3]] (SHA256SUMS trong `package.ps1`).
-- [ ] Sửa [[BUGS#BUG-2]] (click chuột khi đang soạn từ).
 - [ ] Tên + viết tắt dính liền: `HungfNV` → `HùngNV`.
 - [ ] Dịch tooltip nút VI/EN của TSF trên thanh tác vụ.
 - [ ] Người bản ngữ duyệt 10 bản dịch (AI dịch).

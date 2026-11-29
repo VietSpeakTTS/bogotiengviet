@@ -81,7 +81,7 @@ public:
     bool vietnamese_on() const { return vn_enabled_; }
     void toggle_vietnamese();
     TfClientId client_id() const { return client_id_; }
-    bool commit_before_mouse(HWND hwnd, UINT msg, POINT pt);  // true: click swallowed and replayed later
+    bool commit_before_mouse(HWND hwnd, bool client, UINT msg, POINT pt);  // true: click swallowed and replayed later
 
 private:
     ~TextService();

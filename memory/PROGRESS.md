@@ -14,6 +14,7 @@ Trạng thái hiện tại ở trên, nhật ký phiên ở dưới (mới nhấ
 - Test gần nhất (`docs/TEST_REPORT.md`): golden 215/215 (x64, x86); corpus 120/120; SQLite 24/24; speech 19/19; TSF E2E Notepad x64/x86 17/17; cài/nâng cấp/gỡ PASS; core p95 7,9 µs/phím.
 
 ## 2026-11-29
+- Sửa [[BUGS#BUG-6]] (kéo chuột bôi đen khi đang soạn → chữ nhảy) và kéo theo [[BUGS#BUG-2]] trong TIP C++. E2E Notepad x64/x86 48/48, `--select` 6/6, `--ctrl` 10/10. Chưa đóng gói bộ cài mới.
 - Sửa [[BUGS#BUG-5]] (bôi đen rồi gõ: chữ cũ còn hiện) trong TIP C++; thêm E2E `--select` có chụp ảnh. Máy dev đang đăng ký `stage\cpp-fixselect` (C++ có bản sửa). Chưa đóng gói bộ cài mới.
 - Điều tra lỗi "Ctrl+A rồi chữ bị nhân đôi" ([[BUGS#BUG-4]]): máy dev đang dùng TIP Rust debug; đăng ký lại TIP C++ của bộ cài. Thêm ca E2E `--ctrl` (Ctrl+A/C/V). C++: 10/10 PASS với nhịp người thật.
 - Dựng bộ nhớ dài hạn `memory/` (8 file, tương thích Obsidian) + 10 quy tắc trong `CLAUDE.md` — [[DECISIONS#D-MEM-1]].

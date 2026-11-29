@@ -191,6 +191,69 @@ static void expect_select_type(const char* name, const char* before, const char*
                 wide_to_utf8(want).c_str(), wide_to_utf8(got).c_str());
 }
 
+// Client point of a character in the Edit control (index == length -> just after the last char).
+static POINT char_pos(int idx) {
+    // Text still composing is not in the Edit buffer, so positions come from the monospace cell width.
+    LRESULT r0 = SendMessageW(g_edit, EM_POSFROMCHAR, 0, 0), r1 = SendMessageW(g_edit, EM_POSFROMCHAR, 1, 0);
+    const int x0 = static_cast<short>(LOWORD(r0)), y0 = static_cast<short>(HIWORD(r0));
+    const int cw = std::max(4, static_cast<short>(LOWORD(r1)) - x0);
+    return POINT{x0 + idx * cw + 1, y0 + 8};
+}
+
+// Human-like mouse drag selection between two character positions.
+static void drag_select(int from, int to) {
+    POINT a = char_pos(from), b = char_pos(to < 0 ? 0 : to);
+    if (to < 0) {  // to the far right of the first line (covers text still composing)
+        RECT rc{};
+        GetClientRect(g_edit, &rc);
+        b.x = rc.right / 2;
+    }
+    ClientToScreen(g_edit, &a);
+    ClientToScreen(g_edit, &b);
+    SetCursorPos(a.x, a.y);
+    INPUT m{};
+    m.type = INPUT_MOUSE;
+    m.mi.dwFlags = MOUSEEVENTF_LEFTDOWN;
+    SendInput(1, &m, sizeof m);
+    Sleep(120);
+    for (int i = 1; i <= 8; ++i) {
+        SetCursorPos(a.x + (b.x - a.x) * i / 8, a.y);
+        Sleep(30);
+    }
+    m.mi.dwFlags = MOUSEEVENTF_LEFTUP;
+    SendInput(1, &m, sizeof m);
+    Sleep(400);
+}
+
+static void expect_drag(const char* name, const char* before, const wchar_t* kept, int from, int to, const char* typed, const wchar_t* want,
+                        const std::wstring& shot) {
+    SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
+    Sleep(100);
+    type(before);
+    drag_select(from, to);
+    std::wstring after_drag = text();
+    DWORD s0 = 0, s1 = 0;
+    SendMessageW(g_edit, EM_GETSEL, reinterpret_cast<WPARAM>(&s0), reinterpret_cast<LPARAM>(&s1));
+    snap_bmp((shot + L"_1drag.bmp").c_str());
+    type(typed);
+    Sleep(300);
+    std::wstring mid = text();
+    snap_bmp((shot + L"_2typing.bmp").c_str());
+    key(VK_END);
+    Sleep(300);
+    std::wstring got = text();
+    snap_bmp((shot + L"_3end.bmp").c_str());
+    // The drag must keep the word that was composing (committed, nothing lost), and the typed word
+    // must replace exactly what the mouse selected.
+    std::wstring expect_full = want;
+    if (s0 <= s1 && s1 <= after_drag.size()) expect_full = after_drag.substr(0, s0) + want + after_drag.substr(s1);
+    const bool ok = after_drag == kept && got == expect_full;
+    ok ? ++g_pass : ++g_fail;
+    std::printf("%s %-26s drag=\"%s\" sel=%lu..%lu typing=\"%s\" want=\"%s\" got=\"%s\"\n", ok ? "PASS" : "FAIL", name,
+                wide_to_utf8(after_drag).c_str(), static_cast<unsigned long>(s0), static_cast<unsigned long>(s1),
+                wide_to_utf8(mid).c_str(), wide_to_utf8(expect_full).c_str(), wide_to_utf8(got).c_str());
+}
+
 static void clear() {
     SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
     Sleep(100);
@@ -292,6 +355,10 @@ int wmain(int argc, wchar_t** argv) {
         const std::wstring dir = argv[3];
         expect_select_type("select committed, type", "xin chaof ", "tieengs", L"tiếng", (dir + L"\\a").c_str());
         expect_select_type("select composing, type", "25251325", "tieengs", L"tiếng", (dir + L"\\b").c_str());
+        expect_drag("drag all after space", "xin chaof ", L"xin chào ", 0, -1, "tieengs", L"tiếng", dir + L"\\m1");
+        expect_drag("drag all while composing", "xin chaof", L"xin chào", 0, -1, "tieengs", L"tiếng", dir + L"\\m2");
+        expect_drag("drag first word composing", "xin chaof", L"xin chào", 0, 3, "tieengs", L"tiếng", dir + L"\\m3");
+        expect_drag("drag last word composing", "xin chaof", L"xin chào", 4, -1, "tieengs", L"tiếng", dir + L"\\m4");
         std::printf("\nE2E %S: %d passed, %d failed\n", argv[1], g_pass, g_fail);
         SendMessageW(g_edit, WM_SETTEXT, 0, reinterpret_cast<LPARAM>(L""));
         PostMessageW(g_np, WM_CLOSE, 0, 0);

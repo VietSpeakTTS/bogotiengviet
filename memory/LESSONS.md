@@ -21,6 +21,10 @@ Kinh nghiệm kỹ thuật đáng giữ. Liên quan: [[BUGS]]
 - Thay DLL TIP đang bị nạp mà không cần admin: đổi tên file cũ trong thư mục stage rồi chép file mới (đăng ký vẫn trỏ cùng đường dẫn; app mở mới nạp bản mới).
 - Khi một ca cũ ra kết quả lạ: chạy A/B với DLL trước khi sửa trước khi kết luận là hồi quy.
 
+- CUAS: muốn chốt composition từ hook chuột thì dùng `ImmNotifyIME(CPS_COMPLETE)` (đồng bộ); `ITfComposition::EndComposition` từ hook làm mất chữ.
+- CUAS vẽ chữ đang soạn trên cửa sổ composition riêng: click lên chữ đó ra `WM_NCLBUTTONDOWN` với hwnd khác focus.
+- Trong E2E, chữ đang soạn chưa có trong bộ đệm Edit: tính tọa độ bằng độ rộng ô chữ, đừng dùng EM_POSFROMCHAR cho phần đang soạn.
+
 ## Phát hành
 - Ghi biến thể vào tên artifact (`-CPP` / `-Rust`) để không nhầm bản phát hành.
 - Log chẩn đoán trong TIP phải opt-in và không chứa ký tự gõ.

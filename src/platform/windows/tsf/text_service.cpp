@@ -575,7 +575,7 @@ LRESULT CALLBACK mouse_proc(int code, WPARAM wp, LPARAM lp) {
             case WM_LBUTTONDBLCLK: case WM_NCLBUTTONDOWN: case WM_NCRBUTTONDOWN: case WM_NCMBUTTONDOWN: {
                 const auto* mh = reinterpret_cast<const MOUSEHOOKSTRUCT*>(lp);
                 const bool client_click = wp == WM_LBUTTONDOWN || wp == WM_RBUTTONDOWN || wp == WM_MBUTTONDOWN || wp == WM_LBUTTONDBLCLK;
-                if (mh && t_mouse_owner->commit_before_mouse(client_click ? mh->hwnd : nullptr, static_cast<UINT>(wp), mh->pt))
+                if (mh && t_mouse_owner->commit_before_mouse(mh->hwnd, client_click, static_cast<UINT>(wp), mh->pt))
                     return 1;  // swallowed: replayed after the composition is committed
                 break;
             }
@@ -599,7 +599,7 @@ void TextService::remove_mouse_hook() {
     t_mouse_owner = nullptr;
 }
 
-bool TextService::commit_before_mouse(HWND hwnd, UINT msg, POINT pt) {
+bool TextService::commit_before_mouse(HWND hwnd, bool client, UINT msg, POINT pt) {
     if (!composition_ || !edit_sink_ctx_) return false;
     bool legacy = false;
     HWND focus = GetFocus();
@@ -607,9 +607,39 @@ bool TextService::commit_before_mouse(HWND hwnd, UINT msg, POINT pt) {
         legacy = ImmGetCompositionStringW(himc, GCS_COMPSTR, nullptr, 0) > 0;
         ImmReleaseContext(focus, himc);
     }
-    if (legacy || !hwnd) {
-        // Legacy IMM windows (EDIT/Notepad via CUAS): every way of ending the composition from a
-        // mouse hook was measured to lose or misplace text there, so the click is left untouched.
+    wchar_t focus_cls[16] = {};
+    const bool legacy_edit = legacy && focus && GetClassNameW(focus, focus_cls, 16) && _wcsicmp(focus_cls, L"Edit") == 0;
+    // Left press on the EDIT itself, or on the composition window CUAS draws over it (same thread,
+    // not the app frame) — the user clicked or started dragging on the word being typed.
+    const bool on_edit = msg == WM_LBUTTONDOWN && hwnd == focus;
+    const bool on_comp_window = (msg == WM_LBUTTONDOWN || msg == WM_NCLBUTTONDOWN) && hwnd && hwnd != focus &&
+                                hwnd != GetAncestor(focus, GA_ROOT) &&
+                                GetWindowThreadProcessId(hwnd, nullptr) == GetCurrentThreadId();
+    if (legacy_edit && (on_edit || on_comp_window)) {
+        {
+            // Plain EDIT (Notepad via CUAS): swallow the press, commit the word through IMM (CUAS
+            // completes it synchronously and hands the result string to the EDIT), then replay the
+            // press so it lands on the committed text.
+            if (HIMC himc = ImmGetContext(focus)) {
+                ImmNotifyIME(himc, NI_COMPOSITIONSTR, CPS_COMPLETE, 0);
+                ImmReleaseContext(focus, himc);
+            }
+            if (composition_) release_token(edit_sink_ctx_);
+            engine_.reset();
+            ++doc_revision_;
+            INPUT in[2] = {};
+            in[0].type = in[1].type = INPUT_MOUSE;
+            in[0].mi.dwFlags = MOUSEEVENTF_LEFTDOWN;
+            in[1].mi.dwFlags = MOUSEEVENTF_LEFTUP;
+            in[0].mi.dwExtraInfo = in[1].mi.dwExtraInfo = kInjectedMarker;
+            const bool still_down = (GetAsyncKeyState(GetSystemMetrics(SM_SWAPBUTTON) ? VK_RBUTTON : VK_LBUTTON) & 0x8000) != 0;
+            SendInput(still_down ? 1 : 2, in, sizeof(INPUT));  // a quick click already released: replay its release too
+            return true;
+        }
+    }
+    if (legacy || !client || !hwnd) {
+        // Other legacy IMM windows: ending the composition from a mouse hook was measured to lose
+        // or misplace text there, so the click is left untouched.
         return false;
     }
     release_token(edit_sink_ctx_);  // TSF-native apps: end the composition where it is, as displayed
