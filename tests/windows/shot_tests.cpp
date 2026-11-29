@@ -452,7 +452,12 @@ static void test_clipboard() {
     ClipPayload g;
     g.text = L"x";
     cs.submit(std::move(g), nullptr, [&](bool k, const std::wstring& e) { done = true; ok = k; err = e; });
-    pump(ClipboardService::kRetries * ClipboardService::kRetryMs + 400);
+    // WM_TIMER can run slower than its nominal period (timer coalescing / power plan): wait for the
+    // give-up itself, bounded, instead of a fixed nominal budget.
+    const ULONGLONG give_t0 = GetTickCount64();
+    while (!done && GetTickCount64() - give_t0 < 10000) pump(50);
+    std::printf("  clipboard give-up after %llu ms (nominal %d ms)\n", GetTickCount64() - give_t0,
+                ClipboardService::kRetries * ClipboardService::kRetryMs);
     CloseClipboard();
     CHECK(done && !ok && !err.empty());
     DestroyWindow(blocker);

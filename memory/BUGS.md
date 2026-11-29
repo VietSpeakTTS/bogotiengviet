@@ -50,6 +50,12 @@ Tìm nhanh: `grep -n "^## \|Trạng thái" memory/BUGS.md`. Liên quan: [[TASKS]
 - **Khắc phục:** `commit_before_mouse` — với focus là class `Edit` đang soạn: chuột trái trên Edit hoặc trên cửa sổ composition (cùng thread, không phải khung app) → nuốt cú nhấn, `ImmNotifyIME(NI_COMPOSITIONSTR, CPS_COMPLETE)` (CUAS chốt đồng bộ), `release_token`, reset engine, gửi lại cú nhấn bằng SendInput (kèm cả nhả nếu nút đã nhả).
 - **Kiểm chứng:** `--select` 6/6 trên Notepad x64 và x86 (kéo cả dòng / từ đầu / từ đang soạn, kèm ảnh chụp); hồi quy 48/48 x64 và x86; `--ctrl` 10/10.
 
+## BUG-7
+- **Trạng thái:** đã sửa (test) 2026-11-29
+- **Triệu chứng:** `bgtv_shot_tests` sai ổn định ở `shot_tests.cpp` ca "gives up after kRetries" → `package.ps1` dừng.
+- **Nguyên nhân:** test đợi cố định 1.400 ms; WM_TIMER 50 ms trên máy này chạy chậm hơn, 20 lần thử mất 1.375–1.453 ms. Code sản phẩm đúng, không đổi từ 1.0.0.
+- **Khắc phục:** test đợi tới khi việc thử lại kết thúc (tối đa 10 s) và in thời gian thực tế. 175/175.
+
 ## Đã sửa trước 2026-11-29
 Chi tiết `docs/TEST_REPORT.md`.
 - Seed bị ghi đè (`REOPEN-VERIFIED`).

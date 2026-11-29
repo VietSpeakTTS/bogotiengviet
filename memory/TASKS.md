@@ -9,7 +9,7 @@ updated: 2026-11-29
 Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 
 ## Đang mở
-- [ ] Đóng gói bộ cài C++ mới có bản sửa [[BUGS#BUG-5]], [[BUGS#BUG-6]], [[BUGS#BUG-2]].
+- [ ] Chu trình cài/nâng cấp/gỡ bằng bộ cài mới (chưa chạy) và đưa bộ cài lên nơi tải (website / GitHub Release).
 - [ ] Port các bản sửa BUG-5/6/2 sang TIP Rust.
 - [ ] Kiểm thử chuột/bôi đen trên app khác dùng ô Edit kiểu cũ (hộp thoại Windows, app Win32 cũ).
 - [ ] Ca Ctrl+A bấm tức thời ([[BUGS#BUG-4]]) — sửa `reinject` gửi kèm modifier.
@@ -24,6 +24,7 @@ Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 - [ ] Chủ dự án quyết định repo GitHub public hay private (hiện đang public).
 
 ## Xong
+- [x] 2026-11-29 Đóng gói bộ cài C++ có bản sửa BUG-2/5/6; push.
 - [x] 2026-11-29 Bộ nhớ dài hạn `memory/` + quy tắc `CLAUDE.md`.
 - [x] 2026-11-28 Đóng gói mặc định C++ + hậu tố tên bộ cài; push GitHub.
 - [x] 2026-11-28 Link GitHub trên website.
