@@ -2,16 +2,20 @@
 type: progress
 tags: [enkey, memory, progress]
 aliases: [Tiến độ]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # PROGRESS
 
 Trạng thái hiện tại ở trên, nhật ký phiên ở dưới (mới nhất trước). Thay đổi theo phiên bản: [[CHANGELOG]]. Việc còn lại: [[TASKS]].
 
 ## Trạng thái hiện tại
-- Bản phát hành: Én Key 1.0.0, TIP C++ (x64 + x86), bộ cài Inno Setup, chưa ký số.
-- TIP Rust: có trong repo, chưa ship ([[BUGS#BUG-1]]).
+- Bản phát hành: Én Key 1.0.0, TIP C++ (x64 + x86), bộ cài Inno Setup, chưa ký số. GitHub Release `v1.0.0` có bộ cài **cũ** (`a6b68dbf…`, còn giọng nói qua mạng); bộ cài mới nhất ở `dist/` (`2e550043…`, chỉ SAPI offline) chưa thay lên Release.
+- Giọng nói: chỉ Windows SAPI offline ([[DECISIONS#D-USR-16]]); app không gửi gì qua mạng.
+- TIP Rust: có trong repo, chưa ship ([[BUGS#BUG-1]]); đã port bản sửa BUG-2/5/6/8/9 nhưng chưa E2E.
 - Test gần nhất (`docs/TEST_REPORT.md`): golden 215/215 (x64, x86); corpus 120/120; SQLite 24/24; speech 19/19; TSF E2E Notepad x64/x86 17/17; cài/nâng cấp/gỡ PASS; core p95 7,9 µs/phím.
+
+## 2026-12-01
+- Ghi nhớ phiên. Phiên 2026-11-30 tóm tắt: port bản sửa sang Rust (`10753ed`), GitHub Release `v1.0.0`, rà điểm dễ bị diệt virus nghi ngờ, gỡ giọng nói qua mạng (`6e540a8`), đóng gói lại bộ cài. Việc kế tiếp: thay bộ cài trên Release, E2E bản Rust, ký số.
 
 ## 2026-11-30
 - Đóng gói lại `dist/EnKey-Setup-CPP-1.0.0-x64.exe` (3.214.065 byte, SHA-256 `2e550043…`) — bản không còn giọng nói qua mạng; ctest 5/5. GitHub Release `v1.0.0` **vẫn là file cũ** (`a6b68dbf…`).

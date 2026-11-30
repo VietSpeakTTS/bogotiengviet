@@ -2,7 +2,7 @@
 type: lessons
 tags: [enkey, memory, lessons]
 aliases: [Kinh nghiệm]
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 # LESSONS
 
@@ -33,11 +33,15 @@ Kinh nghiệm kỹ thuật đáng giữ. Liên quan: [[BUGS]]
 - Hook WH_MOUSE cài sau được gọi trước: control khác (PropertyGrid) có thể xử lý cú click trước TIP → cài lại hook khi bắt đầu soạn từ.
 - Tái hiện lỗi app thật bằng host tối giản cùng loại control (TextBox, PropertyGrid qua PowerShell) và ghi giá trị app nhận được ra file.
 
+- Rà điểm dễ bị diệt virus nghi ngờ: yếu tố lớn nhất là file chưa ký số; trong mã thì cụm "chữ gõ → mạng", DLL nạp vào mọi tiến trình + SendInput, `GetForegroundWindow`+`GetWindowText`+`BitBlt`, `SetWindowDisplayAffinity`, khóa `Run`. Chụp màn hình dùng `RegisterHotKey` (không hook) là đúng hướng.
+
 ## Phát hành
+- Không có `gh`: tạo GitHub Release bằng REST API (`POST /releases`, upload lên `uploads.github.com`) với token lấy từ `git credential fill`, không in token.
 - Ghi biến thể vào tên artifact (`-CPP` / `-Rust`) để không nhầm bản phát hành.
 - Log chẩn đoán trong TIP phải opt-in và không chứa ký tự gõ.
 
 ## Môi trường
+- Nhiều file nguồn (`i18n_*.inc`, `web/lang/*.json`, `docs/DECISIONS.md`) lẫn CRLF và LF: script Python phải đọc/ghi với `newline=''`, rồi kiểm `git diff --stat` (diff phình to = đã đổi kiểu xuống dòng).
 - Thư mục cha `gotiengviet/` không phải git repo; repo thật là `bogotiengviet_handoff/`.
 - Máy build không có `gh` CLI; push bằng `git` với credential sẵn có.
 - Script bash dài nhiều heredoc dễ lỗi quote → ghi file bằng công cụ Write.

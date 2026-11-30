@@ -2,7 +2,7 @@
 type: tasks
 tags: [enkey, memory, tasks]
 aliases: [Nhiệm vụ]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # TASKS
 
@@ -11,6 +11,7 @@ Checkbox Obsidian. Liên quan: [[BUGS]] · [[PROGRESS]]
 ## Đang mở
 - [ ] PropertyGrid: gõ thẳng phím để bắt đầu sửa ô → `192…` thành `992…` (xem [[BUGS#BUG-9]]).
 - [ ] WinForms: nhấn thẳng lên chữ đang soạn (phần còn lại của BUG-8).
+- [ ] Thay file trên GitHub Release `v1.0.0` bằng bộ cài mới (`2e550043…`, không còn giọng nói qua mạng) + sửa ghi chú phát hành.
 - [ ] Đưa bộ cài lên website (GitHub Release đã có).
 - [ ] Gỡ cài: hẹn xóa DLL TIP cũ đang bị khóa khi khởi động lại (`RestartReplace`), để không sót thư mục trong Program Files.
 - [ ] Nâng cấp im lặng (/VERYSILENT): mở lại `enkey.exe` nếu trước đó đang chạy (hiện bộ gõ tắt tới khi người dùng tự mở app).
